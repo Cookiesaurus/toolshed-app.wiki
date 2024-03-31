@@ -1,4 +1,3 @@
-# Database Schema
 This page contains our database schema. Below is our E-R Diagram:
 [e-r diagram]
 
