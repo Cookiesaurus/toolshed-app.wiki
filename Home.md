@@ -29,8 +29,9 @@ These pages contain tutorials for a new user to setup and operate this applicati
 * Checking out
 * Viewing Loans
 
-### General Administration
-* 
+### Report Generation
+* Manual report generation
+* Scheduled report generation
 
 ***
 ## System Documentation
