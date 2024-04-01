@@ -1,6 +1,6 @@
-Welcome to the SEAC Toolshed wiki!
-
 ## Purpose
+Welcome to the SEAC Toolshed Wiki!
+
 The SEAC Toolshed application is an interface and database application for the Toolshed program of the SEAC. The application is meant to increase efficiency and decrease cost, and to provide a platform for the program's continued growth.
 
 Here's where you can find tutorials for the setup and operation of this application, as well as project documentation for technical aspects.
