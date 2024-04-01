@@ -13,6 +13,7 @@ These pages contain tutorials for a new user to setup and operate this applicati
 * **Tool Management**:
 * **Loans**: 
 * **Report Generation**: Create, view, schedule, and manage reports.
+* **Site Configuration**: 
 
 ***
 ## System Documentation
@@ -20,5 +21,6 @@ This documentation is for developers and system administrators. These pages cont
 * **Database Schema**: Schema diagram and table descriptions.
 * **Front-end Information**
 * **Back-end Information**
+* **AWS Information**: 
 * **Endpoints**
 * **Deployment**: Basic deployment information.
