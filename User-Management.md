@@ -1,4 +1,4 @@
-This page contains tutorials on creating, viewing, updating, and deleting user accounts.
+This page contains tutorials for creating, viewing, updating, and deleting user accounts.
 
 ### Creating your own Account
 
