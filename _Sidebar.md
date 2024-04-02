@@ -8,7 +8,7 @@
 ***
 # System Documentation
 * **Database Schema**
-* **Front-end Information**
+* [**Front-end Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Front-End-Information)
 * **Back-end Information**
 * **AWS Information**
 * **Endpoints**
