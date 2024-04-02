@@ -8,11 +8,11 @@ Here's where you can find tutorials for the setup and operation of this applicat
 
 ## Tutorials
 These pages contain tutorials for a new user to setup and operate this application:
-* **User Management**:
-* **Tool Management**:
-* **Loans**: 
+* **User Management**: Create, view, edit, and delete User Accounts.
+* **Tool Management**: Create, view, edit, and delete Tool items.
+* **Loans**: Initiate, cancel, refund, and resolve Loans.
 * **Report Generation**: Create, view, schedule, and manage reports.
-* **Site Configuration**: 
+* **Site Configuration**: Adjust and update website information and displays.
 
 ***
 ## System Documentation
