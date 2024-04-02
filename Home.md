@@ -22,5 +22,5 @@ This documentation is for developers and system administrators. These pages cont
 * **Front-end Information**: Front-end structure and connectivity.
 * **Back-end Information**: Site and data directories and their contents.
 * **AWS Information**: 
-* **Endpoints**: All endpoints
+* **Endpoints**: Endpoint information and details.
 * **Deployment**: Basic deployment and configuration. For more information, see our [Deployment Plan]().
