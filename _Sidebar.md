@@ -1,8 +1,8 @@
 # Tutorials
-* [User Management](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)
+* [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)
 * [**Tool Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Tool-Management)
-* Loans
-* Report Generation
+* [**Loans**](https://github.com/Cookiesaurus/toolshed-app/wiki/Loans)
+* **Report Generation**
 * **Site Configuration**
 
 ***
@@ -10,6 +10,6 @@
 * **Database Schema**
 * **Front-end Information**
 * **Back-end Information**
-* **AWS Information**:
+* **AWS Information**
 * **Endpoints**
 * **Deployment**
