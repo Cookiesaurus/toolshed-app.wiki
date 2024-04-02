@@ -1,2 +1,2 @@
 ### Back-End Structure
-The `app` directory contains directories for each route, as well as `globals.css`, `layout.js`, `lib.js`, and `page.js`.
+The `app` directory contains virtually all code related to the application's back-end functionality within its directories and files. `globals.css`, `layout.js`, `lib.js`, and `page.js` contain global components and styles for the entire application.
