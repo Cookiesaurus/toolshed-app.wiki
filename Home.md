@@ -2,7 +2,7 @@
 
 The SEAC Toolshed application is an interface and database application for the Toolshed program of the [Southeast Area Coalition (SEAC)](https://seacrochester.org/). The application is meant to increase efficiency and decrease cost, and to provide a platform for the program's continued growth.
 
-Here's where you can find tutorials for the setup and operation of this application, as well as project documentation for technical aspects.
+Here's where you can find tutorials for the setup and operation of this application, as well as project documentation for technical aspects. See the sidebar to the right for links to each page.
 
 ***
 
