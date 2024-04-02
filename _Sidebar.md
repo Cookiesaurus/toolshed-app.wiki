@@ -8,8 +8,8 @@
 ***
 # System Documentation
 * **Database Schema**
-* [**Front-end Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Front-End-Information)
-* **Back-end Information**
+* [**Front-End Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Front%E2%80%90End-Information)
+* **Back-End Information**
 * **AWS Information**
 * **Endpoints**
 * **Deployment**
