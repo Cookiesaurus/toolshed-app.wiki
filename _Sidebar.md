@@ -1,5 +1,5 @@
 # Tutorials
-* [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)
+* **[User Management](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)**
 * **Tool Management**:
 * **Loans**: 
 * **Report Generation**: Create, view, schedule, and manage reports.
