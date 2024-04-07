@@ -29,11 +29,11 @@ This page contains our MySQL database schema. Below is our E-R Diagram:
 ## Accounts
 The `accounts` table contains individual account information.
 | Field | Type | Purpose | Details |
-| :---- | :--: | :------ | ------: | 
-| Account_ID | INT | The primary key of the table. Auto-increments. | NOT NULL |
-| Customer_ID | VARCHAR(40) | ;;; |
-| First_Name | VARCHAR(255) | The Account's first name. | |
-| Last_Name | VARCHAR(255) | The Account's last name. |
-| DOB | DATE | The Account's birth date. |
-| Gender_Code | TINYINT | A **foreign key** which connects to the `Genders` table. |
-| Organization_Name | VARCHAR(255) | The Account's Organization Name. |
+| :---- | :--- | :------ | :------ | 
+| Account_ID | INT | The primary key of the table. | NOT NULL AUTO_INCREMENT |
+| Customer_ID | VARCHAR(40) | ;;; | Default NULL |
+| First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
+| Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
+| DOB | DATE | The Account's birth date. | NOT NULL |
+| Gender_Code | TINYINT | A **foreign key** which connects to the `Genders` table. | NOT NULL UNIQUE |
+| Organization_Name | VARCHAR(255) | The Account's Organization Name. | Default NULL |
