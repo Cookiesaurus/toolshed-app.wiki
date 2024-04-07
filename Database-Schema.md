@@ -1,7 +1,7 @@
 This page contains our database schema. Below is our E-R Diagram:
 [e-r diagram]
 
-## Table Information
+## Table Listing
 ### User Tables
 * Accounts
 * Current_Membership_Status
@@ -26,6 +26,7 @@ This page contains our database schema. Below is our E-R Diagram:
 * Types
 * Tools
 
+## 
 | foo | bar |
 | --- | --- |
 | baz | bim |
