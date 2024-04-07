@@ -15,6 +15,8 @@ To start a loan online, you need to be logged in as a Customer or higher-level u
 ### Resolving a Loan
 Loans can be resolved, or completed, by returning the loaned item by, or on, the loan's designated return date. A customer need only return the item in person.
 
-To mark a Loan as completed
+To mark a Loan as completed, you need to be logged in as a Volunteer or higher-level user. 
+
+1. 
 
 ### Refunding a Loan
