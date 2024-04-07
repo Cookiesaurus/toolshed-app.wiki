@@ -3,7 +3,7 @@ This page contains our MySQL database schema. Below is our E-R Diagram:
 
 ## Table Listing
 ### User Tables
-* Accounts
+* [Accounts] (https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#accounts)
 * Current_Membership_Status
 * Genders
 * Gift_Cards
