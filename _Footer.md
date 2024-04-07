@@ -4,6 +4,6 @@ The **SEAC Toolshed** application uses:
 * [MySQL](https://dev.mysql.com/doc/) for its database; and 
 * [Square](https://developer.squareup.com/docs) for payment processing.
 
-SEAC Toolshed project by Ian Dinga, Andy Erskine, Fei Gao, Evan Hiltzik, Bryce Hofstrom, Michael Pacholarz, and Aryan Todi. 
+SEAC Toolshed project by: Ian Dinga, Andy Erskine, Fei Gao, Evan Hiltzik, Bryce Hofstrom, Michael Pacholarz, and Aryan Todi. 
 
 Special thanks to Mike, Nick, and Andrew.
