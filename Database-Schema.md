@@ -26,7 +26,8 @@ This page contains our database schema. Below is our E-R Diagram:
 * Types
 * Tools
 
-## 
-| foo | bar |
-| --- | --- |
+## Accounts
+The `accounts` table contains 
+| Fields | Purpose |
+| :----- | :------ |
 | baz | bim |
