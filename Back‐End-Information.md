@@ -6,6 +6,6 @@ Sub-directories of `app`, such as `giftcard`, are (or contain) individual web-pa
 Some sub-directories of `app` have their own sub-directories, like `account`, 
 
 Listed below are the sub-directories of `app`.
-* **Account** (`app/account`): The account page and its sub-pages, `account/profile` and `account/rentals`.
-* **Admin** (`app/admin`): The admin main page and dashboard, `admin/dashboard`.
+* **Account** (`app/account`): The account page and its sub-pages, `app/account/profile` and `app/account/rentals`.
+* **Admin** (`app/admin`): The admin main page and dashboard, `app/admin/dashboard`.
 * ****
