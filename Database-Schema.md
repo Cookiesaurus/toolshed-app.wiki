@@ -192,3 +192,13 @@ The `Types` table contains tool types, such as `Axes` and `Screwdriver Sets`. It
 | :---- | :--- | :------ | :------ | 
 | Type_ID | INT | The **primary key** of the table; connects with the `Tool_Types` table. | PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
 | Type_Name | VARCHAR(255) | The name of the tool type, such as `Table Saws`. | NOT NULL |
+
+***
+
+## Waivers
+The `Waivers` table contains waiver data objects.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Waiver_ID | INT | The **primary key** of the table. | PRIMARY KEY NOT NULL UNSIGNED |
+| Waiver_Name | VARCHAR(255) | The name of the waiver, such as `Tool Waiver and Indemnification`. | NOT NULL |
+| Waiver_Details | TEXT | The text of the waiver. | NOT NULL |
