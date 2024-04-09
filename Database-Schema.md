@@ -191,4 +191,4 @@ The `Types` table contains tool types, such as `Axes` and `Screwdriver Sets`. It
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Type_ID | INT | The **primary key** of the table; connects with the `Tool_Types` table. | PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
-| Type_Name | VARCHAR(255) | The name of the privilege level, such as `Customer`. | NOT NULL |
+| Type_Name | VARCHAR(255) | The name of the tool type, such as `Table Saws`. | NOT NULL |
