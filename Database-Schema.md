@@ -95,7 +95,7 @@ The `Membership_Levels` table contains membership levels, such as `Builder` and 
 | Membership_Title | VARCHAR(255) | The name of the membership level, such as `Tinker`. | NOT NULL |
 | Membership_Price | FLOAT | The annual purchase price of the membership. | NOT NULL |
 | Max_Tool_Checkout | INT | The maximum number of tools that can be checked out under the membership level. | NOT NULL UNSIGNED |
-| Is_Organizational | TINYINT(1) | A flag indicating whether a membership level is organizational, and therefore invisible to non-organization Accounts. |
+| Is_Organizational | TINYINT(1) | A flag indicating whether a membership level is organizational, and therefore invisible to non-organization Accounts. | NOT NULL |
 
 ***
 
