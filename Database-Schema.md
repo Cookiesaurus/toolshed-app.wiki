@@ -16,8 +16,8 @@ This page contains our MySQL database schema. Below is our E-R Diagram:
 * Transaction_Types
 
 ### Tool Tables
-* Brands
-* Categories
+* [Brands](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#brands)
+* [Categories](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#categories)
 * Tool_Categories
 * Tool_Locations
 * Tool_Statuses
