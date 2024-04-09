@@ -2,4 +2,4 @@ The **SEAC Toolshed** application uses [Next.js](https://nextjs.org/docs); [AWS]
 
 **SEAC Toolshed** project by: Ian Dinga, Andy Erskine, Fei Gao, Evan Hiltzik, Bryce Hofstrom, Michael Pacholarz, and Aryan Todi. 
 
-__Special thanks to Mike, Nick, and Andrew.__
+*Special thanks to Mike, Nick, and Andrew.*
