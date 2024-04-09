@@ -78,7 +78,7 @@ The `Genders` table contains genders, such as `Female` and `Non-Binary`.
 ***
 
 ## Gift_Cards
-The `Gift_Cards` table contains Gift Card data, such as the Membership Level of the gift card and an `Is_Applied` flag. This table connects to both the `Accounts` and the `Membership_Levels` tables.
+The `Gift_Cards` table contains Gift Card data, such as the Membership Level of the gift card and an `Is_Applied` flag. It is connected to both the `Accounts` and the `Membership_Levels` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Account_ID | INT | A **primary key** of the table; the unique ID of a gift card's assigned Account. | PRIMARY KEY NOT NULL UNIQUE |
@@ -88,10 +88,10 @@ The `Gift_Cards` table contains Gift Card data, such as the Membership Level of 
 ***
 
 ## Membership_Levels
-The `Membership_Levels` table contains membership levels, such as `Builder` and `Inactive`.
+The `Membership_Levels` table contains membership levels, such as `Builder` and `Inactive`. It is connected to both the `Accounts` and `Gift_Cards` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Membership_Level | TINYINT | The **primary key** of the table; connects from the `Accounts` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
+| Membership_Level | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
 | Membership_Title | VARCHAR(255) | The name of the membership level, such as `Tinker`. | NOT NULL |
 | Membership_Price | FLOAT | The annual purchase price of the membership. | NOT NULL |
 | Max_Tool_Checkout | INT | The maximum number of tools that can be checked out under the membership level. | NOT NULL UNSIGNED |
@@ -100,10 +100,10 @@ The `Membership_Levels` table contains membership levels, such as `Builder` and 
 ***
 
 ## Privilege_Levels
-The `Privilege_Levels` table contains the privilege levels accounts can have, such as `Manager` and `Admin`.
+The `Privilege_Levels` table contains the privilege levels accounts can have, such as `Manager` and `Admin`. It is connected to the `Accounts` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Privilege_Level | TINYINT | The **primary key** of the table; connects from the `Accounts` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
+| Privilege_Level | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | PRIMARY KEY NOT NULL UNSIGNED |
 | Privilege_Title | VARCHAR(255) | The name of the privilege level, such as `Customer`. | NOT NULL |
 
 ***
@@ -113,7 +113,7 @@ The `Tool_Categories` table contains tool categories, such as `Crafting` and `Ma
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Tool_ID | INT | A **primary key** of the table; connects from the `Tools` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
-| Category_ID | INT | A **primary key** of the table; connects from the `Categories` table as a **foreign key**. | NOT NULL |
+| Category_ID | INT | A **primary key** of the table; connects from the `Categories` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
 
 ***
 
@@ -122,7 +122,7 @@ The `Tool_Locations` table contains tool locations, such as `Mobile Unit - Thoma
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Tool_Location | INT | The **primary key** of the table; connects from the `Tools` table to check on `Current_Location` and `Home_Location`. | PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
-| Location_Name | VARCHAR(255) | A **primary key** of the table; connects from the `Categories` table as a **foreign key**. | NOT NULL |
+| Location_Name | VARCHAR(255) | The name of the location. | NOT NULL |
 
 ***
 
