@@ -74,3 +74,13 @@ The `Genders` table contains genders, such as `Female` and `Non-Binary`.
 | :---- | :--- | :------ | :------ | 
 | Gender_Code | TINYINT | The **primary key** of the table; connects to the `Accounts` table. | NOT NULL UNIQUE AUTO_INCREMENT |
 | Gender_Name | VARCHAR(255) | The name of the gender. | NOT NULL |
+
+***
+
+## Gift_Cards
+The `Gift_Cards` table contains Gift Card data, such as the Membership Level of the gift card and an `Is_Applied` flag. This table connects to both the `Accounts` and the `Membership_Levels` tables.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Account_ID | INT | A **primary key** of the table; the unique ID of a gift card's assigned Account. | PRIMARY KEY NOT NULL UNIQUE |
+| Card_Code | CHAR(6) | The randomly-generated activation code of the gift card. | PRIMARY KEY NOT NULL DEFAULT lpad(floor((rand() * 999999.99)),6,_utf8mb4'0')| Membership_Level | TINYINT | The level of the membership associated with the gift card. | NOT NULL UNIQUE |
+| Is_Applied | TINYINT(1) | A flag indicating whether a gift card has been redeemed. | NOT NULL DEFAULT '0' |
