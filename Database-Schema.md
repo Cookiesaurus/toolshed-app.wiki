@@ -67,3 +67,10 @@ The `Current_Membership_Status` table contains membership statuses, such as ;;;;
 | Membership_Status_Description | VARCHAR(255) | An optional description of a Membership Status. | Default NULL |
 
 ***
+
+## Genders
+The `Genders` table contains genders, such as `Female` and `Non-Binary`.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Gender_Code | TINYINT | The **primary key** of the table; connects to the `Accounts` table. | NOT NULL UNIQUE AUTO_INCREMENT |
+| Gender_Name | VARCHAR(255) | The name of the gender. | NOT NULL |
