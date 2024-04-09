@@ -26,9 +26,7 @@ This page contains our MySQL database schema. Below is our E-R Diagram:
 * Types
 * Tools
 
-
 ***
-
 
 ## Accounts
 The `Accounts` table contains individual account information.
@@ -42,9 +40,30 @@ The `Accounts` table contains individual account information.
 | Gender_Code | TINYINT | A **foreign key** which connects to the `Genders` table. | NOT NULL UNIQUE |
 | Organization_Name | VARCHAR(255) | The Account's optional Organization Name. | Default NULL |
 
+***
+
+## Brands
+The `Brands` table contains tool brands, such as `Makita` or `DeWalt`.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Brand_Name | VARCHAR(255) | The **primary key** of the table; connects to the `Tools` table. | NOT NULL
+
+***
+
+## Categories
+The `Categories` table contains tool categories, such as `Carpentry` or `Roofing`.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Category_ID | INT | The **primary key** of the table; connects to the `Tools` table. | NOT NULL UNIQUE AUTO_INCREMENT |
+| Category_Name | VARCHAR(255) | The name of the category. | NOT NULL |
+
+***
+
 ## Current_Membership_Status
 The `Current_Membership_Status` table contains membership statuses, such as ;;;;;;;.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Membership_Status | TINYINT | The **primary key** of the table; connects to the `Accounts` table. | NOT NULL UNIQUE |
 | Membership_Status_Description | VARCHAR(255) | An optional description of a Membership Status. | Default NULL |
+
+***
