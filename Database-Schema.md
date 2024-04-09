@@ -29,7 +29,7 @@ This page contains our MySQL database schema. Below is our E-R Diagram:
 ***
 
 ## Accounts
-The `Accounts` table contains individual account information. It connects to the ``, ``, and `` tables.
+The `Accounts` table contains individual account information. It connects with the ``, ``, and `` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Account_ID | INT | The **primary key** of the table. | NOT NULL AUTO_INCREMENT |
@@ -37,7 +37,7 @@ The `Accounts` table contains individual account information. It connects to the
 | First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
 | Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
 | DOB | DATE | The Account's birth date. | NOT NULL |
-| Gender_Code | TINYINT | A **foreign key** which connects to the `Genders` table. | NOT NULL UNIQUE |
+| Gender_Code | TINYINT | A **foreign key** which connects with the `Genders` table. | NOT NULL UNIQUE |
 | Organization_Name | VARCHAR(255) | The Account's optional Organization Name. | Default NULL |
 
 ***
@@ -46,7 +46,7 @@ The `Accounts` table contains individual account information. It connects to the
 The `Brands` table contains tool brands, such as `Makita` or `DeWalt`.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Brand_Name | VARCHAR(255) | The **primary key** of the table; connects to the `Tools` table. | NOT NULL
+| Brand_Name | VARCHAR(255) | The **primary key** of the table; connects with the `Tools` table. | NOT NULL
 
 ***
 
@@ -54,7 +54,7 @@ The `Brands` table contains tool brands, such as `Makita` or `DeWalt`.
 The `Categories` table contains tool categories, such as `Carpentry` or `Roofing`.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Category_ID | INT | The **primary key** of the table; connects to the `Tools` table. | NOT NULL UNIQUE AUTO_INCREMENT |
+| Category_ID | INT | The **primary key** of the table; connects with the `Tools` table. | NOT NULL UNIQUE AUTO_INCREMENT |
 | Category_Name | VARCHAR(255) | The name of the category. | NOT NULL |
 
 ***
@@ -63,7 +63,7 @@ The `Categories` table contains tool categories, such as `Carpentry` or `Roofing
 The `Current_Membership_Status` table contains membership statuses, such as ;;;;;;;.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Membership_Status | TINYINT | The **primary key** of the table; connects to the `Accounts` table. | NOT NULL UNIQUE |
+| Membership_Status | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | NOT NULL UNIQUE |
 | Membership_Status_Description | VARCHAR(255) | An optional description of a Membership Status. | Default NULL |
 
 ***
@@ -72,7 +72,7 @@ The `Current_Membership_Status` table contains membership statuses, such as ;;;;
 The `Genders` table contains genders, such as `Female` and `Non-Binary`.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Gender_Code | TINYINT | The **primary key** of the table; connects to the `Accounts` table. | NOT NULL UNIQUE AUTO_INCREMENT |
+| Gender_Code | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | NOT NULL UNIQUE AUTO_INCREMENT |
 | Gender_Name | VARCHAR(255) | The name of the gender. | NOT NULL |
 
 ***
@@ -112,8 +112,8 @@ The `Privilege_Levels` table contains the privilege levels accounts can have, su
 The `Tool_Categories` table contains tool categories, such as `Crafting` and `Masonry`. It is connected to both the `Categories` and the `Tools` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Tool_ID | INT | A **primary key** of the table; connects from the `Tools` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
-| Category_ID | INT | A **primary key** of the table; connects from the `Categories` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
+| Tool_ID | INT | A **primary key** of the table; connects with the `Tools` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
+| Category_ID | INT | A **primary key** of the table; connects with the `Categories` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
 
 ***
 
@@ -121,14 +121,74 @@ The `Tool_Categories` table contains tool categories, such as `Crafting` and `Ma
 The `Tool_Locations` table contains tool locations, such as `Mobile Unit - Thomas P. Ryan Center (Monday)` and `Main Location`. It is connected to the `Tools` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Tool_Location | INT | The **primary key** of the table; connects from the `Tools` table to check on `Current_Location` and `Home_Location`. | PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
+| Tool_Location | INT | The **primary key** of the table; connects with the `Tools` table to check on `Current_Location` and `Home_Location`. | PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
 | Location_Name | VARCHAR(255) | The name of the location. | NOT NULL |
 
 ***
 
 ## Tool_Statuses
-The `Tool_Statuses` table contains tool statuses, such as `Mobile Unit - Thomas P. Ryan Center (Monday)` and `Main Location`. It is connected to the `Tools` table.
+The `Tool_Statuses` table contains tool statuses, such as `Checked Out` and `Maintenance`. It is connected to the `Tools` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Tool_Status | TINYINT | The **primary key** of the table; connects from the `Tools` table to check on `Current_Location` and `Home_Location`. | PRIMARY KEY NOT NULL UNSIGNED |
-| Location_Name | VARCHAR(255) | A **primary key** of the table; connects from the `Categories` table as a **foreign key**. | NOT NULL |
+| Tool_Status | TINYINT | The **primary key** of the table; connects with the `Tools` table to check on `Current_Location` and `Home_Location`. | PRIMARY KEY NOT NULL UNSIGNED |
+| Tool_Status_Details | VARCHAR(255) | The label of the tool status, such as `Available`. | NOT NULL |
+
+***
+
+## Tool_Transactions
+The `Tool_Transactions` table contains tool transactions. It is connected to both the `Tools` and the `Transactions` tables.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Tool_ID | INT | A **primary key** of the table; connects with the `Tools` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
+| Transaction_ID | INT | A **primary key** of the table; connects with the `Transactions` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
+
+***
+
+## Tool_Types
+The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`. It is connected to both the `Tools` and the `Types` tables.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Tool_ID | INT | A **primary key** of the table; connects with the `Tools` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
+| Type_ID | INT | A **primary key** of the table; connects with the `Types` table as a **foreign key**. | PRIMARY KEY NOT NULL UNSIGNED |
+
+***
+
+## Tools
+The `Tools` table contains tool data objects.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Tool_ID | INT | The **primary key** of the table.|
+
+***
+
+## Transaction_Types
+The `Transaction_Types` table contains transaction types, such as `Membership Renewal` and `Tool Return`. It is connected to the `Transactions` table.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Transaction_Type| TINYINT | The **primary key** of the table. | PRIMARY KEY NOT NULL UNSIGNED |
+| Transaction_Details | VARCHAR(255) | The label of the transaction type, such as `New Membership`. | DEFAULT NULL|
+
+***
+
+## Transactions
+The `Transactions` table contains transaction data objects. It connects with the `Tool_Transactions`, `Transaction_Types`, and `Accounts` tables.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Transaction_ID | INT | The **primary key** of the table. | PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
+| Account_ID | INT | The Account ID or IDs associated with the transaction; connects with the `Accounts` table as a **foreign key**. | NOT NULL UNSIGNED |
+| Transaction_Date | DATE | The date the transaction took place. | NOT NULL |
+| Transaction_Type | TINYINT | The type of the transaction; connects with the `Transaction_Types` table as a **foreign key**. | NOT NULL UNSIGNED |
+| Start_Date | DATE | The potential start date of the transaction. | DEFAULT NULL |
+| End_Date | DATE | The potential end date of the transaction. | DEFAULT NULL |
+| Check_Out_Date | DATE | The potential check-out date of the transaction. | DEFAULT NULL |
+| Check_In_Date | DATE | The potential check-in date of the transaction. | DEFAULT NULL |
+| Payment_Amount | FLOAT | The potential payment total of the transaction. | DEFAULT NULL |
+
+***
+
+## Types
+The `Types` table contains tool types, such as `Axes` and `Screwdriver Sets`. It connects with the `Tool_Types` table.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Type_ID | INT | The **primary key** of the table; connects with the `Tool_Types` table. | PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
+| Type_Name | VARCHAR(255) | The name of the privilege level, such as `Customer`. | NOT NULL |
