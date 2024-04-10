@@ -1,4 +1,5 @@
 This page contains our MySQL database schema. Below is our E-R Diagram:
+
 ![Tool Shed E-R Diagram](https://github.com/Cookiesaurus/toolshed-app/assets/91093846/e109dd5c-7a76-4615-af1b-8d731224b5e4)
 
 ## Table Listing
