@@ -26,6 +26,8 @@ This page contains our MySQL database schema. Below is our E-R Diagram:
 * [Types](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#types)
 * [Tools](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tools)
 
+[(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
+
 ***
 
 ## Accounts
