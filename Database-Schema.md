@@ -34,13 +34,15 @@ This page contains our MySQL database schema. Below is our E-R Diagram:
 The `Accounts` table contains individual account information. It connects with the ``, ``, and `` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Account_ID | INT | The **primary key** of the table. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
+| Account_ID | INT | The **primary key** of the table. A unique identifier for each Tool Shed Account. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
 | Customer_ID | VARCHAR(40) | ;;; | Default NULL |
 | First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
 | Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
 | DOB | DATE | The Account's birth date. | NOT NULL |
 | Gender_Code | TINYINT | A **foreign key** which connects with the `Genders` table. | NOT NULL UNIQUE |
 | Organization_Name | VARCHAR(255) | The Account's optional Organization Name. | Default NULL |
+| Email | VARCHAR(255) | The unique email associated with an Account. | NOT NULL UNIQUE | 
+| Password | VARBINARY(255) | The string value of an Account's password, stored and verified using [Advanced Encryption Standard](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard). | NOT NULL | 
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
