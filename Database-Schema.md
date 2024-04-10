@@ -34,7 +34,7 @@ This page contains our MySQL database schema. Below is our E-R Diagram:
 The `Accounts` table contains individual account information. It connects with the ``, ``, and `` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Account_ID | INT | The **primary key** of the table. | NOT NULL AUTO_INCREMENT |
+| Account_ID | INT | The **primary key** of the table. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
 | Customer_ID | VARCHAR(40) | ;;; | Default NULL |
 | First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
 | Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
@@ -50,7 +50,7 @@ The `Accounts` table contains individual account information. It connects with t
 The `Brands` table contains tool brands, such as `Makita` or `DeWalt`.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Brand_Name | VARCHAR(255) | The **primary key** of the table; connects with the `Tools` table. | NOT NULL
+| Brand_Name | VARCHAR(255) | The **primary key** of the table; connects with the `Tools` table. | PRIMARY KEY NOT NULL
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
@@ -60,7 +60,7 @@ The `Brands` table contains tool brands, such as `Makita` or `DeWalt`.
 The `Categories` table contains tool categories, such as `Carpentry` or `Roofing`.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Category_ID | INT | The **primary key** of the table; connects with the `Tools` table. | NOT NULL UNIQUE AUTO_INCREMENT |
+| Category_ID | INT | The **primary key** of the table; connects with the `Tools` table. | PRIMARY KEY NOT NULL UNIQUE AUTO_INCREMENT |
 | Category_Name | VARCHAR(255) | The name of the category. | NOT NULL |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
@@ -71,7 +71,7 @@ The `Categories` table contains tool categories, such as `Carpentry` or `Roofing
 The `Current_Membership_Status` table contains membership statuses, such as ;;;;;;;.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Membership_Status | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | NOT NULL UNIQUE |
+| Membership_Status | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | PRIMARY KEY NOT NULL UNIQUE |
 | Membership_Status_Description | VARCHAR(255) | An optional description of a Membership Status. | Default NULL |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
@@ -82,7 +82,7 @@ The `Current_Membership_Status` table contains membership statuses, such as ;;;;
 The `Genders` table contains genders, such as `Female` and `Non-Binary`.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Gender_Code | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | NOT NULL UNIQUE AUTO_INCREMENT |
+| Gender_Code | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | PRIMARY KEY NOT NULL UNIQUE AUTO_INCREMENT |
 | Gender_Name | VARCHAR(255) | The name of the gender. | NOT NULL |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
@@ -185,7 +185,27 @@ The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`.
 The `Tools` table contains tool data objects.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Tool_ID | INT | The **primary key** of the table.|
+| Tool_ID | INT | The **primary key** of the table.| PRIMARY KEY NOT NULL UNSIGNED AUTO_INCREMENT |
+| Old_Tool_ID | VARCHAR(255) |  | DEFAULT NULL |
+| Tool_Name | VARCHAR(255) |  | NOT NULL |
+| Brand_Name | VARCHAR(255) |  | DEFAULT NULL |
+| Tool_Weight |  |  | DEFAULT NULL |
+| Tool_Size | VARCHAR(255) |  | DEFAULT NULL |
+| Home_Location | INT |  | NOT NULL UNSIGNED |
+| Current_Location | INT |  | NOT NULL UNSIGNED |
+| Location_Code | VARCHAR(255) |  | DEFAULT NULL |
+| Tool_Description |  |  | DEFAULT NULL |
+| Tool_Status | TINYINT |  | NOT NULL UNSIGNED |
+| Tool_Link | VARCHAR(2000) |  | DEFAULT NULL |  
+| Tool_Manual | VARCHAR(2000) |  | DEFAULT NULL |  
+| Tool_Loan_Fee |  |  | NOT NULL DEFAULT '0' |  
+| Default_Late_Fee |  |  | NOT NULL DEFAULT '1' |  
+| Default_Loan_Length | TINYINT |  | NOT NULL DEFAULT '7' |  
+| Renewal_Amount | TINYINT |  | NOT NULL DEFAULT '1' |  
+| Tool_Replacement_Cost |  |  | NOT NULL |  
+| Is_Floating | TINYINT(1) |  | NOT NULL |
+| Is_Featured | TINYINT(1) |  | NOT NULL DEFAULT '0' |  
+
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
