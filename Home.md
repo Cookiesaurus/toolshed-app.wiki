@@ -12,8 +12,6 @@ These pages contain tutorials for a new user to setup and operate this applicati
 * **Report Generation**: Create, view, schedule, and manage reports.
 * **Site Configuration**: Adjust and update website information and displays.
 
-***
-
 ## System Documentation
 This documentation is for developers and system administrators. These pages contain descriptions of the technical aspects of our system:
 * **Database Schema**: Schema diagram and table descriptions.
