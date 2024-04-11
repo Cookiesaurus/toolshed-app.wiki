@@ -15,6 +15,6 @@
 
 <br />
 
-[**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki/Home)
+[**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki/)
 
 <br />
