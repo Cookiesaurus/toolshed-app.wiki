@@ -13,4 +13,8 @@
 * [**Endpoints**](https://github.com/Cookiesaurus/toolshed-app/wiki/Endpoints)
 * [**Deployment**](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment)
 
-<br/>
+<br />
+
+[**Home Page**](https://github.com/Cookiesaurus/corkboard-app/wiki/Home)
+
+<br />
