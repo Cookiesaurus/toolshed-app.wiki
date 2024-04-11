@@ -5,7 +5,6 @@
 * [**Report Generation**](https://github.com/Cookiesaurus/toolshed-app/wiki/Report-Generation)
 * [**Site Configuration**](https://github.com/Cookiesaurus/toolshed-app/wiki/Site-Configuration)
 
-***
 # System Documentation
 * [**Database Schema**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema)
 * [**Front-End Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Front%E2%80%90End-Information)
