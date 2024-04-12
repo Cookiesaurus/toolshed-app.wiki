@@ -65,7 +65,7 @@ The `Accounts` table contains individual account information. It connects with t
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Brands
 The `Brands` table contains tool brands, such as `Makita` or `DeWalt`.
@@ -75,7 +75,7 @@ The `Brands` table contains tool brands, such as `Makita` or `DeWalt`.
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Categories
 The `Categories` table contains tool categories, such as `Carpentry` or `Roofing`.
@@ -86,7 +86,7 @@ The `Categories` table contains tool categories, such as `Carpentry` or `Roofing
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Current_Membership_Status
 The `Current_Membership_Status` table contains membership statuses, such as ;;;;;;;.
@@ -97,7 +97,7 @@ The `Current_Membership_Status` table contains membership statuses, such as ;;;;
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Genders
 The `Genders` table contains genders, such as `Female` and `Non-Binary`.
@@ -108,7 +108,7 @@ The `Genders` table contains genders, such as `Female` and `Non-Binary`.
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Gift_Cards
 The `Gift_Cards` table contains Gift Card data, such as the Membership Level of the gift card and an `Is_Applied` flag. It is connected to both the `Accounts` and the `Membership_Levels` tables.
@@ -120,7 +120,7 @@ The `Gift_Cards` table contains Gift Card data, such as the Membership Level of 
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Membership_Levels
 The `Membership_Levels` table contains membership levels, such as `Builder` and `Contractor`. It is connected to both the `Accounts` and `Gift_Cards` tables.
@@ -134,7 +134,7 @@ The `Membership_Levels` table contains membership levels, such as `Builder` and 
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Privilege_Levels
 The `Privilege_Levels` table contains the privilege levels accounts can have, such as `Manager` and `Admin`. It is connected to the `Accounts` table.
@@ -145,7 +145,7 @@ The `Privilege_Levels` table contains the privilege levels accounts can have, su
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Tool_Categories
 The `Tool_Categories` table contains tool categories, such as `Crafting` and `Masonry`. It is connected to both the `Categories` and the `Tools` tables.
@@ -156,7 +156,7 @@ The `Tool_Categories` table contains tool categories, such as `Crafting` and `Ma
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Tool_Locations
 The `Tool_Locations` table contains tool locations, such as `Mobile Unit - Thomas P. Ryan Center (Monday)` and `Main Location`. It is connected to the `Tools` table.
@@ -167,7 +167,7 @@ The `Tool_Locations` table contains tool locations, such as `Mobile Unit - Thoma
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Tool_Statuses
 The `Tool_Statuses` table contains tool statuses, such as `Checked Out` and `Maintenance`. It is connected to the `Tools` table.
@@ -178,7 +178,7 @@ The `Tool_Statuses` table contains tool statuses, such as `Checked Out` and `Mai
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Tool_Transactions
 The `Tool_Transactions` table contains tool transactions. It is connected to both the `Tools` and the `Transactions` tables.
@@ -189,7 +189,7 @@ The `Tool_Transactions` table contains tool transactions. It is connected to bot
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Tool_Types
 The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`. It is connected to both the `Tools` and the `Types` tables.
@@ -200,7 +200,7 @@ The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`.
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Tools
 The `Tools` table contains tool data objects.
@@ -230,7 +230,7 @@ The `Tools` table contains tool data objects.
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Transaction_Types
 The `Transaction_Types` table contains transaction types, such as `Membership Renewal` and `Tool Return`. It is connected to the `Transactions` table.
@@ -241,7 +241,7 @@ The `Transaction_Types` table contains transaction types, such as `Membership Re
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Transactions
 The `Transactions` table contains transaction data objects. It connects with the `Tool_Transactions`, `Transaction_Types`, and `Accounts` tables.
@@ -259,7 +259,7 @@ The `Transactions` table contains transaction data objects. It connects with the
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Types
 The `Types` table contains tool types, such as `Axes` and `Screwdriver Sets`. It connects with the `Tool_Types` table.
@@ -270,7 +270,7 @@ The `Types` table contains tool types, such as `Axes` and `Screwdriver Sets`. It
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Waivers
 The `Waivers` table contains waiver data objects.
