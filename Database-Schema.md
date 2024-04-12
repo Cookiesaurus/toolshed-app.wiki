@@ -40,7 +40,7 @@ The `Accounts` table contains individual account information. It connects with t
 | First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
 | Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
 | DOB | DATE | The Account's birth date. | NOT NULL |
-| Gender_Code | TINYINT | A **foreign key** which connects with the `Genders` table. | NOT NULL UNIQUE |
+| Gender_Code | TINYINT | The integer code of the Account's gender; connects with the `Genders` table as a **foreign key**. | NOT NULL UNIQUE |
 | Organization_Name | VARCHAR(255) | The Account's optional Organization Name. | Default NULL |
 | Email | VARCHAR(255) | The unique email associated with an Account. | NOT NULL UNIQUE | 
 | Password | VARBINARY(255) | The string value of an Account's password, stored and verified using [Advanced Encryption Standard](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard). | NOT NULL |
