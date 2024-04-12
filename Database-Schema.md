@@ -29,7 +29,7 @@ This page contains our MySQL database schema. The Database is named `SEAC_Tool_S
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-***
+<br/>
 
 ## Accounts
 The `Accounts` table contains individual account information. It connects with the ``, ``, and `` tables.
