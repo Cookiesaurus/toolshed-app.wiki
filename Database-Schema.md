@@ -1,4 +1,4 @@
-This page contains our MySQL database schema. Below is our E-R Diagram:
+This page contains our MySQL database schema. The Database is named `SEAC_Tool_Shed`. Below is our E-R Diagram:
 
 ![Tool Shed E-R Diagram](https://github.com/Cookiesaurus/toolshed-app/assets/91093846/e109dd5c-7a76-4615-af1b-8d731224b5e4)
 
@@ -35,7 +35,7 @@ This page contains our MySQL database schema. Below is our E-R Diagram:
 The `Accounts` table contains individual account information. It connects with the ``, ``, and `` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Account_ID | INT | The **primary key** of the table. A unique identifier for each Tool Shed Account. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
+| Account_ID | INT | The **primary key** of the table. A unique ID for each Tool Shed Account. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
 | Customer_ID | VARCHAR(40) | ;;; | Default NULL |
 | First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
 | Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
@@ -123,11 +123,11 @@ The `Gift_Cards` table contains Gift Card data, such as the Membership Level of 
 ***
 
 ## Membership_Levels
-The `Membership_Levels` table contains membership levels, such as `Builder` and `Inactive`. It is connected to both the `Accounts` and `Gift_Cards` tables.
+The `Membership_Levels` table contains membership levels, such as `Builder` and `Contractor`. It is connected to both the `Accounts` and `Gift_Cards` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Membership_Level | TINYINT UNSIGNED | The **primary key** of the table; connects with the `Accounts` table. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
-| Membership_Title | VARCHAR(255) | The name of the membership level, such as `Tinker`. | NOT NULL |
+| Membership_Level | TINYINT UNSIGNED | The **primary key** of the table; connects with the `Accounts` table. Stores the unique ID for each membership level: 1 is `Registration`, 2 is `Tinkerer`, etc. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
+| Membership_Title | VARCHAR(255) | The name of the membership level, such as `MacGyver`. | NOT NULL |
 | Membership_Price | FLOAT | The annual purchase price of the membership. | NOT NULL |
 | Max_Tool_Checkout | INT UNSIGNED | The maximum number of tools that can be checked out under the membership level. | NOT NULL |
 | Is_Organizational | TINYINT(1) | A flag indicating whether a membership level is organizational, and therefore invisible to non-organization Accounts. | NOT NULL |
