@@ -56,7 +56,7 @@ The `Accounts` table contains individual account information. It connects with t
 | Secondary_Phone_Number | CHAR(10) | An optional secondary 10-digit phone number. |  |
 | Account_Creation_Date | DATE | The current date on the day of the Account's creation. | NOT NULL DEFAULT (CURRENT_DATE()) |
 | Account_Notes | TEXT | Any notes for the Account that may be important for staff. Not visible to the holder of the Account. | |
-| Membership_Level | TINYINT UNSIGNED | The integer code value associated with the Account; connects with the `Membership_Levels` table as a **foreign key**. This field is populated upon membership sign-up. | NOT NULL |
+| Membership_Level | TINYINT UNSIGNED | The integer code value associated with the Account's Membership Level; connects with the `Membership_Levels` table as a **foreign key**. This field is populated upon membership sign-up. | NOT NULL |
 | Membership_Status | TINYINT UNSIGNED | The integer code value associated with the active/inactive status of an Account, default Active; connects with the `Current_Membership_Status` table as a **foreign key**. | NOT NULL DEFAULT '1' |
 | Membership_Auto_Renewal | BOOL | The boolean value associated with auto membership renewal, default `false`. | NOT NULL DEFAULT '0' |
 | Membership_Creation_Date | DATE | The date when a membership is activated, defaulted to the current date when Registration status is set; updates when a new membership is selected. | NOT NULL DEFAULT (CURRENT_DATE()) |
@@ -68,20 +68,20 @@ The `Accounts` table contains individual account information. It connects with t
 <br/>
 
 ## Brands
-The `Brands` table contains tool brands, such as `Makita` or `DeWalt`.
+The `Brands` table contains tool brands, such as `Makita` or `DeWalt`. It connects with the `Tools` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Brand_Name | VARCHAR(255) | The **primary key** of the table; connects with the `Tools` table. | PRIMARY KEY NOT NULL
+| Brand_Name | VARCHAR(255) | The **primary key** of the table, and the name of the brand. | PRIMARY KEY NOT NULL
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
 <br/>
 
 ## Categories
-The `Categories` table contains tool categories, such as `Carpentry` or `Roofing`.
+The `Categories` table contains tool categories, such as `Carpentry` or `Roofing`. It connects with the `Tools` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Category_ID | INT | The **primary key** of the table; connects with the `Tools` table. | PRIMARY KEY NOT NULL UNIQUE AUTO_INCREMENT |
+| Category_ID | INT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL UNIQUE AUTO_INCREMENT |
 | Category_Name | VARCHAR(255) | The name of the category. | NOT NULL |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
@@ -89,10 +89,10 @@ The `Categories` table contains tool categories, such as `Carpentry` or `Roofing
 <br/>
 
 ## Current_Membership_Status
-The `Current_Membership_Status` table contains membership statuses, such as ;;;;;;;.
+The `Current_Membership_Status` table contains the two membership statuses, `Active` and `Inactive`. It connects with the `Accounts` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Membership_Status | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | PRIMARY KEY NOT NULL UNIQUE |
+| Membership_Status | TINYINT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL UNIQUE |
 | Membership_Status_Description | VARCHAR(255) | An optional description of a Membership Status. | Default NULL |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
@@ -100,10 +100,10 @@ The `Current_Membership_Status` table contains membership statuses, such as ;;;;
 <br/>
 
 ## Genders
-The `Genders` table contains genders, such as `Female` and `Non-Binary`.
+The `Genders` table contains genders, such as `Female` and `Non-Binary`. It connects with the `Accounts` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Gender_Code | TINYINT | The **primary key** of the table; connects with the `Accounts` table. | PRIMARY KEY NOT NULL UNIQUE AUTO_INCREMENT |
+| Gender_Code | TINYINT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL UNIQUE AUTO_INCREMENT |
 | Gender_Name | VARCHAR(255) | The name of the gender. | NOT NULL |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
@@ -111,19 +111,20 @@ The `Genders` table contains genders, such as `Female` and `Non-Binary`.
 <br/>
 
 ## Gift_Cards
-The `Gift_Cards` table contains Gift Card data, such as the Membership Level of the gift card and an `Is_Applied` flag. It is connected to both the `Accounts` and the `Membership_Levels` tables.
+The `Gift_Cards` table contains Gift Card data, such as the Membership Level of the gift card and an `Is_Applied` flag. It connects with the `Accounts` and the `Membership_Levels` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Account_ID | INT | A **primary key** of the table; the unique ID of a gift card's assigned Account. | PRIMARY KEY NOT NULL UNIQUE |
-| Card_Code | CHAR(6) | A **primary key** of the table; the randomly-generated activation code of the gift card. | PRIMARY KEY NOT NULL DEFAULT lpad(floor((rand() * 999999.99)),6,_utf8mb4'0')| Membership_Level | TINYINT | The level of the membership associated with the gift card. | NOT NULL UNIQUE |
-| Is_Applied | TINYINT(1) | A flag indicating whether a gift card has been redeemed. | NOT NULL DEFAULT '0'|
+| Account_ID | INT UNSIGNED | A **primary key** of the table; the unique ID of a gift card's assigned Account. Connects with the `Accounts` table as a **foreign key**. | PRIMARY KEY NOT NULL UNIQUE |
+| Card_Code | CHAR(6) | A **primary key** of the table; the randomly-generated 6-digit activation code of the gift card, emailed to the Account. | PRIMARY KEY NOT NULL DEFAULT lpad(floor((rand() * 999999.99)),6,_utf8mb4'0')| 
+| Membership_Level | TINYINT UNSIGNED | The integer code value associated with the gift card's Membership Level; connects with the `Membership_Levels` table as a **foreign key**. | NOT NULL |
+| Is_Applied | BOOL | A flag indicating whether a gift card has been redeemed already, default `false`. | NOT NULL DEFAULT '0'|
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
 <br/>
 
 ## Membership_Levels
-The `Membership_Levels` table contains membership levels, such as `Builder` and `Contractor`. It is connected to both the `Accounts` and `Gift_Cards` tables.
+The `Membership_Levels` table contains membership levels, such as `Builder` and `Contractor`. It connects with the `Accounts` and `Gift_Cards` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Membership_Level | TINYINT UNSIGNED | The **primary key** of the table; connects with the `Accounts` table. Stores the unique ID for each membership level: 1 is `Registration`, 2 is `Tinkerer`, etc. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
@@ -137,7 +138,7 @@ The `Membership_Levels` table contains membership levels, such as `Builder` and 
 <br/>
 
 ## Privilege_Levels
-The `Privilege_Levels` table contains the privilege levels accounts can have, such as `Manager` and `Admin`. It is connected to the `Accounts` table.
+The `Privilege_Levels` table contains the privilege levels accounts can have, such as `Manager` and `Admin`. It connects with the `Accounts` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Privilege_Level | TINYINT UNSIGNED | The **primary key** of the table; connects with the `Accounts` table. | PRIMARY KEY NOT NULL |
@@ -148,7 +149,7 @@ The `Privilege_Levels` table contains the privilege levels accounts can have, su
 <br/>
 
 ## Tool_Categories
-The `Tool_Categories` table contains tool categories, such as `Crafting` and `Masonry`. It is connected to both the `Categories` and the `Tools` tables.
+The `Tool_Categories` table contains tool categories, such as `Crafting` and `Masonry`. It connects with the `Categories` and the `Tools` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Tool_ID | INT UNSIGNED | A **primary key** of the table; connects with the `Tools` table as a **foreign key**. | PRIMARY KEY NOT NULL |
@@ -159,7 +160,7 @@ The `Tool_Categories` table contains tool categories, such as `Crafting` and `Ma
 <br/>
 
 ## Tool_Locations
-The `Tool_Locations` table contains tool locations, such as `Mobile Unit - Thomas P. Ryan Center (Monday)` and `Main Location`. It is connected to the `Tools` table.
+The `Tool_Locations` table contains tool locations, such as `Mobile Unit - Thomas P. Ryan Center (Monday)` and `Main Location`. It connects with the `Tools` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Tool_Location | INT UNSIGNED | The **primary key** of the table; connects with the `Tools` table to check on `Current_Location` and `Home_Location`. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
@@ -170,10 +171,10 @@ The `Tool_Locations` table contains tool locations, such as `Mobile Unit - Thoma
 <br/>
 
 ## Tool_Statuses
-The `Tool_Statuses` table contains tool statuses, such as `Checked Out` and `Maintenance`. It is connected to the `Tools` table.
+The `Tool_Statuses` table contains tool statuses, such as `Checked Out` and `Maintenance`. It connects with the `Tools` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Tool_Status | TINYINT UNSIGNED | The **primary key** of the table; connects with the `Tools` table to check on `Current_Location` and `Home_Location`. | PRIMARY KEY NOT NULL |
+| Tool_Status | TINYINT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL |
 | Tool_Status_Details | VARCHAR(255) | The label of the tool status, such as `Available`. | NOT NULL |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
@@ -181,7 +182,7 @@ The `Tool_Statuses` table contains tool statuses, such as `Checked Out` and `Mai
 <br/>
 
 ## Tool_Transactions
-The `Tool_Transactions` table contains tool transactions. It is connected to both the `Tools` and the `Transactions` tables.
+The `Tool_Transactions` table contains tool transactions. It connects with both the `Tools` and the `Transactions` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Tool_ID | INT UNSIGNED | A **primary key** of the table; connects with the `Tools` table as a **foreign key**. | PRIMARY KEY NOT NULL |
@@ -192,7 +193,7 @@ The `Tool_Transactions` table contains tool transactions. It is connected to bot
 <br/>
 
 ## Tool_Types
-The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`. It is connected to both the `Tools` and the `Types` tables.
+The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`. It connects with both the `Tools` and the `Types` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Tool_ID | INT UNSIGNED | A **primary key** of the table; connects with the `Tools` table as a **foreign key**. | PRIMARY KEY NOT NULL |
@@ -203,20 +204,20 @@ The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`.
 <br/>
 
 ## Tools
-The `Tools` table contains tool data objects.
+The `Tools` table contains tool data objects. It connects with the ``, ``, ``, and `` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Tool_ID | INT UNSIGNED | The **primary key** of the table.| PRIMARY KEY NOT NULL AUTO_INCREMENT |
-| Old_Tool_ID | VARCHAR(255) |  | DEFAULT NULL |
-| Tool_Name | VARCHAR(255) |  | NOT NULL |
-| Brand_Name | VARCHAR(255) |  | DEFAULT NULL |
-| Tool_Weight |  |  | DEFAULT NULL |
-| Tool_Size | VARCHAR(255) |  | DEFAULT NULL |
-| Home_Location | INT UNSIGNED |  | NOT NULL |
-| Current_Location | INT UNSIGNED |  | NOT NULL |
-| Location_Code | VARCHAR(255) |  | DEFAULT NULL |
-| Tool_Description |  |  | DEFAULT NULL |
-| Tool_Status | TINYINT UNSIGNED |  | NOT NULL |
+| Tool_ID | INT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
+| Old_Tool_ID | VARCHAR(255) | A field used for data migration. | DEFAULT NULL |
+| Tool_Name | VARCHAR(255) | The name of the tool. | NOT NULL |
+| Brand_Name | VARCHAR(255) | The brand of the tool; connects with the `Brands` table as a **foreign key**. | DEFAULT NULL |
+| Tool_Weight | FLOAT | The weight of the tool, in pounds. | DEFAULT NULL |
+| Tool_Size | VARCHAR(255) | The size of the tool, in inches. | DEFAULT NULL |
+| Home_Location | INT UNSIGNED | The location where the tool is meant to be returned; connects with the `Tool_Locations` table as a **foreign key**. | NOT NULL |
+| Current_Location | INT UNSIGNED | The current location of the tool, which will be the same as `Home_Location` unless the tool has been classified as `Floating`; connects with the `Tool_Locations` table as a **foreign key**. | NOT NULL |
+| Location_Code | VARCHAR(255) | The descriptor of the tool's current, specific location (i.e, `In Drawer 4C`). | DEFAULT NULL |
+| Tool_Description | TEXT | Details regarding the tool. | |
+| Tool_Status | TINYINT UNSIGNED | The status of the tool, such as `Available` or `Checked Out`; connects with the `Tool_Statuses` table as a **foreign key**. | NOT NULL |
 | Tool_Link | VARCHAR(2000) |  | DEFAULT NULL |  
 | Tool_Manual | VARCHAR(2000) |  | DEFAULT NULL |  
 | Tool_Loan_Fee |  |  | NOT NULL DEFAULT '0' |  
@@ -227,13 +228,12 @@ The `Tools` table contains tool data objects.
 | Is_Floating | TINYINT(1) |  | NOT NULL |
 | Is_Featured | TINYINT(1) |  | NOT NULL DEFAULT '0' |  
 
-
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
 <br/>
 
 ## Transaction_Types
-The `Transaction_Types` table contains transaction types, such as `Membership Renewal` and `Tool Return`. It is connected to the `Transactions` table.
+The `Transaction_Types` table contains transaction types, such as `Membership Renewal` and `Tool Return`. It connects with the `Transactions` table.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Transaction_Type| TINYINT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL |
@@ -273,7 +273,7 @@ The `Types` table contains tool types, such as `Axes` and `Screwdriver Sets`. It
 <br/>
 
 ## Waivers
-The `Waivers` table contains waiver data objects.
+The `Waivers` table contains the waiver data objects necessary for the SEAC Tool Shed. Currently, those are the `Tool Waiver and Indemnification` and `Tool Lending Agreement`.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Waiver_ID | INT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL |
