@@ -32,11 +32,11 @@ This page contains our MySQL database schema. The Database is named `SEAC_Tool_S
 <br/>
 
 ## Accounts
-The `Accounts` table contains individual account information. It connects with the `Current_Membership_Status`, ``Genders`, `Gift_Cards`, `Membership_Levels`, `Privilege_Levels`, and `Transactions` tables.
+The `Accounts` table contains individual account information. It connects with the `Current_Membership_Status`, `Genders`, `Gift_Cards`, `Membership_Levels`, `Privilege_Levels`, and `Transactions` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Account_ID | INT | The **primary key** of the table; connects with the `927342983429634` tables. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
-| Customer_ID | VARCHAR(40) | 7293q485632765987236987234659876234 | Default NULL |
+| Account_ID | INT | The **primary key** of the table. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
+| Customer_ID | VARCHAR(40) | The ID for the Account's Square customer data. | Default NULL |
 | First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
 | Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
 | DOB | DATE | The Account's birth date. | NOT NULL |
