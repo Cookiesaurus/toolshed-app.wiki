@@ -1,5 +1,7 @@
 ## Back-End Structure
 The structure of the project directory is as follows:
+<details>
+<summary>Show/Hide Project Directory</summary>
 
 ```
 │root
@@ -30,13 +32,59 @@ The structure of the project directory is as follows:
 │   │   └── page.js
 │   ├── admin
 │   │   ├── customers
-|   |   │   ├── error.js
-|   |   │   ├── error.js
+|   |   │   ├── createuser
+|   |   │   │   ├── error.js
+|   |   |   │   └── page.js
+|   |   │   ├── edit
+|   |   |   │   └── page.js
+|   |   │   ├── loan
+|   |   │   │   ├── details
+|   |   |   |   │   └── page.js
+|   |   |   │   └── page.js
+|   |   │   ├── transactions
+|   |   |   │   └── page.js
 │   │   │   └── page.js
 │   │   ├── dashboard
 |   |   │   ├── layout.js
 │   │   │   └── page.js
+|   |   ├── inventory
+|   |   │   ├── checkin
+|   |   |   │   └── page.js
+|   |   │   ├── checkout
+|   |   |   │   └── page.js
+|   |   │   ├── edit
+|   |   |   │   └── page.js
+|   |   │   ├── new_item
+|   |   |   │   └── page.js
+│   │   │   └── page.js
+│   │   ├── reports
+|   |   │   ├── custom
+|   |   |   │   └── page.js
+|   |   │   ├── items
+|   |   |   │   └── page.js
+|   |   │   ├── loans
+|   |   |   │   └── page.js
+|   |   │   ├── maintenance
+|   |   |   │   └── page.js
+|   |   │   ├── membership
+|   |   |   │   └── page.js
+|   |   │   ├── revenue
+|   |   |   │   └── page.js
+│   │   │   └── layout.js
+|   |   ├── dashboard.css
 │   │   └── layout.js
+│   ├── api
+│   ├── config
+│   ├── cronjob
+│   ├── css
+│   ├── giftcard
+│   ├── inventory
+│   ├── login
+│   ├── logout
+│   ├── payment
+│   ├── public
+│   ├── sign-up
+│   ├── subscription
 │   ├── globals.css
 │   ├── layout.js
 │   ├── lib.js
@@ -66,9 +114,17 @@ The structure of the project directory is as follows:
 ├── Accounts_ToolShed.xls
 ├── Accounts_ToolShed.xlsx
 ├── env.download
+├── Gate_Review_2_Tools.xlsx
 ├── jsconfig.json
-└── .gitignore
+├── middleware.js
+├── next.config.js
+├── package.json
+├── README.md
+├── SEAC_Tool_Shed_Inventory.xls
+└── the-tool-shed-logo-transparent-bg.png
 ```
+
+</details>
 
 ### `app`
 
