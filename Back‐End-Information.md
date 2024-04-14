@@ -1,5 +1,59 @@
 ## Back-End Structure
+The structure of the project directory is as follows:
 
+```
+│root
+│
+├── actions
+│   ├── actions.js
+│   ├── addNewUser.js
+│   ├── adminActions.js
+│   └── squareActions.js
+├── app
+│   ├── account
+│   │   ├── giftcard
+│   │   │   └── page.js
+│   │   └── layout.js
+│   ├── account
+│   │   ├── account
+│   │   │   └── account
+│   │   └── account
+│   ├── account
+│   │   ├── account
+│   │   │   └── account
+│   │   └── account
+│   ├── globals.css
+│   ├── layout.js
+│   ├── lib.js
+│   ├── not-found.js
+│   └── page.js
+├── components
+│   ├── css
+│   │   ├── **/*.css
+│   ├── images
+│   ├── js
+│   └── index.html
+├── Database
+│   ├── accountmigration.py
+│   ├── datamigration.py
+│   ├── Needed_Queries.sql
+│   ├── SEAC Tool Shed with Customer column.sql
+│   ├── SEAC_Tool_Shed_Database_Schema.mwb
+│   └── SEAC_Tool_Shed.sql
+├── lib
+│   ├── actions
+│   │   └── formHandler.js
+│   └── index.html
+├── node_modules
+│   └── ...
+├── .eslintrc.json
+├── .gitignore
+├── Accounts_ToolShed.xls
+├── Accounts_ToolShed.xlsx
+├── env.download
+├── jsconfig.json
+└── .gitignore
+```
 
 ### `app`
 
