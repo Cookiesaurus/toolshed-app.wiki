@@ -4,8 +4,6 @@ The SEAC Toolshed application is an interface and database application for the T
 
 Here's where you can find tutorials for the setup and operation of this application, as well as project documentation for technical aspects. See the sidebar for links to each page.
 
-<br>
-
 ## Tutorials
 These pages contain tutorials for a new user to setup and operate this application:
 * **User Management**: Create, view, edit, and delete User Accounts.
