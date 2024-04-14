@@ -1,7 +1,7 @@
 ## Back-End Structure
 The structure of the project directory is as follows:
 <details>
-<summary>Show/Hide Project Directory</summary>
+<summary><strong>Show/Hide Project Directory</strong></summary>
 
 ```
 │root
