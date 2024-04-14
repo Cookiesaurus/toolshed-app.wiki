@@ -281,3 +281,5 @@ The `Waivers` table contains the waiver data objects necessary for the SEAC Tool
 | Waiver_Details | TEXT | The text of the waiver. | NOT NULL |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
+
+<br/>
