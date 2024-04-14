@@ -34,12 +34,12 @@ The `Accounts` table contains individual account information. It connects with t
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Account_ID | INT | The **primary key** of the table. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
-| Customer_ID | VARCHAR(40) | The ID for the Account's Square customer data. | Default NULL |
+| Customer_ID | VARCHAR(40) | The ID for the Account's Square customer data. | DEFAULT NULL |
 | First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
 | Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
 | DOB | DATE | The Account's birth date. | NOT NULL |
 | Gender_Code | TINYINT UNSIGNED | The integer code of the Account's gender; connects with the `Genders` table as a **foreign key**. | NOT NULL UNIQUE |
-| Organization_Name | VARCHAR(255) | The Account's optional Organization Name. | Default NULL |
+| Organization_Name | VARCHAR(255) | The Account's optional Organization Name. | DEFAULT NULL |
 | Email | VARCHAR(255) | The unique email associated with an Account. | NOT NULL UNIQUE | 
 | Password | VARBINARY(255) | The string value of an Account's password, stored and verified using [Advanced Encryption Standard](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard). | NOT NULL |
 | Phone_Number | CHAR(10) | The 10-digit code of an Account's associated phone number. | NOT NULL |
@@ -91,7 +91,7 @@ The `Current_Membership_Status` table contains the two membership statuses, `Act
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Membership_Status | TINYINT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL UNIQUE |
-| Membership_Status_Description | VARCHAR(255) | An optional description of a Membership Status. | Default NULL |
+| Membership_Status_Description | VARCHAR(255) | An optional description of a Membership Status. | DEFAULT NULL |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
