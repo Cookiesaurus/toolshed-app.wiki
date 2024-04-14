@@ -40,11 +40,11 @@ The `Accounts` table contains individual account information. It connects with t
 | First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
 | Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
 | DOB | DATE | The Account's birth date. | NOT NULL |
-| Gender_Code | TINYINT | The integer code of the Account's gender; connects with the `Genders` table as a **foreign key**. | NOT NULL UNIQUE |
+| Gender_Code | TINYINT UNSIGNED | The integer code of the Account's gender; connects with the `Genders` table as a **foreign key**. | NOT NULL UNIQUE |
 | Organization_Name | VARCHAR(255) | The Account's optional Organization Name. | Default NULL |
 | Email | VARCHAR(255) | The unique email associated with an Account. | NOT NULL UNIQUE | 
 | Password | VARBINARY(255) | The string value of an Account's password, stored and verified using [Advanced Encryption Standard](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard). | NOT NULL |
-| Phone_Number | CHAR(10 | The 10-digit code of an Account's associated phone number. | NOT NULL |
+| Phone_Number | CHAR(10) | The 10-digit code of an Account's associated phone number. | NOT NULL |
 | Address_Line1 | VARCHAR(255) | The first line of an Account's address. | NOT NULL | 
 | Address_Line2 | VARCHAR(255) | The optional second line of an Account's address. | |
 | City | VARCHAR(255) | The name of the city associated with the address. | NOT NULL |
@@ -59,7 +59,7 @@ The `Accounts` table contains individual account information. It connects with t
 | Membership_Level | TINYINT UNSIGNED | The integer code value associated with the Account. This field is populated upon membership sign-up. | NOT NULL |
 | Membership_Status | TINYINT UNSIGNED | The integer code value associated with the active/inactive status of an Account, default Active; connects with the `Membership_Status` table as a **foreign key**. | NOT NULL DEFAULT '1' |
 | Membership_Auto_Renewal | BOOL | The boolean value associated with auto membership renewal, default `false`. | NOT NULL DEFAULT '0' |
-| Membership_Creation_Date | DATE | The date when a membership is activated, defaulted to the current date when Registration status is set; updates when a new membership is selected. | (CURRENT_DATE()) |
+| Membership_Creation_Date | DATE | The date when a membership is activated, defaulted to the current date when Registration status is set; updates when a new membership is selected. | NOT NULL DEFAULT (CURRENT_DATE()) |
 | Membership_Expiration_Date | DATE | The date when a membership expires, defaulted to the current date when Registration status is set plus one year; updates once a new membership is selected. | NOT NULL DEFAULT (DATE_ADD(CURRENT_DATE(), INTERVAL 1 YEAR)) |
 | Privilege_Level | TINYINT UNSIGNED | The integer code value associated with the privilege status of an Account; connects with the `Privileges_Level` table as a **foreign key**. 1 = Customer, 2 = Volunteer, 3 = Employee, 4 = Manager, 5 = Administrator. Defaults to Customer unless specified by an Employee or higher. |
 
