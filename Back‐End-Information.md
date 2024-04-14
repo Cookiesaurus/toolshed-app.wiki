@@ -126,7 +126,7 @@ The structure of the project directory is as follows:
 
 </details>
 
-### `app`
+## `/app`
 
 The `app` directory contains virtually all code related to the application's back-end functionality within its directories and files. `globals.css`, `layout.js`, `lib.js`, `not-found.js`, and `page.js` contain global components and styles for the entire application.
 
@@ -134,21 +134,7 @@ Sub-directories of `app`, such as `giftcard`, are (or contain) individual web-pa
 
 Some sub-directories of `app` have their own sub-directories, like `account` and `inventory`. These sub-directories only contain `page.js` and inherit a parental `layout.js`.
 
-* **`/account`**: The account page and its sub-pages, `app/account/profile` and `app/account/rentals`.
-* **`/addcard`**: .
-* **`/admin`**: The admin main page and dashboard, `app/admin/dashboard`.
-* **`/api`**:
-* **`/config`**:
-* **`/cronjob`**:
-* **`/css`**: Style sheets (such as `login.css`) and components (such as `slideshow.css`).
-* **`/giftcard`**:
-* **`/inventory`**:
-* **`/login`**:
-* **`/logout`**:
-* **`/payment`**:
-* **`/public`**: The site's slideshow configuration, `app/public/data/slidedata.json`, and the site's global image data, `app/public/images`.
-* **`/sign-up`**:
-* **`/subscription`**:
+## `/components`
 
 <br/>
 
