@@ -132,7 +132,7 @@ The `app` directory contains virtually all code related to the application's bac
 
 Sub-directories of `app`, such as `giftcard`, are (or contain) individual web-pages of this application. Webpage sub-directories will generally have a `layout.js` and `page.js` for display and functionality, respectively. 
 
-Some sub-directories of `app` have their own sub-directories, like `account` and `inventory`. These sub-directories may only contain `page.js` and inherit a different (usually parental) `layout.js`.
+Some sub-directories of `app` have their own sub-directories, like `account` and `inventory`. These sub-directories only contain `page.js` and inherit a parental `layout.js`.
 
 * **`/account`**: The account page and its sub-pages, `app/account/profile` and `app/account/rentals`.
 * **`/addcard`**: .
