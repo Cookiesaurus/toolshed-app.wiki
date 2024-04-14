@@ -134,7 +134,13 @@ Sub-directories of `app`, such as `giftcard`, are (or contain) individual web-pa
 
 Some sub-directories of `app` have their own sub-directories, like `account` and `inventory`. These sub-directories only contain `page.js` and inherit a parental `layout.js`.
 
+<br/>
+
 ## `/components`
+
+The `components` directory contains user interface components, such as `Footer.js` and `AdminSideBar.js`.
+
+Sub-directories of `components`, such as `FormComponents` and `PopularTools`, have one or more component files in them, such as `FormComponents/newUserSchema.js` and `PopularTools/PopularTools.js`. `components/admin` has its own sub-directories to store groups of component files, such as `admin/reports/RevenueReport.js` and `admin/tools/AdminInventory.js`.
 
 <br/>
 
