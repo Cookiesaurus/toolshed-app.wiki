@@ -4,6 +4,8 @@ The SEAC Toolshed application is an interface and database application for the T
 
 Here's where you can find tutorials for the setup and operation of this application, as well as project documentation for technical aspects. See the sidebar for links to each page.
 
+<br>
+
 ## Tutorials
 These pages contain tutorials for a new user to setup and operate this application:
 * **User Management**: Create, view, edit, and delete User Accounts.
@@ -11,6 +13,8 @@ These pages contain tutorials for a new user to setup and operate this applicati
 * **Loans**: Initiate, cancel, refund, and resolve Loans.
 * **Report Generation**: Create, view, schedule, and manage reports.
 * **Site Configuration**: Adjust and update website information and displays.
+
+<br>
 
 ## System Documentation
 This documentation is for developers and system administrators. These pages contain descriptions of the technical aspects of our system:
@@ -20,3 +24,5 @@ This documentation is for developers and system administrators. These pages cont
 * **AWS Information**: 
 * **Endpoints**: Endpoint information and details.
 * **Deployment**: Basic deployment and configuration. For more information, see our [Deployment Plan]().
+
+<br>
