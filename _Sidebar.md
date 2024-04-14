@@ -1,6 +1,6 @@
 ### 🏠 [**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki/)
 
-<br>
+***
 
 # 📚 Tutorials
 * [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)
