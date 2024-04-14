@@ -214,7 +214,7 @@ The full file structure of the project directory is as follows:
 ├── lib
 │   ├── actions
 │   │   └── formHandler.js
-│   └── index.html
+│   └── registry.js
 ├── node_modules
 │   └── ...
 ├── .eslintrc.json
@@ -259,6 +259,12 @@ The `Database` directory contains database queries and models. [View the Source 
 
 <br>
 
-## Additional Information
+## `/lib`
+
+<br>
+
+
+## Root Files
+[mention and link node_modules, gitignore, xls, etc.]
 
 <br>
