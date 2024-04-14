@@ -204,7 +204,7 @@ The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`.
 <br/>
 
 ## Tools
-The `Tools` table contains tool data objects. It connects with the ``, ``, ``, and `` tables.
+The `Tools` table contains tool data objects. It connects with the `Brands`, `Tool_Categories`, `Tool_Locations`, `Tool_Statuses`, and `Tool_Types` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
 | Tool_ID | INT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
@@ -218,15 +218,15 @@ The `Tools` table contains tool data objects. It connects with the ``, ``, ``, a
 | Location_Code | VARCHAR(255) | The descriptor of the tool's current, specific location (i.e, `In Drawer 4C`). | DEFAULT NULL |
 | Tool_Description | TEXT | Details regarding the tool. | |
 | Tool_Status | TINYINT UNSIGNED | The status of the tool, such as `Available` or `Checked Out`; connects with the `Tool_Statuses` table as a **foreign key**. | NOT NULL |
-| Tool_Link | VARCHAR(2000) |  | DEFAULT NULL |  
-| Tool_Manual | VARCHAR(2000) |  | DEFAULT NULL |  
-| Tool_Loan_Fee |  |  | NOT NULL DEFAULT '0' |  
-| Default_Late_Fee |  |  | NOT NULL DEFAULT '1' |  
-| Default_Loan_Length | TINYINT |  | NOT NULL DEFAULT '7' |  
-| Renewal_Amount | TINYINT |  | NOT NULL DEFAULT '1' |  
-| Tool_Replacement_Cost |  |  | NOT NULL |  
-| Is_Floating | TINYINT(1) |  | NOT NULL |
-| Is_Featured | TINYINT(1) |  | NOT NULL DEFAULT '0' |  
+| Tool_Link | VARCHAR(2000) | The link to a tool's image. | DEFAULT NULL |  
+| Tool_Manual | VARCHAR(2000) | The link to a tool's manual. | DEFAULT NULL |  
+| Tool_Loan_Fee | FLOAT | The monetary value of loaning a tool, in USD ($xx.xx). | NOT NULL DEFAULT '0' |  
+| Default_Late_Fee | FLOAT | The monetary amount to be charged to a user every day a tool is overdue, until either returned or fully charged. | NOT NULL DEFAULT '1' |  
+| Default_Loan_Length | TINYINT UNSIGNED | The length of a tool's loan period before it must be returned, defaulted to seven days. | NOT NULL DEFAULT '7' |  
+| Renewal_Amount | TINYINT | The amount of times a loan may be extended, defaulted to once. | NOT NULL DEFAULT '1' |  
+| Tool_Replacement_Cost | FLOAT | The monetary cost to replace a tool entirely. | NOT NULL |  
+| Is_Floating | BOOL | A flag indicating whether a tool must be returned to its home location. | NOT NULL |
+| Is_Featured | BOOL | A flag indicating whether a tool is featured on the main page. | NOT NULL DEFAULT '0' |  
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
