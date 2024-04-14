@@ -233,6 +233,12 @@ The full file structure of the project directory is below.
 ```
 </details>
 
+## `/admin`
+
+The `admin` directory contains 
+
+<br>
+
 ## `/app`
 
 The `app` directory contains virtually all code related to the application's back-end functionality within its directories and files. `globals.css`, `layout.js`, `lib.js`, `not-found.js`, and `page.js` contain global components and styles for the entire application.
