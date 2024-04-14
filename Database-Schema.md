@@ -27,9 +27,7 @@ This page contains our MySQL database schema. The Database is named `SEAC_Tool_S
 * [Types](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#types)
 * [Tools](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tools)
 
-[(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
-
-<br/>
+<br>
 
 ## Accounts
 The `Accounts` table contains individual account information. It connects with the `Current_Membership_Status`, `Genders`, `Gift_Cards`, `Membership_Levels`, `Privilege_Levels`, and `Transactions` tables.
@@ -65,7 +63,7 @@ The `Accounts` table contains individual account information. It connects with t
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Brands
 The `Brands` table contains tool brands, such as `Makita` or `DeWalt`. It connects with the `Tools` table.
@@ -75,7 +73,7 @@ The `Brands` table contains tool brands, such as `Makita` or `DeWalt`. It connec
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Categories
 The `Categories` table contains tool categories, such as `Carpentry` or `Roofing`. It connects with the `Tools` table.
@@ -86,7 +84,7 @@ The `Categories` table contains tool categories, such as `Carpentry` or `Roofing
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Current_Membership_Status
 The `Current_Membership_Status` table contains the two membership statuses, `Active` and `Inactive`. It connects with the `Accounts` table.
@@ -97,7 +95,7 @@ The `Current_Membership_Status` table contains the two membership statuses, `Act
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Genders
 The `Genders` table contains genders, such as `Female` and `Non-Binary`. It connects with the `Accounts` table.
@@ -108,7 +106,7 @@ The `Genders` table contains genders, such as `Female` and `Non-Binary`. It conn
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Gift_Cards
 The `Gift_Cards` table contains Gift Card data, such as the Membership Level of the gift card and an `Is_Applied` flag. It connects with the `Accounts` and the `Membership_Levels` tables.
@@ -121,7 +119,7 @@ The `Gift_Cards` table contains Gift Card data, such as the Membership Level of 
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Membership_Levels
 The `Membership_Levels` table contains membership levels, such as `Builder` and `Contractor`. It connects with the `Accounts` and `Gift_Cards` tables.
@@ -135,7 +133,7 @@ The `Membership_Levels` table contains membership levels, such as `Builder` and 
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Privilege_Levels
 The `Privilege_Levels` table contains the privilege levels accounts can have, such as `Manager` and `Admin`. It connects with the `Accounts` table.
@@ -146,7 +144,7 @@ The `Privilege_Levels` table contains the privilege levels accounts can have, su
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Tool_Categories
 The `Tool_Categories` table contains tool categories, such as `Crafting` and `Masonry`. It connects with the `Categories` and the `Tools` tables.
@@ -157,7 +155,7 @@ The `Tool_Categories` table contains tool categories, such as `Crafting` and `Ma
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Tool_Locations
 The `Tool_Locations` table contains tool locations, such as `Mobile Unit - Thomas P. Ryan Center (Monday)` and `Main Location`. It connects with the `Tools` table.
@@ -168,7 +166,7 @@ The `Tool_Locations` table contains tool locations, such as `Mobile Unit - Thoma
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Tool_Statuses
 The `Tool_Statuses` table contains tool statuses, such as `Checked Out` and `Maintenance`. It connects with the `Tools` table.
@@ -179,7 +177,7 @@ The `Tool_Statuses` table contains tool statuses, such as `Checked Out` and `Mai
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Tool_Transactions
 The `Tool_Transactions` table contains tool transactions. It connects with both the `Tools` and the `Transactions` tables.
@@ -190,7 +188,7 @@ The `Tool_Transactions` table contains tool transactions. It connects with both 
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Tool_Types
 The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`. It connects with both the `Tools` and the `Types` tables.
@@ -201,7 +199,7 @@ The `Tool_Types` table contains tool types, such as `Angle Grinders` and `Jigs`.
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Tools
 The `Tools` table contains tool data objects. It connects with the `Brands`, `Tool_Categories`, `Tool_Locations`, `Tool_Statuses`, and `Tool_Types` tables.
@@ -230,7 +228,7 @@ The `Tools` table contains tool data objects. It connects with the `Brands`, `To
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Transaction_Types
 The `Transaction_Types` table contains transaction types, such as `Membership Renewal` and `Tool Return`. It connects with the `Transactions` table.
@@ -241,7 +239,7 @@ The `Transaction_Types` table contains transaction types, such as `Membership Re
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Transactions
 The `Transactions` table contains transaction data objects. It connects with the `Tool_Transactions`, `Transaction_Types`, and `Accounts` tables.
@@ -259,7 +257,7 @@ The `Transactions` table contains transaction data objects. It connects with the
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Types
 The `Types` table contains tool types, such as `Axes` and `Screwdriver Sets`. It connects with the `Tool_Types` table.
@@ -270,7 +268,7 @@ The `Types` table contains tool types, such as `Axes` and `Screwdriver Sets`. It
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
 
 ## Waivers
 The `Waivers` table contains the waiver data objects necessary for the SEAC Tool Shed. Currently, those are the `Tool Waiver and Indemnification` and `Tool Lending Agreement`.
@@ -282,4 +280,4 @@ The `Waivers` table contains the waiver data objects necessary for the SEAC Tool
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
-<br/>
+<br>
