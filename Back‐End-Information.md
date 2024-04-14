@@ -13,15 +13,30 @@ The structure of the project directory is as follows:
 │   ├── account
 │   │   ├── giftcard
 │   │   │   └── page.js
+│   │   ├── membership
+│   │   │   └── page.js
+│   │   ├── profile
+│   │   │   └── page.js
+│   │   ├── saved-cards
+│   │   │   └── page.js
+│   │   ├── security
+|   |   │   ├── error.js
+│   │   │   └── page.js
+│   │   ├── transaction-history
+│   │   │   └── page.js
 │   │   └── layout.js
-│   ├── account
-│   │   ├── account
-│   │   │   └── account
-│   │   └── account
-│   ├── account
-│   │   ├── account
-│   │   │   └── account
-│   │   └── account
+│   ├── addcard
+│   │   ├── layout.js
+│   │   └── page.js
+│   ├── admin
+│   │   ├── customers
+|   |   │   ├── error.js
+|   |   │   ├── error.js
+│   │   │   └── page.js
+│   │   ├── dashboard
+|   |   │   ├── layout.js
+│   │   │   └── page.js
+│   │   └── layout.js
 │   ├── globals.css
 │   ├── layout.js
 │   ├── lib.js
