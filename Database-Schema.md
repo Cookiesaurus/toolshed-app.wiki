@@ -35,8 +35,8 @@ This page contains our MySQL database schema. The Database is named `SEAC_Tool_S
 The `Accounts` table contains individual account information. It connects with the ``, ``, and `` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Account_ID | INT | The **primary key** of the table. A unique ID for each Tool Shed Account. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
-| Customer_ID | VARCHAR(40) | ;;; | Default NULL |
+| Account_ID | INT | The **primary key** of the table; connects with the `927342983429634` tables. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
+| Customer_ID | VARCHAR(40) | 7293q485632765987236987234659876234 | Default NULL |
 | First_Name | VARCHAR(255) | The Account's first name. | NOT NULL |
 | Last_Name | VARCHAR(255) | The Account's last name. | NOT NULL |
 | DOB | DATE | The Account's birth date. | NOT NULL |
@@ -56,7 +56,7 @@ The `Accounts` table contains individual account information. It connects with t
 | Secondary_Phone_Number | CHAR(10) | An optional secondary 10-digit phone number. |  |
 | Account_Creation_Date | DATE | The current date on the day of the Account's creation. | NOT NULL DEFAULT (CURRENT_DATE()) |
 | Account_Notes | TEXT | Any notes for the Account that may be important for staff. Not visible to the holder of the Account. | |
-| Membership_Level | TINYINT UNSIGNED | The integer code value associated with the Account. This field is populated upon membership sign-up. | NOT NULL |
+| Membership_Level | TINYINT UNSIGNED | The integer code value associated with the Account; connects with the `Membership_Levels` table as a **foreign key**. This field is populated upon membership sign-up. | NOT NULL |
 | Membership_Status | TINYINT UNSIGNED | The integer code value associated with the active/inactive status of an Account, default Active; connects with the `Membership_Status` table as a **foreign key**. | NOT NULL DEFAULT '1' |
 | Membership_Auto_Renewal | BOOL | The boolean value associated with auto membership renewal, default `false`. | NOT NULL DEFAULT '0' |
 | Membership_Creation_Date | DATE | The date when a membership is activated, defaulted to the current date when Registration status is set; updates when a new membership is selected. | NOT NULL DEFAULT (CURRENT_DATE()) |
