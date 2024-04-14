@@ -74,28 +74,136 @@ The structure of the project directory is as follows:
 |   |   ├── dashboard.css
 │   │   └── layout.js
 │   ├── api
+|   |   ├── getdata
+│   │   │   └── page.js
+|   |   ├── me
+│   │   │   └── route.js
+|   |   └── tools
+|   |       ├── tool
+|   |       │   └── route.js
+│   │       └── route.js
 │   ├── config
+|   |   ├── db.mjs
+|   |   └── nodemailer.js
 │   ├── cronjob
+|   |   └── page.js
 │   ├── css
+|   |   ├── components
+|   |   |   ├── AdminDashboard.css
+|   |   |   ├── AdminNav.css
+|   |   |   ├── FeaturedTools.css
+|   |   |   ├── Filters.css
+|   |   |   ├── footer.css
+|   |   |   ├── loans.css
+|   |   |   ├── Navbar.css
+|   |   |   ├── slideshow.css
+│   │   |   └── UserProfile.css
+|   |   ├── giftcard.css
+|   |   ├── home.css
+|   |   ├── inventory.css
+|   |   ├── login.css
+|   |   ├── product.css
+|   |   ├── signup.css
+|   |   └── nodemailer.js
 │   ├── giftcard
+|   |   ├── layout.js
+|   |   └── page.js
 │   ├── inventory
+|   |   ├── product
+|   |   |   └── page.js
+|   |   ├── layout.js
+|   |   └── page.js
 │   ├── login
+|   |   ├── layout.js
+|   |   └── page.js
 │   ├── logout
+|   |   └── page.js
 │   ├── payment
+|   |   ├── layout.js
+|   |   └── page.js
 │   ├── public
+|   |   ├── data
+|   |   |   └── slidedata.json
+|   |   └── images
+|   |       ├── toolshed_logo.png
+|   |       └── visa.png
 │   ├── sign-up
+|   |   ├── error.js
+|   |   ├── layout.js
+|   |   └── page.js
 │   ├── subscription
+|   |   ├── layout.js
+|   |   ├── page.js
+|   |   └── subscription.css
 │   ├── globals.css
 │   ├── layout.js
 │   ├── lib.js
 │   ├── not-found.js
 │   └── page.js
 ├── components
-│   ├── css
-│   │   ├── **/*.css
-│   ├── images
-│   ├── js
-│   └── index.html
+│   ├── account
+|   |   ├── accountnav.js
+|   |   ├── card.js
+|   |   ├── cards.js
+|   |   ├── giftcards.js
+|   |   ├── membership.js
+|   |   ├── Profile.js
+|   |   ├── security.js
+│   │   └── Transactions.js
+|   ├── admin
+|   |   ├── customers
+|   |   |   ├── AddTransaction.js
+|   |   |   ├── CreateNewUser.js
+|   |   |   ├── EditUser.js
+|   |   |   ├── ViewAllUsers.js
+|   |   |   ├── ViewLoanDetails.js
+|   |   |   └── ViewUserLoan.js
+|   |   ├── reports
+|   |   |   ├── CustomReports.js
+|   |   |   ├── ItemsReport.js
+|   |   |   ├── LoanReport.js
+|   |   |   ├── MaintenanceReport.js
+|   |   |   ├── MembershipReport.js
+|   |   |   └── RevenueReport.js
+|   |   ├── tools
+|   |   |   ├── AdminInventory.js
+|   |   |   ├── CheckIn.js
+|   |   |   ├── CheckOutTool.js
+|   |   |   ├── EditItem.js
+|   |   |   └── NewItem.js
+|   |   ├── AdminSideBar.js
+|   |   ├── CheckOut.js
+│   │   └── dashboard.js
+|   ├── Filters
+|   |   ├── filters.js
+│   │   └── sort.js
+|   ├── Footer
+│   │   └── Footer.js
+|   ├── FormComponents
+|   |   ├── newUserSchema.js
+|   |   ├── signupform.js
+│   │   └── statesSelect.js
+|   ├── InventoryItems
+│   │   └── InventoryItems.js
+|   ├── Navbar
+|   |   ├── AdminNavBar.js
+│   │   └── Navbar.js
+|   ├── PopularTools
+│   │   └── PopularTools.js
+|   ├── ProductItem
+│   │   └── ProductItem.js
+|   ├── Slideshow
+│   │   └── Slideshow.js
+|   ├── Square
+|   |   ├── Client.js
+|   |   ├── Customer.js
+│   │   └── Forms.js
+|   ├── ToolCard
+│   │   └── ToolCard.js
+|   ├── Tools
+|   |   ├── AllTools.js
+│   │   └── OneTool.js
+|   └── BreadCrumb.js
 ├── Database
 │   ├── accountmigration.py
 │   ├── datamigration.py
@@ -142,9 +250,13 @@ The `components` directory contains user interface components, such as `Footer.j
 
 Sub-directories of `components`, such as `FormComponents` and `PopularTools`, have one or more component files in them, such as `FormComponents/newUserSchema.js` and `PopularTools/PopularTools.js`. `components/admin` has its own sub-directories to store groups of component files, such as `admin/reports/RevenueReport.js` and `admin/tools/AdminInventory.js`.
 
-`BreadCrumb.js` contains the ["breadcrumb"](https://component.gallery/components/breadcrumbs/) interface component indicating the path and depth of the current page.
+`BreadCrumb.js` contains the ["breadcrumb"](https://component.gallery/components/breadcrumbs/#description) interface component indicating the path and depth of the current page.
 
 <br/>
+
+## `/Database`
+
+The `Database` directory contains database queries and models. [View the Source Code](https://github.com/Cookiesaurus/toolshed-app/tree/main/Database) and the [Database Schema](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema) page for more information.
 
 ## Additional Information
 
