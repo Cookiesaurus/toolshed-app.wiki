@@ -1,5 +1,5 @@
 ## Back-End Structure
-The full file structure of the project directory is as follows:
+The full file structure of the project directory is below.
 <details>
 <summary><strong>Show/Hide Project Directory</strong></summary>
 
