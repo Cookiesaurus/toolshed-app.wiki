@@ -1,5 +1,5 @@
 ## Back-End Structure
-The structure of the project directory is as follows:
+The full file structure of the project directory is as follows:
 <details>
 <summary><strong>Show/Hide Project Directory</strong></summary>
 
@@ -231,7 +231,6 @@ The structure of the project directory is as follows:
 ├── SEAC_Tool_Shed_Inventory.xls
 └── the-tool-shed-logo-transparent-bg.png
 ```
-
 </details>
 
 ## `/app`
@@ -242,7 +241,7 @@ Sub-directories of `app`, such as `giftcard`, are (or contain) individual web-pa
 
 Some sub-directories of `app` have their own sub-directories, like `account` and `inventory`. These sub-directories only contain `page.js` and inherit a parental `layout.js`.
 
-<br/>
+<br>
 
 ## `/components`
 
@@ -252,12 +251,14 @@ Sub-directories of `components`, such as `FormComponents` and `PopularTools`, ha
 
 `BreadCrumb.js` contains the ["breadcrumb"](https://component.gallery/components/breadcrumbs/#description) interface component indicating the path and depth of the current page.
 
-<br/>
+<br>
 
 ## `/Database`
 
 The `Database` directory contains database queries and models. [View the Source Code](https://github.com/Cookiesaurus/toolshed-app/tree/main/Database) and the [Database Schema](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema) page for more information.
 
+<br>
+
 ## Additional Information
 
-<br/>
+<br>
