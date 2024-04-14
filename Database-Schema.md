@@ -215,7 +215,7 @@ The `Tools` table contains tool data objects. It connects with the `Brands`, `To
 | Tool_Size | VARCHAR(255) | The size of the tool, in inches. | DEFAULT NULL |
 | Home_Location | INT UNSIGNED | The location where the tool is meant to be returned; connects with the `Tool_Locations` table as a **foreign key**. | NOT NULL |
 | Current_Location | INT UNSIGNED | The current location of the tool, which will be the same as `Home_Location` unless the tool has been classified as `Floating`; connects with the `Tool_Locations` table as a **foreign key**. | NOT NULL |
-| Location_Code | VARCHAR(255) | The descriptor of the tool's current, specific location (i.e, `In Drawer 4C`). | DEFAULT NULL |
+| Location_Code | VARCHAR(255) | The descriptor of the tool's current, specific location, such as `In Drawer 4C`. | DEFAULT NULL |
 | Tool_Description | TEXT | Details regarding the tool. | |
 | Tool_Status | TINYINT UNSIGNED | The status of the tool, such as `Available` or `Checked Out`; connects with the `Tool_Statuses` table as a **foreign key**. | NOT NULL |
 | Tool_Link | VARCHAR(2000) | The link to a tool's image. | DEFAULT NULL |  
