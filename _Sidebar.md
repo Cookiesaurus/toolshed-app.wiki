@@ -1,3 +1,7 @@
+### [**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki/)
+
+***
+
 # Tutorials
 * [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)
 * [**Tool Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Tool-Management)
@@ -12,9 +16,5 @@
 * [**AWS Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/AWS-Information)
 * [**Endpoints**](https://github.com/Cookiesaurus/toolshed-app/wiki/Endpoints)
 * [**Deployment**](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment)
-
-***
-
-### [**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki/)
 
 <br>
