@@ -4,30 +4,30 @@ This page contains our MySQL database schema. The Database is named `SEAC_Tool_S
 
 ## Table Listing
 ### Account Tables
-* [Accounts](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#accounts)
-* [Current_Membership_Status](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#current_membership_status)
-* [Genders](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#genders)
-* [Gift_Cards](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#gift_cards)
-* [Membership_Levels](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#membership_levels)
-* [Privilege_Levels](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#privilege_levels)
-* [Waivers](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#waivers)
+* [`Accounts`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#accounts)
+* [`Current_Membership_Status`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#current_membership_status)
+* [`Genders`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#genders)
+* [`Gift_Cards`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#gift_cards)
+* [`Membership_Levels`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#membership_levels)
+* [`Privilege_Levels`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#privilege_levels)
+* [`Waivers`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#waivers)
 
 ### Transaction Tables
-* [Transactions](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#transactions)
-* [Transaction_Types](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#transaction_types)
+* [`Transactions`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#transactions)
+* [`Transaction_Types`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#transaction_types)
 
 ### Tool Tables
-* [Brands](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#brands)
-* [Categories](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#categories)
-* [Tool_Categories](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_categories)
-* [Tool_Locations](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_locations)
-* [Tool_Statuses](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_statuses)
-* [Tool_Transactions](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_transactions)
-* [Tool_Types](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_types)
-* [Types](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#types)
-* [Tools](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tools)
+* [`Brands`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#brands)
+* [`Categories`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#categories)
+* [`Tool_Categories`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_categories)
+* [`Tool_Locations`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_locations)
+* [`Tool_Statuses`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_statuses)
+* [`Tool_Transactions`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_transactions)
+* [`Tool_Types`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tool_types)
+* [`Types`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#types)
+* [`Tools`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#tools)
 
-<br>
+***
 
 ## Accounts
 The `Accounts` table contains individual account information. It connects with the `Current_Membership_Status`, `Genders`, `Gift_Cards`, `Membership_Levels`, `Privilege_Levels`, and `Transactions` tables.
