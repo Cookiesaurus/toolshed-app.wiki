@@ -1,7 +1,10 @@
 ## Back-End Structure
+
+
+### `app`
+
 The `app` directory contains virtually all code related to the application's back-end functionality within its directories and files. `globals.css`, `layout.js`, `lib.js`, `not-found.js`, and `page.js` contain global components and styles for the entire application.
 
-### `app` Sub-Directories
 Sub-directories of `app`, such as `giftcard`, are (or contain) individual web-pages of this application. Webpage sub-directories will generally have a `layout.js` and `page.js` for display and functionality, respectively. 
 
 Some sub-directories of `app` have their own sub-directories, like `account` and `inventory`. These sub-directories may only contain `page.js` and inherit a different (usually parental) `layout.js`.
@@ -18,8 +21,12 @@ Some sub-directories of `app` have their own sub-directories, like `account` and
 * **`/login`**:
 * **`/logout`**:
 * **`/payment`**:
-* **`/public`**: The site's main page slideshow configuration, `app/public/data/slidedata.json`, and the site's global image data, `app/public/images`.
+* **`/public`**: The site's slideshow configuration, `app/public/data/slidedata.json`, and the site's global image data, `app/public/images`.
 * **`/sign-up`**:
 * **`/subscription`**:
+
+<br/>
+
+## Additional Information
 
 <br/>
