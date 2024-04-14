@@ -1,13 +1,6 @@
-The **SEAC Toolshed** application uses [Next.js](https://nextjs.org/docs); [AWS](https://docs.aws.amazon.com/) [Lightsail](https://docs.aws.amazon.com/lightsail/?icmpid=docs_homepage_compute) & [Simple Storage Service (S3)](https://docs.aws.amazon.com/s3/?icmpid=docs_homepage_serverless); [MySQL](https://dev.mysql.com/doc/); and [Square](https://developer.squareup.com/docs).
-
-**SEAC Toolshed** project by: Ian Dinga, Andy Erskine, Fei Gao, Evan Hiltzik, Bryce Hofstrom, Michael Pacholarz, and Aryan Todi. 
-
-*Special thanks to Mike, Nick, and Andrew.*
-
 <p align="center">
-The **SEAC Toolshed** application uses [Next.js](https://nextjs.org/docs); [AWS](https://docs.aws.amazon.com/) [Lightsail](https://docs.aws.amazon.com/lightsail/?icmpid=docs_homepage_compute) & [Simple Storage Service (S3)](https://docs.aws.amazon.com/s3/?icmpid=docs_homepage_serverless); [MySQL](https://dev.mysql.com/doc/); and [Square](https://developer.squareup.com/docs).
+The <strong>SEAC Toolshed</strong> application uses <a href="https://nextjs.org/docs">Next.js</a>; <a href="https://docs.aws.amazon.com/">AWS</a> <a href="https://docs.aws.amazon.com/lightsail/?icmpid=docs_homepage_compute">Lightsail</a> and <a href="https://docs.aws.amazon.com/s3/?icmpid=docs_homepage_serverless">Simple Storage Service (S3)</a>; <a href="https://dev.mysql.com/doc/">MySQL</a>; and <a href="https://developer.squareup.com/docs">Square</a>.</p>
 
-**SEAC Toolshed** project by: Ian Dinga, Andy Erskine, Fei Gao, Evan Hiltzik, Bryce Hofstrom, Michael Pacholarz, and Aryan Todi. 
+<p align="center"> <strong>SEAC Toolshed</strong> project by: Ian Dinga, Andy Erskine, Fei Gao, Evan Hiltzik, Bryce Hofstrom, Michael Pacholarz, and Aryan Todi. </p>
 
-*Special thanks to Mike, Nick, and Andrew.*
-</p>
+<p align="center"> <i>Special thanks to Mike, Nick, and Andrew.</i></p>
