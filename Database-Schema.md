@@ -61,7 +61,7 @@ The `Accounts` table contains individual account information. It connects with t
 | Membership_Auto_Renewal | BOOL | The boolean value associated with auto membership renewal, default `false`. | NOT NULL DEFAULT '0' |
 | Membership_Creation_Date | DATE | The date when a membership is activated, defaulted to the current date when Registration status is set; updates when a new membership is selected. | NOT NULL DEFAULT (CURRENT_DATE()) |
 | Membership_Expiration_Date | DATE | The date when a membership expires, defaulted to the current date when Registration status is set plus one year; updates once a new membership is selected. | NOT NULL DEFAULT (DATE_ADD(CURRENT_DATE(), INTERVAL 1 YEAR)) |
-| Privilege_Level | TINYINT UNSIGNED | The integer code value associated with the privilege status of an Account; connects with the `Privileges_Level` table as a **foreign key**. 1 = Customer, 2 = Volunteer, 3 = Employee, 4 = Manager, 5 = Administrator. Defaults to Customer unless specified by an Employee or higher. |
+| Privilege_Level | TINYINT UNSIGNED | The integer code value associated with the privilege status of an Account; connects with the `Privileges_Level` table as a **foreign key**. 1 = Customer, 2 = Volunteer, 3 = Employee, 4 = Manager, 5 = Administrator. Defaults to Customer unless specified by an Employee or higher. | NOT NULL DEFAULT '1' |
 
 [(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
