@@ -271,6 +271,7 @@ The `Database` directory contains database queries and models. [View the Source 
 
 
 ## Root Files
+
 [mention and link node_modules, gitignore, xls, etc.]
 
 <br>
