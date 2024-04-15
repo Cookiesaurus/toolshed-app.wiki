@@ -273,10 +273,14 @@ The `Database` directory contains database queries and models. [View the Source 
 
 ## `/lib`
 
+The `lib` directory contains a stylesheet registry, `registry.js`, which determines how styles are processed, and `lib/actions/formHandler.js`, which is a global form handler that outputs key-value arrays of objects from a form's data.
+
 <br>
 
 
 ## Root Files
+
+The rest of the files in the project's root directory are configuration files and should not be deleted or modified.
 
 [mention and link node_modules, gitignore, xls, etc.]
 
