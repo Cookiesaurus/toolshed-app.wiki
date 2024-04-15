@@ -257,6 +257,8 @@ Sub-directories of `components`, such as `FormComponents` and `PopularTools`, ha
 
 `BreadCrumb.js` contains the ["breadcrumb"](https://component.gallery/components/breadcrumbs/#description) interface component indicating the path and depth of the current page.
 
+For more details, see the [Front-End Information](https://github.com/Cookiesaurus/toolshed-app/wiki/Front%E2%80%90End-Information) page.
+
 <br>
 
 ## `/Database`
