@@ -233,15 +233,19 @@ The full file structure of the project directory is below.
 ```
 </details>
 
-## `/admin`
+## `/actions`
 
-The `admin` directory contains 
+The `actions` directory contains files relating to back-end administrative functionality. `actions.js`, `addNewUser.js`, `adminActions.js`, and `squareActions.js` each contain functions relating to their purview: 
+* `actions.js` contains `login` and other global functions.
+* `addNewUser.js` contains the suite of functions related to the creation of a new Account.
+* `adminActions.js` contains `deleteUser` and other privilege-restricted functions.
+* `squareActions.js` contains `addNewCard` and other Square finance-related functions.
 
 <br>
 
 ## `/app`
 
-The `app` directory contains virtually all code related to the application's back-end functionality within its directories and files. `globals.css`, `layout.js`, `lib.js`, `not-found.js`, and `page.js` contain global components and styles for the entire application.
+The `app` directory contains virtually all code related to the application's back-end functionality within its directories and files. `globals.css`, `layout.js`, `lib.js`, `not-found.js`, and `page.js` contain global interfaces and styles.
 
 Sub-directories of `app`, such as `giftcard`, are (or contain) individual web-pages of this application. Webpage sub-directories will generally have a `layout.js` and `page.js` for display and functionality, respectively. 
 
