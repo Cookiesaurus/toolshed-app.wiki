@@ -18,8 +18,6 @@ This documentation is for developers and system administrators. These pages cont
 * [**Directory Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Back%E2%80%90End-Information): Site and data directories and their contents.
 * [**AWS Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/AWS-Information)
 
-<br>
-
 ## Deployment
 
 Our [Deployment Plan]() contains all relevant information on installation and initial setup of the application.
