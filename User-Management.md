@@ -30,6 +30,8 @@ There are two main ways in which to create an account for the SEAC Tool Shed web
 
 5. After that you will be prompted to enter your credit card information to pay the yearly subscription price for the level you have selected. You will now be able to sign in with the newly created account.
 
+<br>
+
 ### Create an Account as a Privileged User
 You must be logged in as a Manager or Administrator to perform this function.
 
