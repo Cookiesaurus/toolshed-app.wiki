@@ -4,7 +4,7 @@ The full file structure of the project directory is below.
 <summary><strong>Show/Hide Project Directory</strong></summary>
 
 ```
-│root
+│toolshed-app
 │
 ├── actions
 │   ├── actions.js
