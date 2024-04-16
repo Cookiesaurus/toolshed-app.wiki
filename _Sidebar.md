@@ -14,7 +14,6 @@
 * [**Front-End Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Front%E2%80%90End-Information)
 * [**Back-End Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Back%E2%80%90End-Information)
 * [**AWS Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/AWS-Information)
-* [**Endpoints**](https://github.com/Cookiesaurus/toolshed-app/wiki/Endpoints)
 * [**Deployment**](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment)
 
 <br>
