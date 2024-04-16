@@ -125,6 +125,7 @@ The full file structure of the project directory is below.
 |   |   ├── data
 |   |   |   └── slidedata.json
 |   |   └── images
+|   |       ├── the-tool-shed-logo-transparent-bg.png
 |   |       ├── toolshed_logo.png
 |   |       └── visa.png
 │   ├── sign-up
@@ -226,8 +227,7 @@ The full file structure of the project directory is below.
 ├── next.config.js
 ├── package.json
 ├── README.md
-├── SEAC_Tool_Shed_Inventory.xls
-└── the-tool-shed-logo-transparent-bg.png
+└── SEAC_Tool_Shed_Inventory.xls
 ```
 </details>
 
