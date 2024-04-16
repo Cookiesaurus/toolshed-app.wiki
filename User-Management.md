@@ -13,12 +13,12 @@ This page contains tutorials for creating, viewing, updating, and deleting user 
 
 <br>
 
-## Create an account
+## Create an Account
 
 
 There are two main ways in which to create an account for the SEAC Tool Shed web app: as any user through the public facing side/interface, and through the admin dashboard.
 
-### Create an account as a customer
+### Create an Account as a Customer
 
 1. From the main page, click on the Login button at the top right of the screen. 
 
@@ -31,7 +31,7 @@ There are two main ways in which to create an account for the SEAC Tool Shed web
 5. After that you will be prompted to enter your credit card information to pay the yearly subscription price for the level you have selected. You will now be able to sign in with the newly created account.
 <br>
 
-### Create an account as a privileged user
+### Create an Account as a Privileged User
 You must be logged in as a Manager or Administrator to perform this function.
 
 > [!NOTE]
@@ -45,7 +45,7 @@ You must be logged in as a Manager or Administrator to perform this function.
 
 <br>
 
-## Editing the account information of your own profile
+## Edit Your Own Account Information
 You must be logged in to an account to perform this function.
 
 1. In the top right corner of the screen, hover over “Profile”. 
@@ -58,7 +58,7 @@ You must be logged in to an account to perform this function.
 
 <br>
 
-## Editing an existing user as a privileged user
+## Edit an Existing User as a Privileged User
 You must be logged in as an Administrator to perform this function.
 
 1. From the admin dashboard, navigate the menu of the left side of the screen Customers>View All Users.
@@ -71,7 +71,7 @@ You must be logged in as an Administrator to perform this function.
 
 <br>
 
-## Delete an existing user
+## Delete an Existing User
 You must be logged in as a Manager or Administrator to perform this function.
 
 1. From the admin dashboard, navigate the menu of the left side of the screen Customers>View All Users.
