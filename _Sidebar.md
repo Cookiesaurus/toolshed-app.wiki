@@ -5,8 +5,8 @@
 # 📚 Tutorials
 * [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)
 * [**Tool Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Tool-Management)
-* [**Loan Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Loans)
-* [**Report Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Report-Generation)
+* [**Loan Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Loan-Management)
+* [**Report Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Report-Management)
 * [**Site Configuration**](https://github.com/Cookiesaurus/toolshed-app/wiki/Site-Configuration)
 
 # ⚙️ System Documentation
