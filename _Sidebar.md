@@ -12,6 +12,5 @@
 # ⚙️ System Documentation
 * [**Database Schema**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema)
 * [**Directory Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Directory-Information)
-* [**AWS Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/AWS-Information)
 
 <br>
