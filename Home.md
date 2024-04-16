@@ -8,14 +8,13 @@ Here's where you can find tutorials for the setup and operation of this applicat
 These pages contain tutorials for a new user to setup and operate this application:
 * [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/user-management): Create, view, edit, and delete User Accounts.
 * [**Tool Management**](): Create, view, edit, and delete Tool items.
-* [**Loans**](): Initiate, cancel, refund, and resolve Loans.
-* [**Report Generation**](): Create, view, schedule, and manage reports.
+* [**Loan Management**](): Initiate, cancel, refund, and resolve Loans.
+* [**Report Management**](): Create, view, schedule, and manage reports.
 * [**Site Configuration**](): Adjust and update website information and displays.
 
 ## ⚙️ System Documentation
 This documentation is for developers and system administrators. These pages contain descriptions of the application's technical systems:
 * [**Database Schema**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema): Schema diagram and table descriptions.
 * [**Directory Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Back%E2%80%90End-Information): Site and data directories and their contents.
-* [**AWS Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/AWS-Information)
 
 <br>
