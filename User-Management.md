@@ -8,7 +8,7 @@ This page contains tutorials for creating, viewing, updating, and deleting user 
 | Volunteer | Low | The lowest-privilege staff account. | Previous levels + loan processing (check out/check in), user creation. |
 | Employee | Medium | The standard staff account. | Previous levels + tool management + user editing. |
 | Manager | High | A high-privilege staff account. | Previous levels + user deletion + report management. |
-| Administrator | Highest | An account with total access and control over the application. There can only be one. | Previous levels + account privilege upgrading and everything else. |
+| Administrator | Highest | An account with total access and control over the application. | Previous levels + account privilege upgrading and everything else. |
 
 <br>
 
