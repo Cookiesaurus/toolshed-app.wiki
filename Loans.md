@@ -28,4 +28,4 @@ To mark a Loan as completed, you need to be logged in as a Volunteer or higher-l
 
 <br>
 
-### Refunding a Loan
+## Refunding a Loan
