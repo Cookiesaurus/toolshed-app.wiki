@@ -1,7 +1,7 @@
 This page contains tutorials for creating, viewing, and managing Loans.
 
 ## How Loans Work
-People with active memberships can check out tools from the Toolshed (which "loans" the tool) for a time before returning them. To initiate a Loan, one can either visit the SEAC Toolshed in person, or start a loan online before picking up in person. Once loaned to a user, tools can be used by that user until the return date; tools must be checked back into the Toolshed **by or on their due date** or fees will be incurred.
+People with active memberships can check out tools from the Tool Shed (which "loans" the tool) for a time before returning them. To initiate a Loan, one can either visit the SEAC Tool Shed in person, or start a loan online before picking up in person. Once loaned to a user, tools can be used by that user until the return date; tools must be checked back into the Tool Shed **by or on their due date** or fees will be incurred.
 
 <br>
 
