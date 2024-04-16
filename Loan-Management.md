@@ -5,7 +5,7 @@ People with active memberships can check out tools from the Toolshed (which "loa
 
 <br>
 
-## Starting a Loan as a Customer
+## Start a Loan as a Customer
 You must be logged in as a Customer or higher-level user and have an active Membership to perform this function.
 
 1. Search for the tool that you want and click on it. 
@@ -16,7 +16,7 @@ You must be logged in as a Customer or higher-level user and have an active Memb
 
 <br>
 
-## Initializing a Loan as Staff
+## Initialize a Loan as Staff
 You must be logged in as a Volunteer or higher privilege level to perform this function.
 1. From the dashboard click the “Check Out” button, or navigate the left side menu to Inventory>Check Out. 
 
@@ -28,7 +28,7 @@ You must be logged in as a Volunteer or higher privilege level to perform this f
 
 <br>
 
-## Canceling a Loan
+## Cancel a Loan
 You must be logged in as a Volunteer or higher privilege level to perform this function.
 1. From the dashboard click the “Check Out” button, or navigate the left side menu to Inventory>Check Out. 
 
@@ -38,7 +38,7 @@ You must be logged in as a Volunteer or higher privilege level to perform this f
 
 <br>
 
-## Resolving a Loan as Staff
+## Resolve a Loan as Staff
 Loans can be checked in, or resolved, by returning the loaned item **by or on the loan's due date**. A customer need only return the item in person. 
 
 You must be logged in as a Volunteer or higher privilege level to perform this function.
