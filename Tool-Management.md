@@ -36,3 +36,5 @@ You must be logged in as a Manager or higher privilege level to perform this fun
 3. In the table below with the tool you can see the different actions you can do with the tool, one of which is “Edit”, click on it. 
 
 4. From the next page scroll to the bottom of the page and hit the “Delete item” button at the bottom of the page. 
+
+<br>
