@@ -30,30 +30,40 @@ There are two main ways in which to create an account for the SEAC Tool Shed web
 <br>
 
 ## Editing the account information of your own profile
-Make sure that you are logged in. 
-In the top right corner of the screen, hover over “Profile”. 
-In the dropdown, click on “Account Settings”. 
-Here you will be able to see the current information of the profile. 
-To edit, click on “Edit Personal Information” or “Edit Address”.
-On this new page make the appropriate changes, and when done on the bottom of the page click the “Save Changes” button. 
+You must be logged in to an account to perform this function.
+
+1. In the top right corner of the screen, hover over “Profile”. 
+
+2. In the dropdown, click on “Account Settings”. Here you will be able to see the current information of the profile. 
+
+3. To edit, click on “Edit Personal Information” or “Edit Address”.
+
+4. On this new page make the appropriate changes, and when done on the bottom of the page click the “Save Changes” button. 
 
 <br>
 
 ## Editing an existing user as a privileged user
+You must be logged in as an Administrator to perform this function.
 
-Make sure that you are logged in with an account that will have access to the admin dashboard. 
-From the admin dashboard, navigate the menu of the left side of the screen Customers>View All Users.
-You can manually scroll through the list of all the users, or you can search for the specific user you want. 
-In the table below with the tool you can see the different actions you can do with the user, one of which is “Edit”, click on it. 
-From the next page make the appropriate changes to the tool, and to save them hit the “Edit account” button at the bottom of the page. 
+1. From the admin dashboard, navigate the menu of the left side of the screen Customers>View All Users.
+
+2. You can manually scroll through the list of all the users, or you can search for the specific user you want. 
+
+3. In the table below with the tool you can see the different actions you can do with the user, one of which is “Edit”, click on it. 
+
+4. From the next page make the appropriate changes to the tool, and to save them hit the “Edit account” button at the bottom of the page. 
 
 <br>
 
 ## Delete an existing user
-Make sure that you are logged in with an account that will have access to the admin dashboard. 
-From the admin dashboard, navigate the menu of the left side of the screen Customers>View All Users.
-You can manually scroll through the list of all the users, or you can search for the specific user you want. 
-In the table below with the tool you can see the different actions you can do with the user, one of which is “Edit”, click on it. 
-From the next page scroll to the bottom of the page and hit the “Delete User” button at the bottom of the page.
+You must be logged in as a Manager or Administrator to perform this function.
+
+1. From the admin dashboard, navigate the menu of the left side of the screen Customers>View All Users.
+
+2. You can manually scroll through the list of all the users, or you can search for the specific user you want. 
+
+3. In the table below with the tool you can see the different actions you can do with the user, click the "Edit" action. 
+
+4. From the next page scroll to the bottom of the page and hit the “Delete User” button at the bottom of the page.
 
 <br>
