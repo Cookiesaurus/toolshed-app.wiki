@@ -11,6 +11,8 @@ This page contains tutorials for creating, viewing, updating, and deleting user 
 | Manager | High | A high-privilege staff account. | Previous levels + report management. |
 | Administrator | Highest | An account with total access and control over the application. There can only be one. | Previous levels + account privilege upgrading and everything else. |
 
+<br>
+
 ## Create an account
 
 
