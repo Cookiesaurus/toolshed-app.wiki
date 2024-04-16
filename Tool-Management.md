@@ -1,6 +1,6 @@
 This page contains tutorials for creating, viewing, updating, and deleting Tool objects. Tools are individual items with several properties, such as weight, size, brand, and location. Employees or higher privilege levels can create, edit, or delete Tools. Tools can be searched for in the application using a bespoke, filterable search engine.
 
-## Creating a Tool
+## Create a Tool
 You must be logged in as an Employee or higher privilege level to perform this function.
 1. From the admin dashboard, navigate the menu of the left side of the screen Inventory > Add New Item. 
 
@@ -13,7 +13,7 @@ You must be logged in as an Employee or higher privilege level to perform this f
 
 <br>
 
-## Editing a Tool's Information
+## Edit a Tool's Information
 You must be logged in as a Employee or higher privilege level to perform this function.
 
 1. From the admin dashboard, navigate the menu on the left side of the screen Inventory>View All Items.
@@ -27,7 +27,7 @@ You must be logged in as a Employee or higher privilege level to perform this fu
 
 <br>
 
-## Deleting a Tool
+## Delete a Tool
 You must be logged in as a Manager or higher privilege level to perform this function.
 1. From the admin dashboard, navigate the menu on the left side of the screen Inventory>View All Items.
 
