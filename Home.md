@@ -19,7 +19,6 @@ This documentation is for developers and system administrators. These pages cont
 * [**Front-End Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Front%E2%80%90End-Information)
 * [**Back-End Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Back%E2%80%90End-Information): Site and data directories and their contents.
 * [**AWS Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/AWS-Information)
-* [**Endpoints**](https://github.com/Cookiesaurus/toolshed-app/wiki/Endpoints): Endpoint information and details.
 * [**Deployment**](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment): Basic deployment and configuration. For more information, see our [Deployment Plan]().
 
 <br>
