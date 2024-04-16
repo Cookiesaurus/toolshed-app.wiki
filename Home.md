@@ -14,10 +14,8 @@ These pages contain tutorials for a new user to setup and operate this applicati
 
 ## ⚙️ System Documentation
 This documentation is for developers and system administrators. These pages contain descriptions of the application's technical systems:
-* [**Database Schema**](https://github.com/Cookiesaurus/toolshed-app/wiki/database-schema): Schema diagram and table descriptions.
-* [**Database Schema**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema): Front-end structure and connectivity.
-* [**Front-End Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Front%E2%80%90End-Information)
-* [**Back-End Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Back%E2%80%90End-Information): Site and data directories and their contents.
+* [**Database Schema**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema): Schema diagram and table descriptions.
+* [**Directory Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Back%E2%80%90End-Information): Site and data directories and their contents.
 * [**AWS Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/AWS-Information)
 * [**Deployment**](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment): Basic deployment and configuration. For more information, see our [Deployment Plan]().
 
