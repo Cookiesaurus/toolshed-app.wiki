@@ -7,7 +7,7 @@ You must be logged in as an Employee or higher privilege level to perform this f
 
 <br>
 
-## Manually Generate a Report
+## Generate a Custom Report
 You must be logged in as an Employee or higher privilege level to perform this function.
 1. From the dashboard, navigate the menu on the left side of the screen and select “Reports”.
 
