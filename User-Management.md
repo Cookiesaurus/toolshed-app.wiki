@@ -4,8 +4,7 @@ This page contains tutorials for creating, viewing, updating, and deleting user 
 
 | Title | Privilege Level | Role | Abilities |
 | :---- | :-------------- | :--- | :----- |
-| Customer | Lowest | The default account privilege level. | Search tools, start memberships. |
-| Member | Lower | A Customer with a membership. | Previous level + loan management and membership management. |
+| Customer | Lowest | The default account privilege level. | Search tools, loan management and membership management. |
 | Volunteer | Low | The lowest-privilege staff account. | Previous levels + loan processing. |
 | Employee | Medium | The standard staff account. | Previous levels + tool management. |
 | Manager | High | A high-privilege staff account. | Previous levels + report management. |
@@ -15,8 +14,10 @@ This page contains tutorials for creating, viewing, updating, and deleting user 
 
 ## Create an Account
 
-
 There are two main ways in which to create an account for the SEAC Tool Shed web app: as any user through the public facing side/interface, and through the admin dashboard.
+
+> [!NOTE]
+> Accounts require a Membership.
 
 ### Create an Account as a Customer
 
