@@ -1,4 +1,4 @@
-This page contains tutorials for creating, viewing, updating, and deleting Tool objects. Tools are individual items with several properties, such as weight, size, brand, and location. [Privilege] or above can create, edit, or delete Tools. Tools can be searched for in the application using a filterable, bespoke search engine.
+This page contains tutorials for creating, viewing, updating, and deleting Tool objects. Tools are individual items with several properties, such as weight, size, brand, and location. [Privilege] or above can create, edit, or delete Tools. Tools can be searched for in the application using a bespoke, filterable search engine.
 
 ## View All Tools
 You do not need to be logged in to perform this action.
