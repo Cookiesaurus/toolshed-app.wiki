@@ -10,10 +10,11 @@ When using Amazon Web Services, there are ways to manage who has access to AWS r
 > [IAM Home Page](https://aws.amazon.com/iam/?nc=sn&loc=0)
 
 ## Amazon S3
-A simple object storage platform facilitating object storage (tool images and manuals). - [Amazon S3 Home Page](https://aws.amazon.com/s3/)
+Tool images and Tool manuals are crucial items key in the current Tool Shed system. In order to store these images, Amazon's S3 buckets can be handy. Amazon S3 is a simple object storage platform. By using S3, all current and future tool images and manuals can be securely and safely stored. More information regarding S3 can be found [here]().
+> [Amazon S3 Home Page](https://aws.amazon.com/s3/)
 
 ## Node.js
-JavaScript based development framework used to build the user facing portion of the application. Additionally, Node.js is used to handle all of our back-end logic establishing connections between Square's payment API and our MySQL database. - [Node.js Home Page](https://nodejs.org/en)
+Node.js is a JavaScript based development framework used to build all of our application user facing pages and interfaces. Additionally, Node.js is used to handle all of our back-end logic when we establish connections between Square's payment API and our MySQL database. - [Node.js Home Page](https://nodejs.org/en)
 
 ## CSS
 Cascading Style Sheets are used as styling and design tools for our front-end interfaces. - [CSS Home Page](https://www.w3.org/Style/CSS/Overview.en.html)
