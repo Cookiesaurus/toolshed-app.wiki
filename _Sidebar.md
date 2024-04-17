@@ -1,5 +1,7 @@
 # 🏠 [**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki)
 
+***
+
 # [**Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack)
 
 ***
