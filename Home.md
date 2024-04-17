@@ -6,7 +6,9 @@ Here's where you can find tutorials for the setup and operation of this applicat
 
 ## Development Stack
 
-The new SEAC Tool Shed database website application uses a number of applications and standards which make up the development stack. Our application makes use of Amazon Web Services. The following Amazon services have all been utilized in some fashion:
+The new SEAC Tool Shed database website application uses a number of applications and programming frameworks which make up the development stack. Our application makes use of Amazon Web Services in combination with Node.js, CSS, Python, and MySQL. For more information regarding the development stack, please click here.
+
+The following Amazon services have all been utilized in some fashion:
 
 > * **Amazon Lightsail** - A Virtual Private Service (VPS) provider allowing developers to quickly and easily build and host cloud applications. > [AWS Lightsail Home Page](https://aws.amazon.com/lightsail/)
 > * **Amazon Identity and Access Management** (IAM) - A user management tool allowing user to specify privileges and manage other Amazon Web Service users. - [IAM Home Page](https://aws.amazon.com/iam/?nc=sn&loc=0)
@@ -25,10 +27,10 @@ For more details on the protocol stack, please click on the links associated wit
 The deployment procedure shall describe the steps necessary to ensure the new application runs smoothly using our established framework. Described below are two ways to deploy the application, each of which are for different circumstances.
 
 > ### Amazon Deployment Procedure
-Click here to learn about the Amazon deployment Process
+Click here to learn about the Amazon deployment process.
 
 > ### Localhost Deployment Procedure
-Click here to learn about the Localhost deployment Process
+Click here to learn about the Localhost deployment process.
 
 ## ⚙️ System Documentation
 This documentation is for developers and system administrators. These pages contain descriptions of the application's technical systems:
