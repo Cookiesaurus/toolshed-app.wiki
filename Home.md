@@ -1,4 +1,4 @@
-### 👋 Welcome to the SEAC Tool Shed Wiki!
+> > ### 👋 Welcome to the SEAC Tool Shed Wiki!
 
 The SEAC Tool Shed application is an interface and database application for the Tool Shed program of the [Southeast Area Coalition (SEAC)](https://seacrochester.org/). The application is meant to handle user, transaction, and system information; to increase efficiency and decrease cost; and to provide a platform for the program's continued growth. Our [Deployment Plan]() contains all relevant information on installation and initial setup of the application.
 
@@ -8,7 +8,7 @@ Here's where you can find tutorials for the setup and operation of this applicat
 
 The new SEAC Tool Shed database website application uses a number of applications and standards which make up the development stack. Our application makes use of Amazon Web Services. The following Amazon services have all been utilized in some fashion:
 
-* Amazon Lightsail- A Virtual Private Service (VPS) provider allowing developers to quickly and easily build and host cloud applications. [AWS Lightsail Home Page](https://aws.amazon.com/lightsail/)
+* Amazon Lightsail- A Virtual Private Service (VPS) provider allowing developers to quickly and easily build and host cloud applications. > [AWS Lightsail Home Page](https://aws.amazon.com/lightsail/)
 * Amazon Identity and Access Management (IAM) - A user management tool allowing user to specify privileges and manage other Amazon Web Service users. [IAM Home Page](https://aws.amazon.com/iam/?nc=sn&loc=0)
 * Amazon S3 - A simple object storage platform facilitating object storage (tool images and manuals). [Amazon S3 Home Page](https://aws.amazon.com/s3/)
 
