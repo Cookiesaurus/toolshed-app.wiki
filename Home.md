@@ -14,9 +14,11 @@ The new SEAC Tool Shed database website application uses a number of application
 
 Furthermore, the following programming languages and frameworks have been used throughout the course of development, which combine to make up our application:
 
-* Node.js - > > > https://nodejs.org/en
-* CSS - 
-* Python - 
+* Node.js - JavaScript based development framework used to build the user facing portion of the application. Additionally, Node.js is used to handle all of our back-end logic establishing connections between Square's payment API and our MySQL database. > [Node.js Home Page](https://nodejs.org/en)
+* CSS - Cascading Style Sheets are used as styling and design tools for our user facing interfaces. > [CSS Home Page](https://www.w3.org/Style/CSS/Overview.en.html)
+* Python - A programming language utilized for scripting purposes. Here, python scripts are utilized for data migration purposes. > 
+***
+
 * MySQL -
 
 For more details on the protocol stack, please click on the links associated with each item described above.
