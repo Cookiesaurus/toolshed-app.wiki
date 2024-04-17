@@ -9,9 +9,7 @@ This page contains all of the necessary information for accessing each portion o
 
 ## Amazon S3
 
-# Programming Languages and Tools
-
-## Visual Studio Code
+# Programming Languages
 
 ### Node.js
 
@@ -21,6 +19,11 @@ This page contains all of the necessary information for accessing each portion o
 
 ### MySQL
 
+# Development Tools
+
+## Visual Studio Code
+
 ## MySQL Workbench
+
 
 # Square Access
