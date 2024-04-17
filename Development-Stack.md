@@ -7,7 +7,7 @@ Amazon Lightsail is A Virtual Private Service (VPS) provider allowing developers
 
 ## Amazon Identity and Access Management (IAM)
 When using Amazon Web Services, there are ways to manage who has access to AWS resources and what they can do. As such, Amazon's Identity and Access Management (IAM) tool facilitates the management of user privileges with regard to any AWS resource. For each member of the development team, specific user accounts have been carefully constructed to allow them access to all necessary AWS resources. These privileges are crucial  when accessing both the Lightsail and S3 tools. More information regarding IAM can be found [here]().
-> [IAM Home Page]> > >(https://aws.amazon.com/iam/?nc=sn&loc=0)
+> [IAM Home Page](https://aws.amazon.com/iam/?nc=sn&loc=0)
 
 ## Amazon S3
 A simple object storage platform facilitating object storage (tool images and manuals). - [Amazon S3 Home Page](https://aws.amazon.com/s3/)
