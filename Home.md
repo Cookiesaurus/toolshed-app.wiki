@@ -22,6 +22,13 @@ Furthermore, the following programming languages and frameworks have been used t
 For more details on the protocol stack, please click on the links associated with each item described above.
 
 ## Deployment Procedure
+The deployment procedure shall describe the steps necessary to ensure the new application runs smoothly using our established framework. Described below are two ways to deploy the application, each of which are for different circumstances.
+
+### Amazon Deployment Procedure
+Click here to learn about the Amazon deployment Process
+
+### Localhost Deployment Procedure
+Click here to learn about the Localhost deployment Process
 
 ## ⚙️ System Documentation
 This documentation is for developers and system administrators. These pages contain descriptions of the application's technical systems:
