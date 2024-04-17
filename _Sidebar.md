@@ -8,6 +8,8 @@
 
 # [**Accessing the Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack)
 
+***
+
 # 📚 Tutorials
 * [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)
 * [**Tool Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Tool-Management)
