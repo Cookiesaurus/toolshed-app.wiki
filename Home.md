@@ -6,7 +6,7 @@ Here's where you can find tutorials for the setup and operation of this applicat
 
 ## Development Stack
 
-The new SEAC Tool Shed database website application uses a number of applications and programming frameworks which make up the development stack. Our application makes use of Amazon Web Services in combination with Node.js, CSS, Python, and MySQL. For more information regarding the development stack, please see travel view the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page.
+The new SEAC Tool Shed database website application uses a number of applications and programming frameworks which make up the development stack. Our application makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For more information regarding the development stack, please see travel view the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page.
 
 
 ## Deployment Procedure
