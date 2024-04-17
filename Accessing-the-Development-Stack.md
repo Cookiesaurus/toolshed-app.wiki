@@ -8,3 +8,19 @@ This page contains all of the necessary information for accessing each portion o
 ## Amazon IAM
 
 ## Amazon S3
+
+# Programming Languages and Tools
+
+## Visual Studio Code
+
+### Node.js
+
+### CSS
+
+### Python
+
+### MySQL
+
+## MySQL Workbench
+
+# Square Access
