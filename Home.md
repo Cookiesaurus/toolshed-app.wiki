@@ -12,11 +12,6 @@ The new SEAC Tool Shed database website application uses a number of application
 ## Deployment Procedure
 The deployment procedure shall describe the steps necessary to ensure the new application runs smoothly using our established framework. Described below are two ways to deploy the application, each of which are for different circumstances.
 
-> ### Amazon Deployment Procedure
-Click here to learn about the Amazon deployment process.
-
-> ### Localhost Deployment Procedure
-Click here to learn about the Localhost deployment process.
 
 ## ⚙️ System Documentation
 This documentation is for developers and system administrators. These pages contain descriptions of the application's technical systems:
