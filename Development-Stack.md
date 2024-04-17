@@ -1,5 +1,5 @@
 
-Our development stack consists of a number of Amazon services. Additionally, the coding frameworks which include Node.js, CSS, Python, and MySQL have all been used some fashion throughout development. Below you will find information regarding each portion of the development stack.
+Our development stack consists of a number of Amazon Web Services including Lighsail, IAM, and S3. Additionally, the coding frameworks which include Node.js, CSS, Python, and MySQL have all been used some fashion throughout development. Below you will find information regarding each portion of the development stack.
 
 > * **Amazon Lightsail** - A Virtual Private Service (VPS) provider allowing developers to quickly and easily build and host cloud applications. > [AWS Lightsail Home Page](https://aws.amazon.com/lightsail/)
 > * **Amazon Identity and Access Management** (IAM) - A user management tool allowing user to specify privileges and manage other Amazon Web Service users. - [IAM Home Page](https://aws.amazon.com/iam/?nc=sn&loc=0)
