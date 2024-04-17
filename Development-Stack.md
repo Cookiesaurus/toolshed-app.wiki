@@ -3,7 +3,7 @@ A development stack is the combination of technologies, programming languages, f
 * [Lighsail](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail)
 * [IAM](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam) 
 * [S3](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3). 
-Additionally, the coding frameworks and languages include: 
+<br> Additionally, the coding frameworks and languages include: 
 * [Node.js](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#nodejs)
 * [CSS](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#css)
 * [Python](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#python) 
