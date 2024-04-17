@@ -1,5 +1,5 @@
 
-Our development stack consists of a number of Amazon Web Services including [Lighsail](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail), [IAM](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam), and [S3](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3). Additionally, the coding frameworks which include [Node.js](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#nodejs), [CSS](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#css), [Python](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#python), and [MySQL](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#mysql) have all been used some fashion throughout development. Below you will find information regarding each portion of the development stack.
+Our development stack consists of a number of Amazon Web Services including [Lighsail](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail), [IAM](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam), and [S3](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3). Additionally, the coding frameworks which include [Node.js](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#nodejs), [CSS](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#css), [Python](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#python), [MySQL](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#mysql), and [Squarehttps://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#square] have all been used some fashion throughout development. Below you will find information regarding each portion of the development stack.
 
 ## Amazon Lightsail
 Amazon Lightsail is A Virtual Private Service (VPS) provider allowing developers the ability to quickly and easily build and cloud host web applications. The new SEAC Tool Shed application uses both a **Lightsail Instance**, which acts as a server hosting the publicly-accessible application and a **Lightsail Database**, which hosts all SEAC Tool Shed information including user accounts, tools, and transactions. More information regarding Lightsail can be found [here](). 
@@ -14,13 +14,21 @@ Tool images and Tool manuals are crucial items key in the current Tool Shed syst
 > [Amazon S3 Home Page](https://aws.amazon.com/s3/)
 
 ## Node.js
-Node.js is a JavaScript based development framework used to build all of our application user facing pages and interfaces. Additionally, Node.js is used to handle all of our back-end logic when we establish connections between Square's payment API and our MySQL database. - [Node.js Home Page](https://nodejs.org/en)
+Node.js is a JavaScript based development framework used to build all of our application's user facing pages and interfaces. Additionally, Node.js is used to handle all of our back-end connections between Square's payment API and our MySQL database. More information regarding Node.js and can be found [here]().
+> [Node.js Home Page](https://nodejs.org/en)
 
 ## CSS
-Cascading Style Sheets are used as styling and design tools for our front-end interfaces. - [CSS Home Page](https://www.w3.org/Style/CSS/Overview.en.html)
+Cascading Style Sheets are a styling language used on web pages to apply designs to make web pages look, well pretty. Our front-end interfaces are no exception as they use custom CSS files to stylize each and every user facing page. More information regarding CSS and can be found [here]().
+> [CSS Home Page](https://www.w3.org/Style/CSS/Overview.en.html)
 
 ## Python
-A programming language utilized for scripting purposes. Here, python scripts are utilized for data migration purposes. - [Python Home Page](https://www.python.org/)
+Python is programming language praised for its utility with regard to scripting purposes. Scripting refers to the automation of certain processes and, in this applications case, Python has been used to automate the data migration process from the current system to the new system. More information regarding Python and can be found [here]().
+> [Python Home Page](https://www.python.org/)
 
 ## MySQL
-A relational database management system. MySQL is used to create the Tool Shed database holding all tool, user, and transaction data. - [MySQL Home Page](https://www.mysql.com/)
+A need for a database system to manage all of the current Tool Shed data is extremely important. As such, MySQL, a relational database management system is implemented to create and manage all database functionality for user, tool, and transaction information. More information regarding Python and can be found [here]().
+> [MySQL Home Page](https://www.mysql.com/)
+
+## Square
+Payment integration is a crucial requirement for the new Tool Shed application. As such, our team utilized Square to facilitate all payment transactions. Throughout the application, a number of command calls are used, calling the Square API to facilitate payments, upgrades, and cancellations. More information regarding Python and can be found [here]().
+> [Square Home Page](https://squareup.com/us/en)
