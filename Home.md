@@ -1,4 +1,4 @@
-## 👋 Welcome to the SEAC Tool Shed Wiki!
+# 👋 Welcome to the SEAC Tool Shed Wiki!
 
 The SEAC Tool Shed application is an interface and database application for the Tool Shed program of the [Southeast Area Coalition (SEAC)](https://seacrochester.org/). The application is meant to handle user, transaction, and system information; to increase efficiency and decrease cost; and to provide a platform for the program's continued growth. Our [Deployment Plan](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) contains all relevant information on installation and initial setup of the application.
 
