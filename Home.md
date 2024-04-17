@@ -24,10 +24,10 @@ For more details on the protocol stack, please click on the links associated wit
 ## Deployment Procedure
 The deployment procedure shall describe the steps necessary to ensure the new application runs smoothly using our established framework. Described below are two ways to deploy the application, each of which are for different circumstances.
 
-### Amazon Deployment Procedure
+> ### Amazon Deployment Procedure
 Click here to learn about the Amazon deployment Process
 
-### Localhost Deployment Procedure
+> ### Localhost Deployment Procedure
 Click here to learn about the Localhost deployment Process
 
 ## ⚙️ System Documentation
