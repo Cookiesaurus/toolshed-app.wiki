@@ -88,6 +88,7 @@ The "Delete" pages allows those with access to delete the database. WARINING - I
 ## Visual Studio Code
 
 ## MySQL Workbench
+MySQL Workbench is a staple development used by the backend database team during application development. This tool allows developers to  efficiently construct MySQL database tables, queries, and diagrams. For the purposes of this application, if the initial database ever needed to be initialized, MySQL database could easily accomplish this. In order to install MySQL Workbench, travel to the [MySQL community downloads page](https://dev.mysql.com/downloads/workbench/). Once here, make sure the proper version of Workbench is chosen for you current system (As of the making of this wiki, the version is MySQL Workbench 8.0.36). FINISH LATER.
 
 # Square Access
 
