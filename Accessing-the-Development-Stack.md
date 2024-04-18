@@ -18,6 +18,15 @@ After typing in these credentials, log in, and, after verification, Congratulati
 From this dashboard, you'll be able fully access each part of the AWS environment. In subsequent sections, more detail will be revealed regarding each AWS technology used in this application.
 
 ## Amazon Lightsail
+Amazon Lightsail is A Virtual Private Service (VPS) provider currently hosting both our web application and database system. The following instruction will guide you through how to access and manage your Lightsail instance. To reach the AWS Lightsail dashboard, a few options are available. Near the top of the AWS dashboard, a search bar appears. In the search bar, you can type "Lightsail" to travel to the dashboard. Additionally, Lightsail has been added as a favorite service, meaning it now is pinned below the search bar. Pressing this button will also allow you to reach the Lightsail dashboard.
+
+<img width="1280" alt="Lightsail Search" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/72368768-b73f-4a20-b6bc-db9b674ae0cb">
+
+### Lightsail Node.js Instance
+The Amazon Node.js instance is the server currently hosting the web application. 
+
+### Lightsail MySQL Database 
+Amazon Lightsail also supports the MySQL database storing all user, tool, and transaction information.
 
 ## Amazon IAM
 
