@@ -73,6 +73,8 @@ The "Delete" pages allows those with access to delete the database. WARINING - I
 
 # Programming Languages
 
+***
+
 ## Node.js
 
 ## CSS
@@ -84,6 +86,8 @@ The "Delete" pages allows those with access to delete the database. WARINING - I
 ***
 
 # Development Tools
+
+***
 
 ## Visual Studio Code
 
