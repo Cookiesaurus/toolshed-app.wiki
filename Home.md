@@ -20,18 +20,3 @@ Systems documentation refers to all descriptions of the application's technical 
 
 ## 📚 System Tutorials
 The following tutorials will contain information regarding various actions around the site. Please refer to the designated sections to learn more about these user actions.
-
-### Customer Actions
-#### Sign-up & Login
-#### Finding a Tool
-#### Reserving a Tool
-#### Checking out a Tool
-#### Returning a Tool
-#### Payment and Fee Information
-
-### Admin Actions
-#### [User Management]()
-#### [Tool Management]()
-#### [Report Management]()
-#### [Loan Management]()
-#### [Site Configuration]()
