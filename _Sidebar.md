@@ -45,7 +45,7 @@
 
 *** 
 
-# [**System Tutorials**]()
+# [**System Tutorials**](https://github.com/Cookiesaurus/toolshed-app/wiki/System Tutorials)
 
 # 📚 Tutorials
 * [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)
