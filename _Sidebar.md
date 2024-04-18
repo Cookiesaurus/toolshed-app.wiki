@@ -15,9 +15,9 @@
 ***
 
 # [**Accessing the Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack)
-* [**Amazon Services**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-services)
-* [**Amazon Lightsail**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-lightsail)
--- [**Amazon Node.js Instance**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#lightsail-nodejs-instance)
+- [**Amazon Services**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-services)
+- [**Amazon Lightsail**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-lightsail)
+--[**Amazon Node.js Instance**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#lightsail-nodejs-instance)
 -- [**Amazon MySQL Database**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#lightsail-mysql-database)
 *
 *
