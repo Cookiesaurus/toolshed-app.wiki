@@ -32,14 +32,36 @@ Amazon Lightsail also supports the MySQL database storing all user, tool, and tr
 
 Once clicked, you'll be able to see the Lightsail database named "SEAC-Tool-Shed-Database". To gain more information about this database instance, click on the database name. Here, the Lightsail database can be managed. There are a number of tabs which contain important information regarding the current database instance.
 
-#### Connect Page
+#### Connect
 
 <img width="512" alt="Database Dashboard" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/1f26d3a4-3be4-4aec-bde4-3c4d0affde61">
 
 On the "Connect" page, a number of important areas are highlighted above. In green, we can see a number of important metrics related to the database including system memory, the number of CPUs, and total storage. Here, we can also stop or reboot our database instance. In blue, we can see login information for how to connect to the database through secure shell (SSH) or other means. More on this will come later when using [MySQL Workbench](). Lastly, in red, we can see the database endpoint and port. These will be used in our application code in order to connect and make calls to the database to lookup, insert, delete, and update any data.
 
+#### Logs & History
 
-## Amazon IAM
+On the "Logs & history" page, metrics regarding error logs. Additional logs can be enabled; however, this may impact read and write performance of the database and as a result, these logs are currently disabled. They can be re-enabled at any time.
+
+#### Metrics
+
+The "Metrics" page contains a graph viewer where you can observe the performance of the database system. These metrics include CPU utilization and Database connections. More reports can also be observed. Lastly, if needed alarms can be added which can be customized to send emails or text messages when certain criteria related to the database is met such as low memory or low storage.
+
+#### Networking
+
+The "Networking" page to modify network security related to your database instance. To ensure all users are able to access your database, the networking option slider must be set to allow public access. This will ensure all users can properly access all applicable system information stored here.
+
+#### Snapshots & restore
+
+The "Snapshots & restore" page allows you to manually create database backups. Additionally, the emergency restore feature allows you to restore your database to from. The database status and data is also captured on a weekly basis.
+
+
+#### Tags
+
+The "Tags" page uses tags to filter and organize your resources in the Lightsail console. Our Lighsail instance doesn't use tags and as such, this tab should be avoided.
+
+#### Delete
+
+The "Delete" pages allows those with access to delete the database. WARINING - If this button is pressed, all database data will be deleted with no guaranteed recovery! Proceed with caution with this option.
 
 ## Amazon S3
 
