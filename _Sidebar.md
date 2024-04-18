@@ -1,6 +1,8 @@
-🏠 [**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki)
+## 🏠 [**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki)
 
-# [**Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack)
+<br>
+
+## [**Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack)
 * [**Amazon Lightsail**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail)
 * [**Amazon IAM**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam)
 * [**Amazon S3**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3)
@@ -10,22 +12,22 @@
 * [**MySQL**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#mysql)
 * [**Square**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#square)
 
-***
+<br>
 
-# [**Accessing the Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack)
+## [**Accessing the Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack)
 
-***
+<br>
 
-# 📚 Tutorials
+## 📚 Tutorials
 * [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management)
 * [**Tool Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Tool-Management)
 * [**Loan Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Loan-Management)
 * [**Report Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/Report-Management)
 * [**Site Configuration**](https://github.com/Cookiesaurus/toolshed-app/wiki/Site-Configuration)
 
-***
+<br>
 
-# ⚙️ System Documentation
+## ⚙️ System Documentation
 * [**Database Schema**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema)
 * [**Directory Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Directory-Information)
 
