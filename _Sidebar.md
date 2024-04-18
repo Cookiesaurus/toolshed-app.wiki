@@ -32,7 +32,7 @@
 
 ***
 
-# [**Deployment Procedure**]()
+# [**Deployment Procedure**](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment-Procedure)
 
 *** 
 
