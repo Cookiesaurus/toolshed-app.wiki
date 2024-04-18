@@ -1,9 +1,9 @@
-# Privileges, User Levels, and Access Levels
+## Privileges, User Levels, and Access Levels
 
-# Database Schema Information
+## Database Schema Information
 
-# Application User Interfaces
+## Application User Interfaces
 
-# Application Directory Structure
+## Application Directory Structure
 
-# Data Migration
+## Data Migration
