@@ -16,7 +16,7 @@ In order to ensure the new SEAC Tool Shed database web application can be access
 The deployment procedure shall describe the steps necessary to ensure the new application runs smoothly using our established framework. Please travel to the [Deployment Procedure](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment-Procedure) page for more information.
 
 ## ⚙️ System Documentation
-Systems documentation refers to all descriptions of the application's technical systems and structures. Please refer to the [System Documentation](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation) page for more details.
+System documentation refers to all descriptions of the application's technical systems and structures. Please refer to the [System Documentation](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation) page for more details.
 
 ## 📚 System Tutorials
-The following tutorials will contain information regarding various actions around the site. Please refer to the designated sections to learn more about these user actions.
+System tutorials will contain information regarding various actions around the site. Please refer to the designated [System Tutorials](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Tutorials) to learn more about these actions.
