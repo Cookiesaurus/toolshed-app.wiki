@@ -24,7 +24,7 @@ The following systems documentation contain descriptions of the application's te
 
 ### Application User Interfaces
 
-### Application File Structure
+### Application Directory Structure
 
 ### Data Migration
 
