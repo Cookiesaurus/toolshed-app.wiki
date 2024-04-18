@@ -18,6 +18,8 @@ The deployment procedure shall describe the steps necessary to ensure the new ap
 ## ⚙️ System Documentation
 The following systems documentation contain descriptions of the application's technical systems and structures. Please refer to the designated section for more information.
 
+### Privileges, User Levels, and Access Levels
+
 ### Database Schema Information
 
 ### Application User Interfaces
