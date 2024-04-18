@@ -69,8 +69,6 @@ The "Delete" pages allows those with access to delete the database. WARINING - I
 
 ## Amazon S3
 
-***
-
 # Programming Languages
 
 ***
@@ -83,8 +81,6 @@ The "Delete" pages allows those with access to delete the database. WARINING - I
 
 ## MySQL
 
-***
-
 # Development Tools
 
 ***
@@ -93,6 +89,6 @@ The "Delete" pages allows those with access to delete the database. WARINING - I
 
 ## MySQL Workbench
 
-***
-
 # Square Access
+
+***
