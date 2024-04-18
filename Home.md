@@ -4,6 +4,10 @@ The SEAC Tool Shed application is an interface and database application for the 
 
 Here's where you can find tutorials for the setup and operation of this application, as well as project documentation for technical aspects. See the sidebar for links to each page.
 
+## Development Stack
+
+The new SEAC Tool Shed database website application uses a number of applications and programming frameworks which make up the development stack. Our application makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For more information regarding the development stack, please see the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page.
+
 ## Accessing the Deployment Stack
 
 In order to ensure the new SEAC Tool Shed database web application can be accessed, it's important to ensure all parts of the development stack can be accessed. The [Accessing the Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack) page contains tutorials for accessing the Amazon Web Services and Square payment environments while also providing instruction on how to properly view (and potentially modify) all production code. 
@@ -16,8 +20,6 @@ The deployment procedure shall describe the steps necessary to ensure the new ap
 ## ⚙️ System Documentation
 This documentation is for developers and system administrators. These pages contain descriptions of the application's technical systems:
 * [**Database Schema**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema): Schema diagram and table descriptions.
-* [**Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack): Information on the application's related technologies.
-( [**Accessing the Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack): 
 * [**Directory Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Back%E2%80%90End-Information): Site and data directories and their contents.
 
 ## 📚 System Tutorials
