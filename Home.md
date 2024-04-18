@@ -12,23 +12,34 @@ The new SEAC Tool Shed database website application uses a number of application
 
 In order to ensure the new SEAC Tool Shed database web application can be accessed, it's important to ensure all parts of the development stack can be accessed. The [Accessing the Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack) page contains tutorials for accessing the Amazon Web Services and Square payment environments while also providing instruction on how to properly view (and potentially modify) all production code. 
 
-
 ## Deployment Procedure
 The deployment procedure shall describe the steps necessary to ensure the new application runs smoothly using our established framework. Described below are two ways to deploy the application, each of which are for different circumstances.
 
-
 ## ⚙️ System Documentation
-This documentation is for developers and system administrators. These pages contain descriptions of the application's technical systems:
-* [**Database Schema**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema): Schema diagram and table descriptions.
-* [**Directory Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Back%E2%80%90End-Information): Site and data directories and their contents.
+The following systems documentation contain descriptions of the application's technical systems and structures. Please refer to the designated section for more information.
+
+### Database Schema Information
+
+### Application User Interfaces
+
+### Application File Structure
+
+### Data Migration
 
 ## 📚 System Tutorials
-These pages contain tutorials for a new user to setup and operate this application:
-* [**User Management**](https://github.com/Cookiesaurus/toolshed-app/wiki/user-management): Create, view, edit, and delete User Accounts.
-* [**Tool Management**](): Create, view, edit, and delete Tool items.
-* [**Loan Management**](): Initiate, cancel, refund, and resolve Loans.
-* [**Report Management**](): Create, view, schedule, and manage reports.
-* [**Site Configuration**](): Adjust and update website information and displays.
+The following tutorials will contain information regarding various actions around the site. Please refer to the designated sections to learn more about these user actions.
 
+### Customer Actions
+#### Sign-up & Login
+#### Finding a Tool
+#### Reserving a Tool
+#### Checking out a Tool
+#### Returning a Tool
+#### Payment and Fee Information
 
-<br>
+### Admin Actions
+#### [User Management]()
+#### [Tool Management]()
+#### [Report Management]()
+#### [Loan Management]()
+#### [Site Configuration]()
