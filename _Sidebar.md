@@ -1,6 +1,6 @@
 ## 🏠 [**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki)
 
-## [**Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack)
+* [**Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack)
 * [**Amazon Lightsail**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail)
 * [**Amazon IAM**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam)
 * [**Amazon S3**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3)
