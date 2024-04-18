@@ -6,7 +6,7 @@ Here's where you can find tutorials for the setup and operation of this applicat
 
 ## Development Stack
 
-The application's development stack makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For more information regarding the development stack, please see the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page. For documentation on the external technologies, see the footer.
+The application's development stack makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For documentation on the external technologies, see the footer. For more information regarding the development stack, please see the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page. 
 
 * [**Amazon Lightsail**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail)
 * [**Amazon IAM**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam)
