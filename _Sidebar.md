@@ -4,13 +4,13 @@
 
 # [**Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack)
 > [**Amazon Lightsail**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail)
-* [**Amazon IAM**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam)
-* [**Amazon S3**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3)
-* [**Node.js**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#nodejs)
-* [**CSS**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#css)
-* [**Python**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#python)
-* [**MySQL**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#mysql)
-* [**Square**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#square)
+> [**Amazon IAM**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam)
+> [**Amazon S3**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3)
+> [**Node.js**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#nodejs)
+> [**CSS**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#css)
+> [**Python**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#python)
+> [**MySQL**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#mysql)
+> [**Square**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#square)
 
 ***
 
