@@ -6,7 +6,16 @@ Here's where you can find tutorials for the setup and operation of this applicat
 
 ## Development Stack
 
-The new SEAC Tool Shed database website application uses a number of applications and programming frameworks which make up the development stack. Our application makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For more information regarding the development stack, please see the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page.
+The application's development stack makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For more information regarding the development stack, please see the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page. For documentation on the external technologies, see the footer.
+
+* [**Amazon Lightsail**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail)
+* [**Amazon IAM**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam)
+* [**Amazon S3**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3)
+* [**Node.js**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#nodejs)
+* [**CSS**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#css)
+* [**Python**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#python)
+* [**MySQL**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#mysql)
+* [**Square**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#square)
 
 ## Accessing the Deployment Stack
 
