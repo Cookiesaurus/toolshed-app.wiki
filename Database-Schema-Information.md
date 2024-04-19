@@ -127,7 +127,7 @@ The `Gift_Cards` table contains Gift Card data, such as the Membership Level of 
 The `Membership_Levels` table contains membership levels, such as `Builder` and `Contractor`. It connects with the `Accounts` and `Gift_Cards` tables.
 | Field | Type | Purpose | Details |
 | :---- | :--- | :------ | :------ | 
-| Membership_Level | TINYINT UNSIGNED | The **primary key** of the table; connects with the `Accounts` table. Stores the unique ID for each membership level: 1 is `Registration`, 2 is `Tinkerer`, etc. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
+| Membership_Level | TINYINT UNSIGNED | The **primary key** of the table; connects with the `Accounts` table. Stores the unique ID for each membership level: 1 is `Tinkerer`, 2 is `MacGyver`, etc. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
 | Membership_Title | VARCHAR(255) | The name of the membership level, such as `MacGyver`. | NOT NULL |
 | Membership_Price | FLOAT | The annual purchase price of the membership. | NOT NULL |
 | Max_Tool_Checkout | INT UNSIGNED | The maximum number of tools that can be checked out under the membership level. | NOT NULL |
@@ -209,7 +209,7 @@ The `Tools` table contains tool data objects. It connects with the `Brands`, `To
 | :---- | :--- | :------ | :------ | 
 | Tool_ID | INT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL AUTO_INCREMENT |
 | Old_Tool_ID | VARCHAR(255) | A field used for data migration. | DEFAULT NULL |
-| Tool_Name | VARCHAR(255) | The name of the tool. | NOT NULL |
+| Tool_Name | VARCHAR(255) NULL| The name of the tool. | NOT NULL |
 | Brand_Name | VARCHAR(255) | The brand of the tool; connects with the `Brands` table as a **foreign key**. | DEFAULT NULL |
 | Tool_Weight | FLOAT | The weight of the tool, in pounds. | DEFAULT NULL |
 | Tool_Size | VARCHAR(255) | The size of the tool, in inches. | DEFAULT NULL |
