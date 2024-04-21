@@ -11,7 +11,7 @@ Here you can find helpful tutorials on how to interact with and use the web app 
 ## Tools
 * [Adding a tool](https://github.com/Cookiesaurus/toolshed-app/wiki/Adding-a-tool)
 * [Editing an existing tool's information](https://github.com/Cookiesaurus/toolshed-app/wiki/Editing-an-existing-tool's-information)
-* [Removing an existing tool]()
+* [Removing an existing tool](https://github.com/Cookiesaurus/toolshed-app/wiki/Removing-an-existing-tool)
 
 ## Loans
 * [Making a reservation]()
