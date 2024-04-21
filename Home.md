@@ -6,17 +6,19 @@ Here's where you can find tutorials for the setup and operation of this applicat
 
 ## Development Stack
 
-The new SEAC Tool Shed database website application uses a number of applications and programming frameworks which make up the development stack. Our application makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For more information regarding the development stack, please see the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page.
+The application's development stack makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For more information regarding the development stack, please see the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page.
 
 ## Accessing the Deployment Stack
 
-In order to ensure the new SEAC Tool Shed database web application can be accessed, it's important to ensure all parts of the development stack can be accessed. The [Accessing the Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack) page contains tutorials for accessing the Amazon Web Services and Square payment environments while also providing instruction on how to properly view (and potentially modify) all production code. 
+In order to ensure the new SEAC Tool Shed database web application can be accessed, it's important to ensure all parts of the development stack can be accessed. The [Accessing the Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack) page contains tutorials for accessing the Amazon Web Services and Square payment environments, as well as instructions on how to view and modify production code. 
 
 ## Deployment Procedure
-The deployment procedure shall describe the steps necessary to ensure the new application runs smoothly using our established framework. Please travel to the [Deployment Procedure](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment-Procedure) page for more information.
+The deployment procedure describes the steps necessary to ensure the application runs smoothly. The [Deployment Procedure](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment-Procedure) page contains more information on deployment and initial setup.
 
 ## ⚙️ System Documentation
-System documentation refers to all descriptions of the application's technical systems and structures. Please refer to the [System Documentation](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation) page for more details.
+System documentation outlines and explains the application's technical systems and structures. The [System Documentation](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation) pages contain detailed information on their respective topics.
 
 ## 📚 System Tutorials
-System tutorials will contain information regarding various actions around the site. Please refer to the designated [System Tutorials](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Tutorials) to learn more about these actions.
+System tutorials provide instruction on performing various actions around the site. Please refer to the designated [System Tutorials](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Tutorials) pages to learn more about specific actions.
+
+<br>
