@@ -14,7 +14,7 @@ Top-level files are used to configure our application, manage dependencies, run 
 Top-level folders are used to organize our code base and separate the different functionalities necessary for our application. These folders include:
 
 - `actions`: This houses all of the server action functions that can be used in Server and Client Components to handle form submissions and data mutations in our application.
-- `app`: This defines all of the routes within the web application wherein each folder is a route and the content of that folder is what is displayed for the user or is a nested route. **This is excluding the app/css folder which specifically is used to organize all of the styling of the component within the application. **
+- `app`: This defines all of the routes within the web application wherein each folder is a route and the content of that folder is what is displayed for the user or is a nested route. **This is excluding the app/css folder which is solely used to organize all of the styling of the component within the application.**
   - Each folder acts as a route segment, for example, `app/giftcard` is the `/giftcard` route. 
   - Nested folders act as nested routes, for example, `app/account/membership` is the `/account/membership` route. 
   - Within each of the route folders, there are specific file conventions that define the user interface:
@@ -22,5 +22,12 @@ Top-level folders are used to organize our code base and separate the different 
     - `page.js`: Defines the UI that is unique to that route.
     - `not-found`: Defines the UI that is displayed when a route is not defined within a segment.
     - `error.js`: Defines an error UI boundary for a route segment.
-- `components`: This houses all of our user interface components that are used within our application. Each subdirectory specifies the component that is being created for the user within the application.
+    -  `global.css`: Defines the styling that is used within the entire application
+- `components`: This houses all of our user interface components that are used within our application. Each subdirectory or file specifies the component that is being created for the user within the application. 
 - `Database`: This houses all of the database-specific files needed for our application.
+  - The Python files: `accountmigration.py` and `datamigration.py` are used to populate the database with the SEAC Tool Shed's current data.
+  - The SQL files: `Needed_Queries.sql`, `SEAC Tool Shed with Customer column.sql`, and `SEAC_Tool_Shed.sql` are used to create the database that is utilized within the web application. 
+  - The MyWorkBench file: `SEAC_Tool_Shed_Database_Schema.mwb` is used for documentation purposes and displays the schema for the current database that is being used within the application.
+
+- `lib`: This configures the necessary styling for the react data table third party component that is used within the application.
+ 
