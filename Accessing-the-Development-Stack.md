@@ -94,6 +94,22 @@ MySQL Workbench is a staple development used by the backend database team during
 > [!NOTE] 
 > MySQL must be first installed before proceeding with the next steps. To install MySQL, refer to the [MySQL](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#mysql) section.
 
+Once MySQL is installed, on your MySQL Workbench dashboard, you should be able to view your local instance for MySQL. It will look something like this:
+<img width="884" alt="MySQL Workbench Dashboard" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/4d7df7e9-14c5-4811-95e4-1598d72a631e">
+Now, we will connect MySQL Workbench to our Lightsail database instance, holding all of the Tool Shed data. On the dashboard, next to "MySQL Connections", press the "+" button. This will pop up with the "Setup New Connection" window. We will need some Lightsail credentials in order to create this connection. These include the following:
+
+> Hostname: ls-9858058d0f47c2e4c292c2426c0260847de1aa38.c3i8ssyyouhq.us-east-2.rds.amazonaws.com
+> Username: dbmasteruser
+> Port: 3306
+> Password: ;p+Y<z15XBle|lw[1JXJPuy00Yg<knMj
+
+The connection name should be named "SEAC-Tool-Shed-Database". These credentials must be inputed EXACTLY as they are shown above. The "Setup New Connection" window should look like the following: 
+
+<img width="585" alt="Test MySQL Connection" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/90628ba1-d6fc-46f7-9143-89a9297a73a9">
+
+Once all credentials are entered, press "Close" and click on the new MySQL Connection on the dashboard. Enter the password and if done correctly, you 
+will now be able to view the "SEAC_Tool_Shed" database on the Lightsail database instance. To see the database, click on "Schemas" and you will see the "SEAC_Tool_Shed" database! If any problems arise, make sure all of your credentials are correct, you have MySQL Server running on your machine, and the Lightsail database instance is running.
+
 # Square Access
 
 ***
