@@ -14,7 +14,7 @@ Here you can find helpful tutorials on how to interact with and use the web app 
 * [Removing an existing tool](https://github.com/Cookiesaurus/toolshed-app/wiki/Removing-an-existing-tool)
 
 ## Loans
-* [Making a reservation]()
+* [Making a reservation](https://github.com/Cookiesaurus/toolshed-app/wiki/Making-a-reservation)
 * [Completing a reservation]()
 * [Canceling a reservation]()
 * [Check in a tool]()
