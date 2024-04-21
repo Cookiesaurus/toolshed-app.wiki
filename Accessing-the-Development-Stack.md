@@ -28,7 +28,7 @@ Amazon Lightsail is A Virtual Private Service (VPS) provider currently hosting b
 The Amazon Node.js instance is the server currently hosting the web application. 
 
 ### Lightsail MySQL Database 
-Amazon Lightsail also supports the MySQL database storing all user, tool, and transaction information. To get more information regarding the strutcure of the database, please visit the [page]() page. In order to access your current database instance, press the "Databases" tab near the left side of the dashboard.
+Amazon Lightsail also supports the MySQL database storing all user, tool, and transaction information. To get more information regarding the structure of the database, please visit the [Database Schema Information page](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema-Information) page. In order to access your current database instance, press the "Databases" tab near the left side of the dashboard.
 
 <img width="1280" alt="Lightsail Database" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/8a6c041a-72b5-47f0-a812-a90cb6f978c8">
 
