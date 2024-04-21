@@ -90,7 +90,7 @@ The "Delete" pages allows those with access to delete the database. WARINING - I
 ## MySQL Workbench
 MySQL Workbench is a staple development used by the backend database team during application development. This tool allows developers to  efficiently construct MySQL database tables, queries, and diagrams. For the purposes of this application, if the initial database ever needed to be initialized, MySQL database could easily accomplish this. In order to install MySQL Workbench, travel to the [MySQL community downloads page](https://dev.mysql.com/downloads/workbench/). Once here, make sure the proper version of Workbench is chosen for you current system (As of the making of this wiki, the version is MySQL Workbench 8.0.36). Press the download button, on the next page press "No thanks, just start my download". Once the download is complete, open the wizard to begin installation. Proceed through the next few pages, pressing "Next" when applicable. Once the download is complete, you'll now be able use MySQL Workbench to view database data. 
 
-[!NOTE] MySQL must be first installed before proceeding with the next steps. To install MySQL, refer to the []() section.
+[!NOTE] MySQL must be first installed before proceeding with the next steps. To install MySQL, refer to the [MySQL](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#mysql) section.
 
 # Square Access
 
