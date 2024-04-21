@@ -20,5 +20,4 @@ Here you can find helpful tutorials on how to interact with and use the web app 
 * [Check in a tool](https://github.com/Cookiesaurus/toolshed-app/wiki/Check-in-a-tool)
 
 ## Reports
-* [View a report]()
-* [Download reports]()
+* [View a report](https://github.com/Cookiesaurus/toolshed-app/wiki/View-a-report)
