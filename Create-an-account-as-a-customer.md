@@ -1,5 +1,7 @@
-# Create an account as a customer
 There are two main ways in which to create an account for the SEAC Tool Shed web app: as any user through the public facing side/interface, and through the admin dashboard.
+
+***
+
 1. From the main page, click on the Login button at the top right of the screen. 
 2. Under the login button, there is a prompt saying that if you do not have an account click on the underlined text, “Sign up”. 
 3. On this page input the necessary information that is prompted. 
