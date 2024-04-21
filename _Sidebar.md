@@ -39,8 +39,8 @@
 # [**System Documentation**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation)
 * [**Privileges, User Levels, and Access Levels**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#privileges-user-levels-and-access-levels)
 * [**Database Schema Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema-Information)
-* [**Application User Interfaces**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#application-user-interfaces)
-* [**Application Directory Structure**](https://github.com/Cookiesaurus/toolshed-app/wiki/Directory-Information)
+* [**User Interface**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#application-user-interfaces)
+* [**Project Directory Structure**](https://github.com/Cookiesaurus/toolshed-app/wiki/Application-Directory-Structure)
 * [**Data Migration**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#data-migration)
 
 *** 
