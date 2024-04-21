@@ -8,12 +8,19 @@ Top-level files are used to configure our application, manage dependencies, run 
 - `.env.local`: Local environment variables
 - `.gitignore`: Git files and folders to ignore
 - `jsconfig.json`: Configuration file for JavaScript
+- `Accounts_ToolShed.xlsx`, `Accounts_ToolShed.xls`, `Gate_Review_2_Tools.xlsx`, `Gate_Review_2_Tools.xlsx`, and `Gate_Review_2_Tools.xls`: Excel files that are used to organize the SEAC Tool Shed's current data for migration. 
 
 ## Top Level Folders
 
 Top-level folders are used to organize our code base and separate the different functionalities necessary for our application. These folders include:
 
 - `actions`: This houses all of the server action functions that can be used in Server and Client Components to handle form submissions and data mutations in our application.
+  - `actions.js` : This handles all of the logic that is needed for logging in as a current user, performing late tool payments, updating user information ie: changing passwords, or updating memberships and then query the database as necessary.
+  - `addNewUser.js` : This handles all of the actions necessary for creating a new user including adding the user to the database and sending an email for confirmation of account creation. 
+  - `adminActions.js` : This handles all of the actions that can be preformed by users with access to the admin dashboard ie: processing check in's, cancelling tool reservations, adding custom transactions, and confirmation of tool being successfully checked out via email.
+  - `customerActions.js`: This handles the actions that can be preformed on the product's page of each tool ie: creating a reservation of a tool and sending an email of confirmation of the tool being reserved.
+  - `squareActions.js`: This handles all of the actions that are needed when interacting with the Square API ie: preforming payments, sending and gift cards.
+  - `toolActions.js`: This handles all actions that can be preformed on tools ie: adding, deleting, updating tools and uploading any necessary files to the Amazon S3 Bucket. 
 - `app`: This defines all of the routes within the web application wherein each folder is a route and the content of that folder is what is displayed for the user or is a nested route. **This is excluding the app/css folder which is solely used to organize all of the styling of the component within the application.**
   - Each folder acts as a route segment, for example, `app/giftcard` is the `/giftcard` route. 
   - Nested folders act as nested routes, for example, `app/account/membership` is the `/account/membership` route. 
@@ -25,7 +32,7 @@ Top-level folders are used to organize our code base and separate the different 
     -  `global.css`: Defines the styling that is used within the entire application
 - `components`: This houses all of our user interface components that are used within our application. Each subdirectory or file specifies the component that is being created for the user within the application. 
 - `Database`: This houses all of the database-specific files needed for our application.
-  - The Python files: `accountmigration.py` and `datamigration.py` are used to populate the database with the SEAC Tool Shed's current data.
+  - The Python files: `accountmigration.py` and `datamigration.py` are used to populate the database with the SEAC Tool Shed's current data from the Excel files.
   - The SQL files: `Needed_Queries.sql`, `SEAC Tool Shed with Customer column.sql`, and `SEAC_Tool_Shed.sql` are used to create the database that is utilized within the web application. 
   - The MyWorkBench file: `SEAC_Tool_Shed_Database_Schema.mwb` is used for documentation purposes and displays the schema for the current database that is being used within the application.
 
