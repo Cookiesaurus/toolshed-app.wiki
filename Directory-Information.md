@@ -21,7 +21,7 @@ Top-level folders are used to organize our code base and separate the different 
   - `customerActions.js`: This handles the actions that can be preformed on the product's page of each tool ie: creating a reservation of a tool and sending an email of confirmation of the tool being reserved.
   - `squareActions.js`: This handles all of the actions that are needed when interacting with the Square API ie: preforming payments, sending and gift cards.
   - `toolActions.js`: This handles all actions that can be preformed on tools ie: adding, deleting, updating tools and uploading any necessary files to the Amazon S3 Bucket. 
-- `app`: This defines all of the routes within the web application wherein each folder is a route and the content of that folder is what is displayed for the user or is a nested route. **This is excluding the app/css folder which is solely used to organize all of the styling of the component within the application.**
+- `app`: This defines all of the routes within the web application wherein each folder is a route and the content of that folder is what is displayed for the user or is a nested route. **This is excluding the app/css folder which is solely used to organize all of the styling of the components within the application.**
   - Each folder acts as a route segment, for example, `app/giftcard` is the `/giftcard` route. 
   - Nested folders act as nested routes, for example, `app/account/membership` is the `/account/membership` route. 
   - Within each of the route folders, there are specific file conventions that define the user interface:
