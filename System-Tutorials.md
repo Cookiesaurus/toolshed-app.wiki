@@ -15,7 +15,7 @@ Here you can find helpful tutorials on how to interact with and use the web app 
 
 ## Loans
 * [Making a reservation]()
-* [Completing a reservation()
+* [Completing a reservation]()
 * [Canceling a reservation]()
 * [Check in a tool]()
 
