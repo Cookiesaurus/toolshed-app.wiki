@@ -6,7 +6,7 @@ Here you can find helpful tutorials on how to interact with and use the web app 
 * [Create an account for another person as a privileged user](https://github.com/Cookiesaurus/toolshed-app/wiki/Create-an-account-for-another-user-as-privileged-user)
 * [Editing your own account information](https://github.com/Cookiesaurus/toolshed-app/wiki/Editing-your-own-account-information)
 * [Editing the account information of another person as a privileged user](https://github.com/Cookiesaurus/toolshed-app/wiki/Editing-the-account-information-of-another-person-as-a-privileged-user)
-* [Deleting an account]()
+* [Deleting an account](https://github.com/Cookiesaurus/toolshed-app/wiki/Deleting-an-account)
 
 ## Tools
 * [Adding a tool]()
