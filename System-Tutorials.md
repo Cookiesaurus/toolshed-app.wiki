@@ -9,7 +9,7 @@ Here you can find helpful tutorials on how to interact with and use the web app 
 * [Deleting an account](https://github.com/Cookiesaurus/toolshed-app/wiki/Deleting-an-account)
 
 ## Tools
-* [Adding a tool]()
+* [Adding a tool](https://github.com/Cookiesaurus/toolshed-app/wiki/Adding-a-tool)
 * [Editing an existing tool's information]()
 * [Removing an existing tool]()
 
