@@ -17,8 +17,8 @@ Here you can find helpful tutorials on how to interact with and use the web app 
 * [Making a reservation](https://github.com/Cookiesaurus/toolshed-app/wiki/Making-a-reservation)
 * [Completing a reservation](https://github.com/Cookiesaurus/toolshed-app/wiki/Completing-a-reservation)
 * [Canceling a reservation](https://github.com/Cookiesaurus/toolshed-app/wiki/Canceling-a-reservation)
-* [Check in a tool]()
+* [Check in a tool](https://github.com/Cookiesaurus/toolshed-app/wiki/Check-in-a-tool)
 
 ## Reports
-* [View a report()
+* [View a report]()
 * [Download reports]()
