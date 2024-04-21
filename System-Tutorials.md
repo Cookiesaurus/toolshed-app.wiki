@@ -2,23 +2,23 @@
 Here you can find helpful tutorials on how to interact with and use the web app that we have developed. 
 
 ## Accounts
-* [Create an account as a customer](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management###Create_an_Account_as_a_Customer)
-* Create an account for another person as a privileged user
-* Editing your own account information
-* Editing the account information of another person as a privileged user
-* Deleting an account
+* [Create an account as a customer]()
+* [Create an account for another person as a privileged user]()
+* [Editing your own account information]()
+* [Editing the account information of another person as a privileged user]()
+* [Deleting an account]()
 
 ## Tools
-* Adding a tool
-* Editing an existing tool's information
-* Removing an existing tool
+* [Adding a tool]()
+* [Editing an existing tool's information]()
+* [Removing an existing tool]()
 
 ## Loans
-* Making a reservation
-* Completing a reservation
-* Canceling a reservation
-* Check in a tool
+* [Making a reservation]()
+* [Completing a reservation()
+* [Canceling a reservation]()
+* [Check in a tool]()
 
 ## Reports
-* View a report 
-* Download reports
+* [View a report()
+* [Download reports]()
