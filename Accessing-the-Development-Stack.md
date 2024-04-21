@@ -103,7 +103,7 @@ Now, we will connect MySQL Workbench to our Lightsail database instance, holding
 > * Port: 3306
 > * Password: ;p+Y<z15XBle|lw[1JXJPuy00Yg<knMj
 
-The connection name should be named "SEAC-Tool-Shed-Database". These credentials must be inputed EXACTLY as they are shown above. The "Setup New Connection" window should look like the following: 
+The connection name should be named "SEAC-Tool-Shed-Database". These credentials must be inputted EXACTLY as they are shown above. The "Setup New Connection" window should look like the following: 
 
 <img width="585" alt="Test MySQL Connection" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/90628ba1-d6fc-46f7-9143-89a9297a73a9">
 
