@@ -3,7 +3,7 @@ Here you can find helpful tutorials on how to interact with and use the web app 
 
 ## Accounts
 * [Node.js](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#nodejs)
-* [Create an account as a customer]()
+* [Create an account as a customer](https://github.com/Cookiesaurus/toolshed-app/wiki/User-Management##Create an account as a customer)
 * Create an account for another person as a privileged user
 * Editing your own account information
 * Editing the account information of another person as a privileged user
