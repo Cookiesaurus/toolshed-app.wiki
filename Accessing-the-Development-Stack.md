@@ -38,7 +38,7 @@ Once clicked, you'll be able to see the Lightsail database named "SEAC-Tool-Shed
 
 <img width="512" alt="Database Dashboard" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/1f26d3a4-3be4-4aec-bde4-3c4d0affde61">
 
-On the "Connect" page, a number of important areas are highlighted above. In green, we can see a number of important metrics related to the database including system memory, the number of CPUs, and total storage. Here, we can also stop or reboot our database instance. In blue, we can see login information for how to connect to the database through secure shell (SSH) or other means. More on this will come later when using [MySQL Workbench](). Lastly, in red, we can see the database endpoint and port. These will be used in our application code in order to connect and make calls to the database to lookup, insert, delete, and update any data.
+On the "Connect" page, a number of important areas are highlighted above. In green, we can see a number of important metrics related to the database including system memory, the number of CPUs, and total storage. Here, we can also stop or reboot our database instance. In blue, we can see login information for how to connect to the database through secure shell (SSH) or other means. More on this will come later when using [MySQL Workbench](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#mysql-workbench). Lastly, in red, we can see the database endpoint and port. These will be used in our application code in order to connect and make calls to the database to lookup, insert, delete, and update any data.
 
 #### Logs & History
 
