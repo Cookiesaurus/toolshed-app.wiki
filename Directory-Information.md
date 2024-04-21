@@ -1,6 +1,6 @@
 ## Top Level Files
 
-Top-level files are used to configure our application, manage dependencies, run middleware, integrate monitoring tools, and define environment variables. These files include:
+Top-level files are used to configure our application, manage dependencies, run middleware, and define environment variables. These files include:
 
 - `next.config.js`: Configuration file for Next.js
 - `package.json`: Project dependencies and scripts
