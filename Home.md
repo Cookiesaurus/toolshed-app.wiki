@@ -4,6 +4,9 @@ The SEAC Tool Shed application is an interface and database application for the 
 
 Here's where you can find tutorials for the setup and operation of this application, as well as project documentation for technical aspects. See the sidebar for links to each page.
 
+> [!NOTE]
+> * Despite our best efforts, the SEAC Tool Shed project is still far from complete and perfect. As such, the following wiki will describe all functionality currently in place. Below, you will find all project areas which may have bugs and be incomplete. Nonetheless, the wiki will explain all aspects of the application as necessary. 
+
 ## Development Stack
 
 The application's development stack makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For more information regarding the development stack, please see the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page.
