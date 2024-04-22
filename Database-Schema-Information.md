@@ -1,6 +1,7 @@
 This page contains our MySQL database schema. The Database is named `SEAC_Tool_Shed`. Below is our E-R Diagram:
 
-![Tool Shed E-R Diagram](https://github.com/Cookiesaurus/toolshed-app/assets/91093846/e109dd5c-7a76-4615-af1b-8d731224b5e4)
+!<img width="976" alt="DB Schema" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/cd901c20-8faf-4a48-9b8f-64a924fbe2eb">
+
 
 ## Table Listing
 Most tables must be populated with at least one record for the application to function. These tables are marked with a dagger (†).
