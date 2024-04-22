@@ -1,13 +1,16 @@
 # Development Stack Access Instructions
 This page contains all of the necessary information for accessing each portion of the development stack. Apart from tutorials on access, each section will describe typical actions or tasks that can be accomplished using each portion of the stack. Please refer to the necessary sections below to learn more about each portion of the stack.
 
-***
+## Amazon Services
+Listed below are tutorials for accessing each portion of our custom Amazon environment. In order to begin, it's important to first have access to an AWS account. For the sake of this tutorial, an IAM account has been created already for members of the Tool Shed to use. To login to AWS, visit the [Amazon Web Services' Login Page](https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fconsole.aws.amazon.com%2Fconsole%2Fhome%3FhashArgs%3D%2523%26isauthcode%3Dtrue%26nc2%3Dh_ct%26src%3Dheader-signin%26state%3DhashArgsFromTB_us-east-2_ac0bf1af59c2f533&client_id=arn%3Aaws%3Asignin%3A%3A%3Aconsole%2Fcanvas&forceMobileApp=0&code_challenge=709gF9qIMYqojR2ulE9WX9r0LtDEABiHG8yYy_KfWXs&code_challenge_method=SHA-256). From here, click on the **IAM User** option. 
 
-# Amazon Services
-Listed below are tutorials for accessing each portion of our custom Amazon environment. In order to begin, it's important to first have access to an AWS account. For the sake of this tutorial, an IAM account has been created already for members of the Tool Shed to use. To login to AWS, please head to the [Amazon Web Services' Login Page](https://signin.aws.amazon.com/signin?redirect_uri=https%3A%2F%2Fconsole.aws.amazon.com%2Fconsole%2Fhome%3FhashArgs%3D%2523%26isauthcode%3Dtrue%26nc2%3Dh_ct%26src%3Dheader-signin%26state%3DhashArgsFromTB_us-east-2_ac0bf1af59c2f533&client_id=arn%3Aaws%3Asignin%3A%3A%3Aconsole%2Fcanvas&forceMobileApp=0&code_challenge=709gF9qIMYqojR2ulE9WX9r0LtDEABiHG8yYy_KfWXs&code_challenge_method=SHA-256). From here, click on the IAM User option. 
-<img width="1258" alt="IAM Sign In Part 1" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/da7845c7-78ab-4b31-a4f7-8bbd3c610d37">
+<img width="1258" alt="IAM Sign In Part 1" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/da7845c7-78ab-4b31-a4f7-8bbd3c610d37"/>
+
+
 Within the text box labeled "Account ID (12 digits) or account alias", enter the following number: **939999126413**. This value is associated to the root user account for The Handymen's Amazon environment. Once this is entered, press the "Next" button. 
+
 <img width="1276" alt="IAM User Sign In Part 2" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/b6e68584-d0c9-4f8e-805e-642342bfd3a6">
+
 From here, sign in as the following pre-created user. Make sure all credentials are entered EXACTLY as they appear below:
 
 > * Username: seactoolsheduser
@@ -28,9 +31,11 @@ Amazon Lightsail is A Virtual Private Service (VPS) provider currently hosting b
 The Amazon Node.js instance is the server currently hosting the web application. To access the Node.js instance, press the "Instances" tab near the left side of the dashboard. 
 
 <img width="1280" alt="Lightsail Instance" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/1f8f81b7-e7c2-4a2f-9993-9d61e4478853">
+
 Once clicked, you'll see the Lightsail instance named "SEAC-Tool-Shed-App". To gain more information about this Node.js instance, click on the instance name. Here, the Node.js server application can be managed. There are a number of tabs which showcase important information regarding the Node.js instance.
 
 #### Connect
+
 <img width="367" alt="Connect" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/1c640edf-1616-4c77-ac1f-7cb83ff878f6">
 
 On the "Connect" page, a number of important areas are highlighted relevant to the Node.js server running our application. In red, we can see important metrics related to the database including system memory, the number of CPUs, and total storage. In orange, we see important information regarding application connectivity. The app is running on the static ip address of 52.90.91.143. Additionally, our application is running off port 3000 meaning entering [https://52.60.91.143:3000](https://52.60.91.143:3000) into any search bar will bring up our application interfaces. Lastly, in green, we see information regarding how we both connect to the Node.js application, using both the ip address above, or secure shell (SSH). Pressing the "Connect Using SSH" button will establish a terminal connection to the Node.js instance, allowing a user to manage the service directly via the terminal.
@@ -84,7 +89,6 @@ The "Networking" page to modify network security related to your database instan
 
 The "Snapshots & restore" page allows you to manually create database backups. Additionally, the emergency restore feature allows you to restore your database to from. The database status and data is also captured on a weekly basis.
 
-
 #### Tags
 
 The "Tags" page uses tags to filter and organize your resources in the Lightsail console. Our Lighsail instance doesn't use tags and as such, this tab should be avoided.
@@ -92,7 +96,6 @@ The "Tags" page uses tags to filter and organize your resources in the Lightsail
 #### Delete
 
 The "Delete" pages allows those with access to delete the database. WARINING - If this button is pressed, all database data will be deleted with no guaranteed recovery! Proceed with caution with this option.
-
 
 ## Amazon IAM
 Amazon IAM is a user management tool within AWS to allow or restrict certain actions among users unique to a specific organization. During development, all team members were given accounts with certain prviliges to allow them to complete certain development requirements. For SEAC Tool Shed admins, the account used for signing into AWS has been crafted to provide all the necessary privileges needed to manage the instance. To reach the IAM dashboard, a few options are available. Near the top of the AWS dashboard, a search bar appears. In the search bar, you can type "IAM" to travel to the dashboard. Additionally, IAM has been added as a favorite service, meaning it now is pinned below the search bar. Pressing this button will also allow you to reach the IAM dashboard. The IAM dashboard displays information regarding all users. In the image below, we can see our organization has nine total users, all within the same user group, with specific roles and policies attached to each.
@@ -107,30 +110,26 @@ Amazon S3 bucket services allow for easily created and scalable storage solution
 <img width="1280" alt="S3 Bucket" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/35659f69-6ba7-491b-850c-af12df08a0a9">
 
 
-# Programming Languages
+## Programming Languages
 
-***
-
-## Node.js
+### Node.js
 Node.js is the programming framework used power our entire application. With Node.js, our team is able to not only create carefully layer web pages, but we are able to handle all logical calls needed to our database systems. In order to install Node.js, first travel to the [Node.js releases](https://github.com/nodists/nodist/releases) page. Here, download the file named [NodistSetup-0.10.3.exe](https://github.com/nodists/nodist/releases/download/v0.10.3/NodistSetup-0.10.3.exe). Once this file is installed, run through the installer wizard to install Node.js. Once complete, Node.js will be installed on your machine.
 
-## CSS
+### CSS
 Cascading Style Sheets are a styling language used to apply designs to HTML based websites. Because we are using Node.js, a JavaScript framework with support for structuring HTML, CSS can be applied to pages. There is no installation dependency for CSS. Instead, CSS files are present throughout our application directories or folders.
 
-## Python
+### Python
 Python is a programming language used in our application in order to streamline the data migration process. As such, a number of Python scripts were developed in order to migrate user accounts and tool information. To run these scripts, Python must first be installed. To install Python, travel to the [Python Site](https://www.python.org/downloads/), choosing to install the latest release version (as of this tutorial, Python 3.12.3). Once downloaded, run through the installer wizard. After completing the installation wizard, Python will be ready to use.
 
-## MySQL
+### MySQL
 MySQL is the programming language of choice used to create database tables, attributes, queries, and, is what's ultimately used to called to find database data. Installing MySQL will be needed in order to view our database tables when using the MySQL Workbench software. To begin with installation, travel to the [MySQL Community Server](https://dev.mysql.com/downloads/mysql/) page. Here, download the most recent version (as of the making of this tutorial 8.3.0) for your desired machine's operating system. After pressing download, press on "No thanks, just start my download" and wait for the install to be complete. Once installed, open the installer wizard to begin installing MySQL. Continue through the next few pages, pressing "Next", and agreeing to any terms of use. Make sure to choose "Typical" for the setup type. After the download is complete, begin going through the MySQL Configurator. This will allow you to configure your MySQL server instance. Click "Next" for the next few tabs until you reach the "Accounts and Roles" tab. You will need to make a root account password. This can be anything; however, it is vital to save this information. For this example, I will be using **password**. On the Windows Service page, deselect "Start the MySQL Server at System Startup". This will prevent MySQL Server from always running on your machine. In reality, you can just start and stop the service when needed. Continue to click through the remaining tabs and complete your MySQL Server install.
 
-# Development Tools
+## Development Tools
 
-***
-
-## Visual Studio Code
+### Visual Studio Code
 Visual Studio Code is the main integrated development environment (IDE) platform our team used for development. By installing Visual Studio Code, accessing, viewing, understanding, and even modifying our code will become much simpler. To install Visual Studio Code, travel to Visual Studio Code's [downloads](https://code.visualstudio.com/download) page. Here, chose the correct operating system and begin the install. Once the download is complete, open the installer. Click "Next" through the installer windows, accepting any terms of use when necessary. Press the "Install" button and install Visual Studio Code. From here, you'll be able to open Visual Studio Code to access our teams files!
 
-## MySQL Workbench
+### MySQL Workbench
 MySQL Workbench is a staple development used by the backend database team during application development. This tool allows developers to  efficiently construct MySQL database tables, queries, and diagrams. For the purposes of this application, if the initial database ever needed to be initialized, MySQL database could easily accomplish this. In order to install MySQL Workbench, travel to the [MySQL community downloads page](https://dev.mysql.com/downloads/workbench/). Once here, make sure the proper version of Workbench is chosen for you current system (As of the making of this wiki, the version is MySQL Workbench 8.0.36). Press the download button, on the next page press "No thanks, just start my download". Once the download is complete, open the wizard to begin installation. Proceed through the next few pages, pressing "Next" when applicable. Once the download is complete, you'll now be able use MySQL Workbench to view database data. 
 
 > [!NOTE] 
