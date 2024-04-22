@@ -15,7 +15,7 @@ Additionally, the coding frameworks and languages include:
 All technologies described above have been used in some fashion throughout development. Below you will find brief information regarding each portion of the development stack.
 
 ## Amazon Lightsail
-Amazon Lightsail is A Virtual Private Service (VPS) provider allowing developers the ability to quickly and easily build and cloud host web applications. The new SEAC Tool Shed application uses both a **Lightsail Instance**, which acts as a server hosting the publicly-accessible application and a **Lightsail Database**, which hosts all SEAC Tool Shed information including user accounts, tools, and transactions. More information regarding Lightsail can be found [here](). 
+Amazon Lightsail is A Virtual Private Service (VPS) provider allowing developers the ability to quickly and easily build and cloud host web applications. The new SEAC Tool Shed application uses both a **Lightsail Instance**, which acts as a server hosting the publicly-accessible application and a **Lightsail Database**, which hosts all SEAC Tool Shed information including user accounts, tools, and transactions. More information regarding Lightsail can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-lightsail). 
 > [AWS Lightsail Home Page](https://aws.amazon.com/lightsail/)
 
 ## Amazon Identity and Access Management (IAM)
