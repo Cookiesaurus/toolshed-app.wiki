@@ -33,7 +33,7 @@ The Saved Cards page within the Payment Settings of SEAC's Tool Shed offers a se
 
 ### Transaction History Page
 <img width="1680" alt="Account Settings-Transaction History" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/73c59204-cdc8-4283-bbe7-52dfcbd31745">
-The Transaction History page on the SEAC's Tool Shed website is a straightforward record-keeping interface that allows users to track their financial activities related to tool rentals. The central portion of the page lists past transactions in a clean, table-like format, showing the user's name, tool name, dates, type and status of the transaction. Each entry is clearly delineated for easy review. For extended transaction records, a "Load More" button at the bottom of the list invites users to view additional history as needed.
+The Transaction History page on the SEAC's Tool Shed website is a straightforward record-keeping interface that allows users to track their financial activities related to tool rentals. The central portion of the page lists past transactions in a clean, table-like format, showing the user's name, tool name, dates, type and status of the transaction. Each entry is clearly delineated for easy review.
 
 ### Gift Card
 <img width="1680" alt="Account Settings-Gift Cards" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/c96fc9a7-279c-4943-8bda-8f6e613d071f">
@@ -47,4 +47,4 @@ The Admin Dashboard on SEAC's Tool Shed site is a centralized hub designed to gi
 
 ### All Users Page
 <img width="1680" alt="Admin-All Users" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/0eca7dd1-72b2-43e5-a6fa-83438de8a527">
-The All Users page is a vital administrative tool on SEAC's Tool Shed, designed for administrators to oversee and manage the user base efficiently. The main section of the page presents a searchable and sortable table displaying users' IDs, names, emails, associated organizations, membership types, and expiration dates, with corresponding action buttons for editing or viewing further details. Above the table, administrators can utilize the "Find User" search bar and filter users by membership type, streamlining the process of locating specific user profiles. Pagination controls at the bottom allow for easy navigation through the list.
+The All Users page is a vital administrative tool on SEAC's Tool Shed, designed for administrators to oversee and manage the user base efficiently. The main section of the page presents a searchable and sortable table displaying users' IDs, names, emails, associated organizations, membership types, and expiration dates, with corresponding action buttons for editing or viewing further details. Above the table, administrators can utilize the "Find User" search bar, streamlining the process of locating specific user profiles.
