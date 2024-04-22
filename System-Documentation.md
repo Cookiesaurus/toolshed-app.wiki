@@ -2,6 +2,14 @@ The system documentation page contains a plethora of information regarding vario
 
 ## Privileges, User Levels, and Access Levels
 
+| Title | Privilege Level | Role | Abilities |
+| :---- | :-------------- | :--- | :----- |
+| Customer | Lowest | The default account privilege level. | Search tools, loan management and membership management. |
+| Volunteer | Low | The lowest-privilege staff account. | Previous levels + loan processing (check out/check in), user creation. |
+| Employee | Medium | The standard staff account. | Previous levels + tool management + user editing. |
+| Manager | High | A high-privilege staff account. | Previous levels + user deletion + report management. |
+| Administrator | Highest | An account with total access and control over the application. | Previous levels + account privilege upgrading and everything else. |
+
 ## Database Schema Information
 
 Please refer to the [Database Schema Information](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema-Information) page for more information regarding database design.
