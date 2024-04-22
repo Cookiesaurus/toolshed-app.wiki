@@ -8,7 +8,9 @@
 │   ├── actions.js
 │   ├── addNewUser.js
 │   ├── adminActions.js
-│   └── squareActions.js
+│   ├── customerActions.js
+│   ├── squareActions.js
+│   └── toolActions.js
 ├── app
 │   ├── account
 │   │   ├── giftcard
@@ -16,8 +18,10 @@
 │   │   ├── membership
 │   │   │   └── page.js
 │   │   ├── profile
+|   |   │   ├── error.js
 │   │   │   └── page.js
 │   │   ├── saved-cards
+|   |   │   ├── error.js
 │   │   │   └── page.js
 │   │   ├── security
 |   |   │   ├── error.js
@@ -34,10 +38,13 @@
 |   |   │   │   ├── error.js
 |   |   |   │   └── page.js
 |   |   │   ├── edit
+|   |   │   |   ├── error.js
 |   |   |   │   └── page.js
 |   |   │   ├── loan
 |   |   │   │   ├── details
 |   |   |   |   │   └── page.js
+|   |   |   │   └── page.js
+|   |   │   ├── search
 |   |   |   │   └── page.js
 |   |   │   ├── transactions
 |   |   |   │   └── page.js
@@ -47,16 +54,28 @@
 │   │   │   └── page.js
 |   |   ├── inventory
 |   |   │   ├── checkin
+|   |   │   |   ├── product
+|   |   │   |   |   └── page.js
 |   |   |   │   └── page.js
 |   |   │   ├── checkout
+|   |   │   |   ├── product
+|   |   │   |   |   └── page.js
 |   |   |   │   └── page.js
 |   |   │   ├── edit
+|   |   │   |   ├── error.js
 |   |   |   │   └── page.js
 |   |   │   ├── new_item
+|   |   │   |   ├── error.js
+|   |   |   │   └── page.js
+|   |   │   ├── search
 |   |   |   │   └── page.js
 │   │   │   └── page.js
 │   │   ├── reports
+|   |   │   ├── activemembership
+|   |   |   │   └── page.js
 |   |   │   ├── custom
+|   |   |   │   └── page.js
+|   |   │   ├── inactivemembership
 |   |   |   │   └── page.js
 |   |   │   ├── items
 |   |   |   │   └── page.js
@@ -66,9 +85,8 @@
 |   |   |   │   └── page.js
 |   |   │   ├── membership
 |   |   |   │   └── page.js
-|   |   │   ├── revenue
-|   |   |   │   └── page.js
-│   │   │   └── layout.js
+|   |   │   └── revenue
+|   |   |       └── page.js
 |   |   ├── dashboard.css
 │   │   └── layout.js
 │   ├── api
