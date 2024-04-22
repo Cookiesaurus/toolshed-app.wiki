@@ -254,7 +254,8 @@
 ├── next.config.js
 ├── package.json
 ├── README.md
-└── SEAC_Tool_Shed_Inventory.xls
+├── SEAC_Tool_Shed_Inventory.xls
+└── SEAC_Tool_Shed_Inventory.xlsx
 ```
 </details>
 
