@@ -162,6 +162,8 @@
 |   |   ├── accountnav.js
 |   |   ├── card.js
 |   |   ├── cards.js
+|   |   ├── ChangePasswordModal.js
+|   |   ├── giftcard.js
 |   |   ├── giftcards.js
 |   |   ├── membership.js
 |   |   ├── Profile.js
@@ -172,11 +174,14 @@
 |   |   |   ├── AddTransaction.js
 |   |   |   ├── CreateNewUser.js
 |   |   |   ├── EditUser.js
+|   |   |   ├── Search.js
 |   |   |   ├── ViewAllUsers.js
 |   |   |   ├── ViewLoanDetails.js
 |   |   |   └── ViewUserLoan.js
 |   |   ├── reports
+|   |   |   ├── ActiveMembershipReports.js
 |   |   |   ├── CustomReports.js
+|   |   |   ├── InActiveMembershipReports.js
 |   |   |   ├── ItemsReport.js
 |   |   |   ├── LoanReport.js
 |   |   |   ├── MaintenanceReport.js
@@ -184,10 +189,11 @@
 |   |   |   └── RevenueReport.js
 |   |   ├── tools
 |   |   |   ├── AdminInventory.js
-|   |   |   ├── CheckIn.js
+|   |   |   ├── CheckInTool.js
 |   |   |   ├── CheckOutTool.js
 |   |   |   ├── EditItem.js
-|   |   |   └── NewItem.js
+|   |   |   ├── NewItem.js
+|   |   |   └── SearchTools.js
 |   |   ├── AdminSideBar.js
 |   |   ├── CheckOut.js
 │   │   └── dashboard.js
@@ -201,6 +207,7 @@
 |   |   ├── signupform.js
 │   │   └── statesSelect.js
 |   ├── InventoryItems
+|   |   ├── InventoryItems.js
 │   │   └── InventoryItems.js
 |   ├── Navbar
 |   |   ├── AdminNavBar.js
@@ -208,6 +215,8 @@
 |   ├── PopularTools
 │   │   └── PopularTools.js
 |   ├── ProductItem
+|   |   ├── CheckInItem.js
+|   |   ├── CheckOutItem.js
 │   │   └── ProductItem.js
 |   ├── Slideshow
 │   │   └── Slideshow.js
@@ -220,7 +229,9 @@
 |   ├── Tools
 |   |   ├── AllTools.js
 │   │   └── OneTool.js
-|   └── BreadCrumb.js
+|   ├── BreadCrumb.js
+|   ├── ErrorToast.js
+|   └── Toast.js
 ├── Database
 │   ├── accountmigration.py
 │   ├── datamigration.py
@@ -279,7 +290,7 @@ Top-level folders are used to organize our code base and separate the different 
     - `not-found`: Defines the UI that is displayed when a route is not defined within a segment.
     - `error.js`: Defines an error UI boundary for a route segment.
     -  `global.css`: Defines the styling that is used within the entire application
-- `components`: This houses all of our user interface components that are used within our application. Each subdirectory or file specifies the component that is being created for the user within the application. 
+- `components`: This houses all of our user interface components that are used within our application. Each subdirectory or file specifies the component that is being created for the user within the application. `BreadCrumb.js`, `ErrorToast.js`, and `Toast.js` are global components.
 - `Database`: This houses all of the database-specific files needed for our application.
   - The Python files: `accountmigration.py` and `datamigration.py` are used to populate the database with the SEAC Tool Shed's current data from the Excel files.
   - The SQL files: `Needed_Queries.sql`, `SEAC Tool Shed with Customer column.sql`, and `SEAC_Tool_Shed.sql` are used to create the database that is utilized within the web application. 
