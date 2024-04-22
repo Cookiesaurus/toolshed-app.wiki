@@ -11,7 +11,7 @@ The system documentation page contains a plethora of information regarding vario
 | Administrator | Highest | An account with total access and control over the application. | Previous levels + account privilege upgrading and everything else. |
 
 > [!NOTE]
-> All customer accounts currently have their passwords set to [**password**]
+> All customer accounts currently have their passwords set to **password**
 
 ## Database Schema Information
 
