@@ -10,7 +10,7 @@ Most tables must be populated with at least one record for the application to fu
 * `Accounts`†
 * `Current_Membership_Status`†
 * `Genders`†
-* `Gift_Cards`†
+* `Gift_Cards`
 * `Membership_Levels`†
 * `Privilege_Levels`†
 * `Waivers`†
