@@ -1,6 +1,6 @@
 This page contains our MySQL database schema. The Database is named `SEAC_Tool_Shed`. Below is our E-R Diagram:
 
-!<img width="976" alt="DB Schema" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/cd901c20-8faf-4a48-9b8f-64a924fbe2eb">
+<img width="976" alt="DB Schema" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/cd901c20-8faf-4a48-9b8f-64a924fbe2eb">
 
 
 ## Table Listing
