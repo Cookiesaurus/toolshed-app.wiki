@@ -152,5 +152,13 @@ Once all credentials are entered, press "Close" and click on the new MySQL Conne
 will now be able to view the "SEAC_Tool_Shed" database on the Lightsail database instance. To see the database, click on "Schemas" and you will see the "SEAC_Tool_Shed" database! If any problems arise, make sure all of your credentials are correct, you have MySQL Server running on your machine, and the Lightsail database instance is running.
 
 # Square Access
-
+# Square Access
+Square is the largest business technology platform serving all kinds of businesses. The Square operating system allows business owners to sell anywhere, work more efficiently, manage inventory, communicate with customers, book appointments, course meals, order online, and so much more. These tools unlock endless possibilities and countless opportunities for any operation from global chains to mom-and-pop shops. 
+Square is being used in this project to integrate payments and subscriptions for The SEAC Tool Shed.
+The necessary variables required to access Square's development toolkit are given below:
+> * SQUARE_ACCESS_TOKEN='EAAAl2jsMOMh4IG_KPRzliYZ4o8k8UVICkdDL8CY6Y0A1ECAua0p4NdUd51Z1LhZ'
+> * LOCATION_ID='LFETGS2GE8TGC'
+> * SQUARE_APP_ID='sandbox-sq0idb-b3GBVpDWCRZfpKe13OsWQQ'
+Once these variables are set in the local file, developers are able to access their Square Account to accept payments.
+A brief tutorial to set it up is provided <a herf="https://developer.squareup.com/blog/accept-payments-with-square-using-next-js-app-router/">here</a>
 ***
