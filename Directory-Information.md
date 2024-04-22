@@ -287,20 +287,20 @@ Top-level folders are used to organize our code base and separate the different 
   - `customerActions.js`: Handles all of the actions that can be performed on the product page of each tool, such as creating a reservation of a tool and sending an email of confirmation of the tool being reserved.
   - `squareActions.js`: Handles all of the actions that are needed when interacting with the Square API, such as performing payments, memberships, and gift cards.
   - `toolActions.js`: Handles all actions that can be performed on tools, such as adding, deleting, and updating tools, and uploading any necessary files to the Amazon S3 Bucket. 
-- **`/app`**: Defines all of the routes within the web application. Each folder is a route and the content of that folder is what is displayed for the user, or is a nested route. **This excludes the app/css folder, which is used to organize all of the styling of the components within the application.**
-  - Each folder acts as a route segment, for example, `app/giftcard` is the `/giftcard` route. 
-  - Nested folders act as nested routes, for example, `app/account/membership` is the `/account/membership` route. 
+- **`/app`** defines all of the routes within the web application. Each folder is a route, containing either nested routes or the final user display. **This excludes the app/css folder, which is used to organize all of the styling of the components within the application.**
+  - Each folder acts as a route segment. For example, `app/giftcard` is the `/giftcard` route. 
+  - Nested folders act as nested routes. For example, `app/account/membership` is the `/account/membership` route. 
   - Within each of the route folders, there are specific file conventions that define the user interface:
     - `layout.js`: Defines the layout of the UI that is shared between routes.
     - `page.js`: Defines the UI that is unique to that route.
     - `not-found`: Defines the UI that is displayed when a route is not defined within a segment.
     - `error.js`: Defines an error UI boundary for a route segment.
-    -  `global.css`: Defines the styling that is used within the entire application
-- **`/components`**: User interface components that are used within our application. Each subdirectory or file specifies the component that is being created for the user within the application. `BreadCrumb.js`, `ErrorToast.js`, and `Toast.js` are global components.
-- **`/Database`**: Database-specific files needed for the application. [View the Source Code](https://github.com/Cookiesaurus/toolshed-app/tree/main/Database) and the [Database Schema](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema) page for more information.
+    -  `global.css`: Defines styling that is used across the entire application.
+- **`/components`** contains user interface components. Each subdirectory or file specifies the component that is being created for the user within the application. `BreadCrumb.js`, `ErrorToast.js`, and `Toast.js` are global components.
+- **`/Database`** contains necessary database-specific files. [View the Source Code](https://github.com/Cookiesaurus/toolshed-app/tree/main/Database) and the [Database Schema](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema) page for more information.
   - The Python files `accountmigration.py` and `datamigration.py` are used to populate the database with the SEAC Tool Shed's current data from the Excel files.
   - The SQL files `Needed_Queries.sql`, `SEAC Tool Shed with Customer column.sql`, and `SEAC_Tool_Shed.sql` are used to create the application database. 
   - The MySQL Workbench file `SEAC_Tool_Shed_Database_Schema.mwb` is used for documentation purposes and displays the application database schema.
 
-- **`/lib`**: Configures the necessary styling for the react data table third party component that is used within the application.
+- **`/lib`** configures the necessary styling for the React data table third-party component that is used within the application.
  
