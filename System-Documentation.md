@@ -18,7 +18,7 @@ Please refer to the [Database Schema Information](https://github.com/Cookiesauru
 Please refer to the [Application User Interfaces](https://github.com/Cookiesaurus/toolshed-app/wiki/Application-User-Interfaces) page for more information regarding all web pages and their designs.
 
 ## Application Directory Structure
-Please refer to the [Directory Information](https://github.com/Cookiesaurus/toolshed-app/wiki/Directory-Information) page for more information regarding all web pages and their designs.
+Please refer to the [Directory Information](https://github.com/Cookiesaurus/toolshed-app/wiki/Directory-Information) page for more information our application directories.
 
 ## Data Migration
 The following data migration information describes how to run our data migration script.
