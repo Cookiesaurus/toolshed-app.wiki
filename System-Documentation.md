@@ -1,3 +1,5 @@
+The system documentation page contains a plethora of information regarding various elements of the application system from database structure and data migration to the project directory structure and user interfaces. Please refer to the corresponding section below when questions appear relating to the application system.
+
 ## Privileges, User Levels, and Access Levels
 
 ## Database Schema Information
