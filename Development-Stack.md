@@ -19,29 +19,29 @@ Amazon Lightsail is A Virtual Private Service (VPS) provider allowing developers
 > [AWS Lightsail Home Page](https://aws.amazon.com/lightsail/)
 
 ## Amazon Identity and Access Management (IAM)
-When using Amazon Web Services, there are ways to manage who has access to AWS resources and what they can do. As such, Amazon's Identity and Access Management (IAM) tool facilitates the management of user privileges with regard to any AWS resource. For each member of the development team, specific user accounts have been carefully constructed to allow them access to all necessary AWS resources. These privileges are crucial  when accessing both the Lightsail and S3 tools. More information regarding IAM can be found [here]().
+When using Amazon Web Services, there are ways to manage who has access to AWS resources and what they can do. As such, Amazon's Identity and Access Management (IAM) tool facilitates the management of user privileges with regard to any AWS resource. For each member of the development team, specific user accounts have been carefully constructed to allow them access to all necessary AWS resources. These privileges are crucial  when accessing both the Lightsail and S3 tools. More information regarding IAM can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-iam).
 > [IAM Home Page](https://aws.amazon.com/iam/?nc=sn&loc=0)
 
 ## Amazon S3
-Tool images and Tool manuals are crucial items key in the current Tool Shed system. In order to store these images, Amazon's S3 buckets can be handy. Amazon S3 is a simple object storage platform. By using S3, all current and future tool images and manuals can be securely and safely stored. More information regarding S3 can be found [here]().
+Tool images and Tool manuals are crucial items key in the current Tool Shed system. In order to store these images, Amazon's S3 buckets can be handy. Amazon S3 is a simple object storage platform. By using S3, all current and future tool images and manuals can be securely and safely stored. More information regarding S3 can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-s3).
 > [Amazon S3 Home Page](https://aws.amazon.com/s3/)
 
 ## Node.js
-Node.js is a JavaScript based development framework used to build all of our application's user facing pages and interfaces. Additionally, Node.js is used to handle all of our back-end connections between Square's payment API and our MySQL database. More information regarding Node.js and can be found [here]().
+Node.js is a JavaScript based development framework used to build all of our application's user facing pages and interfaces. Additionally, Node.js is used to handle all of our back-end connections between Square's payment API and our MySQL database. More information regarding Node.js and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#nodejs).
 > [Node.js Home Page](https://nodejs.org/en)
 
 ## CSS
-Cascading Style Sheets are a styling language used on web pages to apply designs to make web pages look, well pretty. Our front-end interfaces are no exception as they use custom CSS files to stylize each and every user facing page. More information regarding CSS and can be found [here]().
+Cascading Style Sheets are a styling language used on web pages to apply designs to make web pages look, well pretty. Our front-end interfaces are no exception as they use custom CSS files to stylize each and every user facing page. More information regarding CSS and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#css).
 > [CSS Home Page](https://www.w3.org/Style/CSS/Overview.en.html)
 
 ## Python
-Python is programming language praised for its utility with regard to scripting purposes. Scripting refers to the automation of certain processes and, in this applications case, Python has been used to automate the data migration process from the current system to the new system. More information regarding Python and can be found [here]().
+Python is programming language praised for its utility with regard to scripting purposes. Scripting refers to the automation of certain processes and, in this applications case, Python has been used to automate the data migration process from the current system to the new system. More information regarding Python and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#python).
 > [Python Home Page](https://www.python.org/)
 
 ## MySQL
-A need for a database system to manage all of the current Tool Shed data is extremely important. As such, MySQL, a relational database management system is implemented to create and manage all database functionality for user, tool, and transaction information. More information regarding Python and can be found [here]().
+A need for a database system to manage all of the current Tool Shed data is extremely important. As such, MySQL, a relational database management system is implemented to create and manage all database functionality for user, tool, and transaction information. More information regarding Python and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#mysql).
 > [MySQL Home Page](https://www.mysql.com/)
 
 ## Square
-Payment integration is a crucial requirement for the new Tool Shed application. As such, our team utilized Square to facilitate all payment transactions. Throughout the application, a number of command calls are used, calling the Square API to facilitate payments, upgrades, and cancellations. More information regarding Python and can be found [here]().
+Payment integration is a crucial requirement for the new Tool Shed application. As such, our team utilized Square to facilitate all payment transactions. Throughout the application, a number of command calls are used, calling the Square API to facilitate payments, upgrades, and cancellations. More information regarding Python and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#mysql).
 > [Square Home Page](https://squareup.com/us/en)
