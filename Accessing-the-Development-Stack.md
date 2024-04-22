@@ -161,6 +161,6 @@ The necessary variables required to access Square's development toolkit are give
 > * SQUARE_APP_ID='sandbox-sq0idb-b3GBVpDWCRZfpKe13OsWQQ'
 
 Once these variables are set in the local file, developers are able to access their Square Account to accept payments.
-A brief tutorial to set it up is provided <a herf="https://developer.squareup.com/blog/accept-payments-with-square-using-next-js-app-router/">here</a>
+A brief tutorial to set it up is provided [here](https://developer.squareup.com/blog/accept-payments-with-square-using-next-js-app-router/)
 
 ***
