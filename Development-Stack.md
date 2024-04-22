@@ -43,5 +43,5 @@ A need for a database system to manage all of the current Tool Shed data is extr
 > [MySQL Home Page](https://www.mysql.com/)
 
 ## Square
-Payment integration is a crucial requirement for the new Tool Shed application. As such, our team utilized Square to facilitate all payment transactions. Throughout the application, a number of command calls are used, calling the Square API to facilitate payments, upgrades, and cancellations. More information regarding Python and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#square).
+Payment integration is a crucial requirement for the new Tool Shed application. As such, our team utilized Square to facilitate all payment transactions. Throughout the application, a number of command calls are used, calling the Square API to facilitate payments, upgrades, and cancellations. More information regarding Python and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#square-access).
 > [Square Home Page](https://squareup.com/us/en)
