@@ -19,7 +19,12 @@ On both the localhost and Node.js machines, a .env.local file must be created. T
 
 ...
 
-## Step 4: Running Data Migration Scripts
+## Step 4: Running Initial Database File
+
+...
+
+
+## Step 5: Running Data Migration Scripts
 
 Once the .env.local file is created, we not only will our project application compile correctly, but will be able to run our data migration script. In order to run these scripts, some basic instruction has been provided in the [Data Migration](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#data-migration) tab. Additionally, if this is the first time using Pythons, some dependencies may need to be installed in order to run the script with no errors. In a terminal window, run the following command `pip install <package-name>` with the `<package-name>` being all of the following:
 
@@ -34,7 +39,7 @@ Once the .env.local file is created, we not only will our project application co
 
 The `pip install <package-name>` will need to be run for each of the above packages. Using a Visual Studio Code (refer to Step 0) terminal will make running this script much easier of a process. Ensure no errors are populated in the terminal. If no errors appear, then the scripts have run and data has been populated!
 
-## Step 5: Connect to the Application
+## Step 6: Connect to the Application
 Assuming the above instructions have been completed, traveling to [https://52.60.91.143:3000/](https://52.60.91.143:3000/) will connect you to the Lightsail instance. At this point, the application is fully up, running, and usable!
 
 # Localhost Fallback
