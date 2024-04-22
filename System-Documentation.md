@@ -18,6 +18,7 @@ Please refer to the [Database Schema Information](https://github.com/Cookiesauru
 Please refer to the [Application User Interfaces](https://github.com/Cookiesaurus/toolshed-app/wiki/Application-User-Interfaces) page for more information regarding all web pages and their designs.
 
 ## Application Directory Structure
+Please refer to the [Directory Information](https://github.com/Cookiesaurus/toolshed-app/wiki/Directory-Information) page for more information regarding all web pages and their designs.
 
 ## Data Migration
 1. Open up terminal window and install SquareUp
