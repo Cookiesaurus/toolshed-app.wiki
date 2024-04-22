@@ -33,7 +33,7 @@ The Saved Cards page within the Payment Settings of SEAC's Tool Shed offers a se
 
 ### Transaction History Page
 <img width="1680" alt="Account Settings-Transaction History" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/73c59204-cdc8-4283-bbe7-52dfcbd31745">
-The Transaction History page on the SEAC's Tool Shed website is a straightforward record-keeping interface that allows users to track their financial activities related to tool rentals. The central portion of the page lists past transactions in a clean, table-like format, showing the type of transaction, the date, the payment method used, and the amount. Each entry is clearly delineated for easy review. For extended transaction records, a "Load More" button at the bottom of the list invites users to view additional history as needed.
+The Transaction History page on the SEAC's Tool Shed website is a straightforward record-keeping interface that allows users to track their financial activities related to tool rentals. The central portion of the page lists past transactions in a clean, table-like format, showing the user's name, tool name, dates, type and status of the transaction. Each entry is clearly delineated for easy review. For extended transaction records, a "Load More" button at the bottom of the list invites users to view additional history as needed.
 
 ### Gift Card
 <img width="1680" alt="Account Settings-Gift Cards" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/c96fc9a7-279c-4943-8bda-8f6e613d071f">
