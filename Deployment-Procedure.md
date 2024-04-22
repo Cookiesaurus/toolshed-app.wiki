@@ -1,4 +1,4 @@
-The deployment procedure will walk you though how to initially deploy and get the application up and running. This guide will consist of multiple steps, each with specific instructions and perhaps with links to other parts of the wiki.
+The deployment procedure will walk you though how to initially deploy and get the application up and running. This guide will consist of multiple steps, each with specific instructions and links to other parts of the wiki. Our [Deployment Plan Document](https://docs.google.com/document/d/1TdqzHwgsFTGVGSGPu51VgUwy3dAxEgkD4XvBv2wpGaU/edit?usp=sharing) has more details on initial setup and configuration.
 
 # Deployment Instructions
 ## Step 0: Download Dependencies
