@@ -5,8 +5,8 @@ The SEAC Tool Shed application is an interface and database application for the 
 Here's where you can find tutorials for the setup and operation of this application, as well as project documentation for technical aspects. See the sidebar for links to each page.
 
 > [!NOTE]
-> Despite our best efforts, the SEAC Tool Shed project is still far from complete and perfect. As such, the following wiki will describe all functionality currently in place. Below, you will find all project areas which may have bugs and are incomplete. Nonetheless, the wiki will explain all aspects of the application as necessary. 
-> Areas of Concern:
+> The SEAC Tool Shed project is still incomplete. The wiki describes all functionality currently in place.
+> Incomplete Functionality:
 > * Custom Reports.
 > * Fully Functioning Lightsail Node.js Hosting.
 > * Full Inventory Sorting.
@@ -29,7 +29,7 @@ The application's development stack makes use of Amazon Web Services in combinat
 In order to ensure the new SEAC Tool Shed database web application can be accessed, it's important to ensure all parts of the development stack can be accessed. The [Accessing the Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack) page contains tutorials for accessing the Amazon Web Services and Square payment environments, as well as instructions on how to view and modify production code. 
 
 ## Deployment Procedure
-The deployment procedure describes the steps necessary to ensure the application runs smoothly. The [Deployment Procedure](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment-Procedure) page contains more information on deployment and initial setup.
+The deployment procedure describes the steps necessary to ensure the application runs smoothly. The [Deployment Procedure](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment-Procedure) page contains more information on deployment and initial setup. Our [Deployment Plan Document](https://docs.google.com/document/d/1TdqzHwgsFTGVGSGPu51VgUwy3dAxEgkD4XvBv2wpGaU/edit?usp=sharing) has more details on initial setup and configuration.
 
 ## ⚙️ System Documentation
 System documentation outlines and explains the application's technical systems and structures. The [System Documentation](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation) pages contain detailed information on their respective topics.
