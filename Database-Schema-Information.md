@@ -201,6 +201,16 @@ The `Tools` table contains tool data objects. It connects with the `Brands`, `To
 
 <br>
 
+## Transaction_Payments
+The `Transaction_Payments` table contains payment invoices types for any transaction that occurs in the system. It connects with the `Transactions` table.
+| Field | Type | Purpose | Details |
+| :---- | :--- | :------ | :------ | 
+| Transaction_ID | INT UNSIGNED | The **primary key** of the table. Relates to a transaction in the `Transactions` table. | PRIMARY KEY NOT NULL |
+| Invoice_Number| VARCHAR(255) | The **primary key** of the table. The invoice number generated for each transaction. | PRIMARY KEY NOT NULL |
+| Payment_ID | VARCHAR(2000) | The invoice code generated from Square for each transaction. | NOT NULL|
+
+<br>
+
 ## Transaction_Types
 The `Transaction_Types` table contains transaction types, such as `Membership Renewal` and `Tool Return`. It connects with the `Transactions` table.
 | Field | Type | Purpose | Details |
