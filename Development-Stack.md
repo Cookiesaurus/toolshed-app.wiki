@@ -1,5 +1,5 @@
 # What is the Development Stack?
-A development stack is the combination of technologies, programming languages, frameworks, libraries, and tools used to deploy some software or application. Our development stack consists of a number of [Amazon Web Services](https://aws.amazon.com/):
+A development stack is the combination of technologies, programming languages, frameworks, libraries, and tools used to deploy some software or application. Our development stack includes specific [Amazon Web Services](https://aws.amazon.com/):
 * [Lightsail](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail)
 * [Identity and Access Management (IAM)](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam) 
 * [Simple Storage Service (S3)](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3)
