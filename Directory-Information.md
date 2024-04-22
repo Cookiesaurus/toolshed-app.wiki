@@ -119,8 +119,7 @@
 |   |   ├── inventory.css
 |   |   ├── login.css
 |   |   ├── product.css
-|   |   ├── signup.css
-|   |   └── nodemailer.js
+|   |   └── signup.css
 │   ├── giftcard
 |   |   ├── layout.js
 |   |   └── page.js
@@ -141,6 +140,7 @@
 |   |   ├── data
 |   |   |   └── slidedata.json
 |   |   └── images
+|   |       ├── loading.gif
 |   |       ├── the-tool-shed-logo-transparent-bg.png
 |   |       ├── toolshed_logo.png
 |   |       └── visa.png
