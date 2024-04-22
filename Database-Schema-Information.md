@@ -7,7 +7,7 @@ This page contains our MySQL database schema. The Database is named `SEAC_Tool_S
 Most tables must be populated with at least one record for the application to function. These tables are marked with a dagger (†).
 
 ### Account Tables
-* [`Accounts`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#accounts)†
+* [`Accounts`]†
 * [`Current_Membership_Status`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#current_membership_status)†
 * [`Genders`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#genders)†
 * [`Gift_Cards`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#gift_cards)†
@@ -18,6 +18,7 @@ Most tables must be populated with at least one record for the application to fu
 ### Transaction Tables
 * [`Transactions`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#transactions)†
 * [`Transaction_Types`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#transaction_types)†
+* [`Transaction_Types`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#transaction_types)
 
 ### Tool Tables
 * [`Brands`](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema#brands)†
