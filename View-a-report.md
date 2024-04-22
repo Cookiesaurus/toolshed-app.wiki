@@ -1,4 +1,4 @@
-This tutorial will focus on how a privileged user will be able to view a report.
+This tutorial will focus on how a privileged user will be able to view a repor.
 
 ***
 1. From the admin dashboard, navigate the menu on the left side of the screen and select “Reports”.
