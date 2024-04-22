@@ -1,4 +1,4 @@
-There are two main ways in which to create an account for the SEAC Tool Shed web app: as any user through the public facing side/interface, and through the admin dashboard.
+There are two main ways in which to create an ccount for the SEAC Tool Shed web app: as any user through the public facing side/interface, and through the admin dashboard.
 
 This tutorial will focus on how a new user can create their account through the public facing interface.
 
