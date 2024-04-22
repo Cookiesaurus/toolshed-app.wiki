@@ -5,7 +5,20 @@ The SEAC Tool Shed application is an interface and database application for the 
 Here's where you can find tutorials for the setup and operation of this application, as well as project documentation for technical aspects. See the sidebar for links to each page.
 
 > [!NOTE]
-> * Despite our best efforts, the SEAC Tool Shed project is still far from complete and perfect. As such, the following wiki will describe all functionality currently in place. Below, you will find all project areas which may have bugs and be incomplete. Nonetheless, the wiki will explain all aspects of the application as necessary. 
+> Despite our best efforts, the SEAC Tool Shed project is still far from complete and perfect. As such, the following wiki will describe all functionality currently in place. Below, you will find all project areas which may have bugs and be incomplete. Nonetheless, the wiki will explain all aspects of the application as necessary. 
+> Areas of Concern:
+> * Custom report generation.
+> * Lightsail hosting.
+> * The ability to sort the full inventory list.
+> * Gift card transactions and operations.
+> * Automatic cron jobs for automotive processes including late fee billing, moving users to inactive statuses, checking for expired users.
+> * Mobile application capabilities.
+> * Additional admin functions including adding or updating locations, brands, categories, and carousel images.
+> * Transitioning our application from development to production.
+> * Constructor Membership being limited by organization.
+> * Demographic reports.
+> * Screen reader functionality.
+> * Reset password functionality on signup pages.
 
 ## Development Stack
 
