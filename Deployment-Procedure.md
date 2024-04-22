@@ -5,13 +5,13 @@ The deployment procedure will walk you though how to initially deploy and get th
 
 In order to ensure this process runs smoothly, a number of instructions regarding access to the development stack has been created. Please refer to each area in the (Accessing the Development Stack)[https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack] page before continuing with the deployment.
 
-## Step 1: Downloading Application Files to localhost
+## Step 1: Downloading Application Files to Localhost
 
 Application development has relied on Git, a version control system to track, manage, and save our code throughout development. By traveling to the Handymen [Github](https://github.com/Cookiesaurus/toolshed-app) page, you will find our entire project repository. By pressing the "Code" button, followed by "Download Zip", our entire project repository will be downloaded to your local machine. Unzip this file to a location on your local machine before proceeding. 
 
-## Step 2: Downloading Application Files to Lightsail Node.js Instance
+## Step 2: Downloading Application Files to the Lightsail Node.js Instance
 
-Before we can use our Lightsail instances, me must first set these instances up with the proper files needed. For our Node.js instances, we need to upload our repo files to the instance. In order to do this....
+Before we can use our Lightsail instances, me must first set these instances up with the proper files needed. For our Node.js instance, we need to upload our repo files to the instance. In order to do this ...
 
 ## Step 3: Creating .env.local file
 
@@ -32,6 +32,7 @@ Once the .env.local file is created, we not only will our project application co
 > * Client
 > * os
 
-The `pip install <package-name>` will need to be run for each of the above packages. Using a Visual Studio Code (refer to Step 0) terminal will make running this script much easier of a process. Ensure no errors are populated in the terminal. If no errors appear, then the scripts have run!
+The `pip install <package-name>` will need to be run for each of the above packages. Using a Visual Studio Code (refer to Step 0) terminal will make running this script much easier of a process. Ensure no errors are populated in the terminal. If no errors appear, then the scripts have run and data has been populated!
 
-## Step 6: Connect to the Application
+## Step 5: Connect to the Application
+Assuming the above instructions have been completed, traveling to 
