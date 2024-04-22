@@ -22,6 +22,7 @@ The "Inventory" page on SEAC's Tool Shed website offers a comprehensive look at 
 
 
 ### Product Page
+<img width="1680" alt="Product Page" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/b7e77ddd-4716-4111-824d-4ed93b4f8155">
 The Product Detail page of SEAC’s Tool Shed is thoughtfully designed to provide customers with all the necessary information about the tool. The product is prominently displayed with a large, clear image to the left, with the option for pickup availability and option. To the right, the item’s name stands out with the ability to adjust quantity beside it. The price is conspicuously displayed, along with a vital note about the replacement cost, ensuring transparency. Detailed specifications like the brand, weight, and location are neatly listed, and essential usage notes are provided to guide the customer on how to handle the tool properly.
 
 
