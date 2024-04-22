@@ -40,8 +40,8 @@ Python is programming language praised for its utility with regard to scripting 
 
 ## MySQL
 A need for a database system to manage all of the current Tool Shed data is extremely important. As such, MySQL, a relational database management system is implemented to create and manage all database functionality for user, tool, and transaction information. More information regarding Python and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#mysql).
-> [MySQL Documentation](https://www.mysql.com/)
+> [MySQL 8.0 Documentation](https://dev.mysql.com/doc/refman/8.0/en/)
 
 ## Square
 Payment integration is a crucial requirement for the new Tool Shed application. As such, our team utilized Square to facilitate all payment transactions. Throughout the application, a number of command calls are used, calling the Square API to facilitate payments, upgrades, and cancellations. More information regarding Python and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#square-access).
-> [Square Documentation](https://squareup.com/us/en)
+> [Square Documentation](https://developer.squareup.com/docs)
