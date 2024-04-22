@@ -3,7 +3,8 @@ There are two main ways in which to create an account for the SEAC Tool Shed web
 This tutorial will focus on how a privileged user can create an account for a new customer.
 
 ***
-1. You must be logged in as a Volunteer or higher privilege level to perform this function.
+> [!NOTE]
+> 1. You must be logged in as a Volunteer or higher privilege level to perform this function.
 ![image](https://github.com/Cookiesaurus/toolshed-app/assets/90402689/929f1347-8f5c-4b84-8be9-5198a9ff1fd6)
 
 
