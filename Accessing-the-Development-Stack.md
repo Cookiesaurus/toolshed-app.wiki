@@ -25,7 +25,34 @@ Amazon Lightsail is A Virtual Private Service (VPS) provider currently hosting b
 <img width="1280" alt="Lightsail Search" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/72368768-b73f-4a20-b6bc-db9b674ae0cb">
 
 ### Lightsail Node.js Instance
-The Amazon Node.js instance is the server currently hosting the web application. 
+The Amazon Node.js instance is the server currently hosting the web application. To access the Node.js instance, press the "Instances" tab near the left side of the dashboard. 
+
+<img width="1280" alt="Lightsail Instance" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/1f8f81b7-e7c2-4a2f-9993-9d61e4478853">
+Once clicked, you'll see the Lightsail instance named "SEAC-Tool-Shed-App". To gain more information about this Node.js instance, click on the instance name. Here, the Node.js server application can be managed. There are a number of tabs which showcase important information regarding the Node.js instance.
+
+#### Connect
+<img width="367" alt="Connect" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/1c640edf-1616-4c77-ac1f-7cb83ff878f6">
+On the "Connect" page, a number of important areas are highlighted relevant to the Node.js server running our application. In red, we can see important metrics related to the database including system memory, the number of CPUs, and total storage. In orange, we see important information regarding application connectivity. The app is running on the static ip address of 52.90.91.143. Additionally, our application is running off port 3000 meaning entering [https://52.60.91.143:3000](https://52.60.91.143:3000) into any search bar will bring up our application interfaces. Lastly, in green, we see information regarding how we both connect to the Node.js application, using both the ip address above, or secure shell (SSH). Pressing the "Connect Using SSH" button will establish a terminal connection to the Node.js instance, allowing a user to manage the service directly via the terminal.
+
+#### Metrics
+
+The "Metrics" page contains a graph viewer where you can observe the performance of the Node.js application system. These metrics include CPU utilization, network traffic, and more. Lastly, if needed alarms can be added which can be customized to send emails or text messages when certain criteria related to the database is met such as low memory or low storage.
+
+#### Snapshots
+
+The "Snapshots & restore" page allows you to manually create database backups. Additionally, the emergency restore feature allows you to restore your database to from. The database status and data is also captured on a weekly basis.
+
+#### Storage
+
+The "Storage" tab allows a user to manage the instance's allotted storage. The value for storage is dependent on the Lightsail being used; however, more disks can be attached the instance to increase storage.
+
+#### Networking
+
+The "Networking" tab allows a user to manage the IPv4 or IPv6 networking addresses associated with the Lightsail instance. Here, firewalls can be created to restrict or allot certain types of traffic while static or dynamic ip addressing can be set. It's recommended to continue with static ip use to ensure the ip of the instance remains the same throughout its lifespan. Additionally, firewall rules allowing for SSH, HTTPS, HTTP, and MySQL connections must be in place. A custom rule is also created on port 3000 to ensure users can connect to the running application.
+
+#### Domains
+
+Lastly, the "Domains" tab allows for custom domains related to the instance. This tab can be ignored as it has no practical application for this service.
 
 ### Lightsail MySQL Database 
 Amazon Lightsail also supports the MySQL database storing all user, tool, and transaction information. To get more information regarding the structure of the database, please visit the [Database Schema Information page](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema-Information) page. In order to access your current database instance, press the "Databases" tab near the left side of the dashboard.
@@ -65,7 +92,6 @@ The "Tags" page uses tags to filter and organize your resources in the Lightsail
 
 The "Delete" pages allows those with access to delete the database. WARINING - If this button is pressed, all database data will be deleted with no guaranteed recovery! Proceed with caution with this option.
 
-### Lightsail Networking
 
 ## IAM
 
