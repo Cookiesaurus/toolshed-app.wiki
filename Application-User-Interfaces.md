@@ -82,3 +82,33 @@ The Check-Out page on the administration portal of SEAC’s Tool Shed is designe
 ### Check In Page
 <img width="1680" alt="Admin-Check In" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/b983c8a9-71c4-4dee-8893-f05e16d6d32e">
 The Check-In page on SEAC's Tool Shed administration portal provides a straightforward and efficient process for managing the return of tools. Administrators are greeted with a user-friendly interface featuring a search bar at the top to quickly find user accounts or inventory. The page displays a table of tools due for check-in, organized with columns for the tool name, ID, transaction status, dates, payment amounts, customer names, and a direct "Check In" action button. This layout streamlines the check-in process, allowing for quick updates to the tool's status as it returns to the inventory. Additionally, the "Create New User" button is readily available for instances where a new user needs to be added to the system.
+
+
+### Checked Items Reports Page
+<img width="1680" alt="Admin-Checked Items Reports" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/6b4cf2b6-132b-4813-a5ee-2ca151ffca3b">
+The Checked Items Reports page in SEAC's Tool Shed is an essential tool for administrators to review and monitor all the tools that have been checked out. The page layout is clean, providing a comprehensive table that lists customer names, reservation dates, tool names, return dates, and pickup locations. This allows administrators to track tool usage and ensure timely returns. The search functionality at the top lets administrators filter the displayed data, enhancing the efficiency of information retrieval. Additionally, the interface offers the convenience of exporting the report to Excel or PDF, facilitating further analysis or record-keeping.
+
+
+### Active Members Report Page
+<img width="1680" alt="Admin-Active Members Report" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/7ca708bf-6719-448e-ab50-6691fd0201a6">
+The Active Members Report page within the administration section of SEAC’s Tool Shed is a streamlined interface for administrators to review the status of all active members. This page displays a detailed table listing customer names, emails, membership expiration dates, levels, creation dates, associated organizations, and auto-renewal status. The search function provides an efficient way to filter through the membership database, and the option to export the data to Excel or PDF facilitates easy data analysis and reporting.
+
+
+### Inactive Members Report Page
+<img width="1680" alt="Admin-Inactive Members Report" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/e26b5341-b713-4378-ad21-b5df1379e083">
+The Inactive Members Report page on SEAC's Tool Shed administration portal is a straightforward tool for administrators to monitor and manage memberships that are no longer active. The interface showcases a neatly organized table with columns for customer names, emails, membership expiration dates, levels, and other relevant details, such as the creation date, associated organization, and auto-renewal status. A search bar is provided to filter through the list, making it simple to find specific entries. The ability to export the data into Excel or PDF formats offers administrators the flexibility to further analyze the membership trends offline.
+
+
+### Loan Reports Page
+<img width="1680" alt="Admin-Loan Reports" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/1523b6b6-b9c8-4655-9ac2-eebab50be300">
+The Loan Reports page on SEAC's Tool Shed administration portal is for administrators to track and manage all loan activity. The interface offers a streamlined view where loans would typically be listed, detailing the tool lent out, the member who borrowed it, and relevant dates. Although currently stating "There are no records to display," this indicates that no loans are presently active or outstanding. Administrators can search for specific loans using the search bar, and the page provides the functionality to export records to Excel or PDF, facilitating data analysis and archival.
+
+
+### Revenue Report Page
+<img width="1680" alt="Admin-Revenue Reports" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/ffa160b6-a94c-4fbf-9a4c-4704d33f7fa5">
+The Revenue Report page on the SEAC's Tool Shed administration portal is a streamlined interface designed to provide financial oversight for the administrators. The layout, which would typically show a table of financial records, is currently indicating "There are no records to display," suggesting that there are no completed transactions within the selected timeframe. Administrators can expect to see detailed revenue data organized by transaction when available. Features include the ability to search for specific records and export functionalities to Excel or PDF for comprehensive analysis.
+
+
+### Maintenance Report Page
+<img width="1680" alt="Admin-Maintancence Report" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/a58bc7bc-ae23-46c6-b617-a248bda5b83d">
+The Maintenance Report page in the SEAC's Tool Shed admin portal is a vital tool for monitoring the condition and upkeep of the inventory. This page displays a table that logs the maintenance details of tools, including their ID, name, brand, associated replacement fee, current location, and the designated in-house location for each tool. This streamlined table format is complemented by export options to Excel or PDF, allowing for detailed record-keeping and reporting. The search bar enables quick filtering through the maintenance records, making it easy for administrators to track the tools' status and schedule necessary maintenance.
