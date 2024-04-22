@@ -10,6 +10,9 @@ The system documentation page contains a plethora of information regarding vario
 | Manager | High | A high-privilege staff account. | Previous levels + user deletion + report management. |
 | Administrator | Highest | An account with total access and control over the application. | Previous levels + account privilege upgrading and everything else. |
 
+> [!NOTE]
+> All customer accounts currently have their passwords set to [**password**]
+
 ## Database Schema Information
 
 Please refer to the [Database Schema Information](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema-Information) page for more information regarding database design.
