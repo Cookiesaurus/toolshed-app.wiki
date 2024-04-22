@@ -48,3 +48,11 @@ The Admin Dashboard on SEAC's Tool Shed site is a centralized hub designed to gi
 ### All Users Page
 <img width="1680" alt="Admin-All Users" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/0eca7dd1-72b2-43e5-a6fa-83438de8a527">
 The All Users page is a vital administrative tool on SEAC's Tool Shed, designed for administrators to oversee and manage the user base efficiently. The main section of the page presents a searchable and sortable table displaying users' IDs, names, emails, associated organizations, membership types, and expiration dates, with corresponding action buttons for editing or viewing further details. Above the table, administrators can utilize the "Find User" search bar, streamlining the process of locating specific user profiles.
+
+### Create New User Page
+<img width="1680" alt="Admin-Create a User" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/727c4db7-4faa-42e4-8ac8-592e7f430a4e">
+The Create New User page on SEAC’s Tool Shed is where administrators can add new members to the system. This page presents a clear, straightforward form divided into sections for account information and primary user details. In the account section, administrators can set and confirm a new user's password, with an option to reveal the password for accuracy. The primary info section gathers essential user details, such as first and last name, email, phone number, gender, etc.
+
+### All Inventory Page
+<img width="1680" alt="Admin-All Tools" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/77e8821e-6618-4c68-b0ad-856236cdc4f6">
+The All Inventory List page is an integral feature of the administration portal in SEAC’s Tool Shed, designed to give administrators a full overview of the inventory. The central area of the page displays a detailed inventory list where items are neatly organized in rows, each with identifiers such as ID, Name, Type, Location, and Availability status. Administrators can quickly sort through the inventory using the dropdown filters for 'Type' and 'Availability' at the top, ensuring they find the tools they need efficiently. Each line item includes actionable buttons for editing, checking out, and checking in tools, which align with the necessity for quick management actions.
