@@ -11,7 +11,7 @@ Application development has relied on Git, a version control system to track, ma
 
 ## Step 2: Downloading Application Files to the Lightsail Node.js Instance
 
-Before we can use our Lightsail instances, me must first set these instances up with the proper files needed. For our Node.js instance, we need to upload our repo files to the instance. In order to do this ...
+Before we can use our Lightsail instances, me must first set these instances up with the proper files needed. For our Node.js instance, we need to upload our repo files to the instance. In order to do this we need to first create a SSH key on the Node.js Lightsail instance. After the key is created you need to add the contents of the id_rsa.pub file to the keys linked to your GitHub account. After that you will be able to run the ***git clone <GitHub repo link>*** command. For a better video tutorial on how to do this watch this video [here](https://www.youtube.com/watch?v=icfevBYas9s)
 
 ## Step 3: Creating .env.local file
 
