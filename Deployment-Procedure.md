@@ -2,9 +2,27 @@ The deployment procedure will walk you though how to initially deploy and get th
 
 # Deployment Instructions
 ## Step 0: Download Dependencies
+
+In order to ensure this process runs smoothly, a number of instructions regarding access to the development stack has been created. Please refer to each area in the (Accessing the Development Stack)[https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack] page before continuing with the deployment.
+
 ## Step 1: Downloading Application Files to localhost
+
+Application development has relied on Git, a version control system to track, manage, and save our code throughout development. By traveling to the Handymen [Github](https://github.com/Cookiesaurus/toolshed-app) page, you will find our entire project repository. By pressing the "Code" button, followed by "Download Zip", our entire project repository will be downloaded to your local machine. Unzip this file to a location on your local machine before proceeding. 
+
 ## Step 2: Downloading Application Files to Lightsail Node.js Instance
+
+Before we can use our Lightsail instances, me must first set these instances up with the proper files needed. For our Node.js instances, we need to upload our repo files to the instance. In order to do this....
+
 ## Step 3: Creating .env.local file
-## Step 4: Ensuring Lightsail Instance and Database are Running
-## Step 5: Running Data Migration Scripts
+
+On both the localhost and Node.js machines, a .env.local file must be created. This file contains a number of important environment variables that are called throughout the application. The contents of this file must match the following:
+
+...
+
+## Step 4: Running Data Migration Scripts
+
+Once the .env.local file is created, we not only will our project application compile correctly, but will be able to run our data migration script. In order to run these scripts, some basic instruction has been provided in the [Data Migration](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#data-migration) tab. Additionally, if this is the first time using Pythons, some dependencies may need to be installed in order to run the script with no errors. In a terminal window, run the following command `pip install <package-name>` with the `<package-name>` being all of the following:
+> * 
+Using a Visual Studio Code (refer to Step 0) terminal will make running this script much easier of a process. Ensure no errors are populated in the terminal.
+
 ## Step 6: Connect to the Application
