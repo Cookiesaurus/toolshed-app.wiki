@@ -249,7 +249,7 @@
 
 ## Top Level Files
 
-Top-level files are used to configure our application, manage dependencies, run middleware, and define environment variables. These files include:
+Top-level files are used to configure our application, manage dependencies, run middleware, and define environment variables.
 
 - `next.config.js`: Configuration file for Next.js
 - `package.json`: Project dependencies and scripts
@@ -261,7 +261,7 @@ Top-level files are used to configure our application, manage dependencies, run 
 
 ## Top Level Folders
 
-Top-level folders are used to organize our code base and separate the different functionalities necessary for our application. These folders include:
+Top-level folders are used to organize our code base and separate the different functionalities necessary for our application.
 
 - `actions`: This houses all of the server action functions that can be used in Server and Client Components to handle form submissions and data mutations in our application.
   - `actions.js` : This handles all of the logic that is needed for logging in as a current user, performing late tool payments, updating user information ie: changing passwords, or updating memberships and then query the database as necessary.
