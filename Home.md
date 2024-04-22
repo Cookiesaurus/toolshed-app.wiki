@@ -24,7 +24,7 @@ Here's where you can find tutorials for the setup and operation of this applicat
 
 The application's development stack makes use of Amazon Web Services in combination with Node.js, CSS, Python, MySQL, and Square for payment interactions. For more information regarding the development stack, please see the [Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack) page.
 
-## 🍴 Accessing the Deployment Stack
+## 🍴 Accessing the Development Stack
 
 In order to ensure the new SEAC Tool Shed database web application can be accessed, it's important to ensure all parts of the development stack can be accessed. The [Accessing the Development Stack](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack) page contains tutorials for accessing the Amazon Web Services and Square payment environments, as well as instructions on how to view and modify production code. 
 
