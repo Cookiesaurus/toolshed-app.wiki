@@ -22,20 +22,21 @@ Please refer to the [Directory Information](https://github.com/Cookiesaurus/tool
 
 ## Data Migration
 The following data migration information describes how to run our data migration script.
-1. Open up terminal window and install SquareUp
+1. Open up terminal window and install SquareUp<br>
 There are 2 methods
-> 1. pip install squareup
+> 1. pip install squareup<br>
 
 > OR
+
 > 1. git clone https://github.com/square/square-python-sdk.git
 > 2. cd square-python-sdk
 > 3. python3 -m pip install .
 2. Set SQUARE_ACCESS_TOKEN
-> WINDOWS
+>WINDOWS
 > * set SQUARE_ACCESS_TOKEN="EAAAl2jsMOMh4IG_KPRzliYZ4o8k8UVICkdDL8CY6Y0A1ECAua0p4NdUd51Z1LhZ"<br>
-MAC
+
+***
+> MAC
 > * export SQUARE_ACCESS_TOKEN="EAAAl2jsMOMh4IG_KPRzliYZ4o8k8UVICkdDL8CY6Y0A1ECAua0p4NdUd51Z1LhZ"
 3. Change the terminal directory to the toolshed-app folder
-4. Run the python script
-> Write the following code
-> "python3 ./Database/datamigration.py"
+4. Run this command: python3 ./Database/datamigration.py
