@@ -168,7 +168,6 @@ To view income demographics, payment demographics, Subscription information, and
 > * Email Address : evanhiltzik00@gmail.com
 > * Password : "'V2pZtg+Gk.*Zy
 > * * Double quotation mark is part of the password
-* If the system prompts for a verification code, --ENTER HERE--
 * Once signed in, navigate to [Square Developer Dashboard](https://developer.squareup.com/console/en/apps).
 * In the left toolbar, click [Sandbox Test Accounts](https://developer.squareup.com/console/en/sandbox-test-accounts).
 * Under sandbox test accounts, for the Default Test Account, click on the [Square Dashboard](https://squareupsandbox.com/dashboard/).
