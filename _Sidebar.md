@@ -53,7 +53,7 @@
 * [**Editing the account information of another person as a privileged user**](https://github.com/Cookiesaurus/toolshed-app/wiki/Editing-the-account-information-of-another-person-as-a-privileged-user)
 * [**Deleting an account**](https://github.com/Cookiesaurus/toolshed-app/wiki/Deleting-an-account)
 
-## [Tools]((https://github.com/Cookiesaurus/toolshed-app/wiki/System-Tutorials#tools))
+## [Tools](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Tutorials#tools)
 * [**Adding a tool**](https://github.com/Cookiesaurus/toolshed-app/wiki/Adding-a-tool)
 * [**Editing an existing tool's information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Editing-an-existing-tool's-information)
 * [**Removing an existing tool**](https://github.com/Cookiesaurus/toolshed-app/wiki/Removing-an-existing-tool)
