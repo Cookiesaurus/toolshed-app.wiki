@@ -57,6 +57,13 @@ The Create New User page on SEAC’s Tool Shed is where administrators can add n
 <img width="1680" alt="Admin-All Tools" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/77e8821e-6618-4c68-b0ad-856236cdc4f6">
 The All Inventory List page is an integral feature of the administration portal in SEAC’s Tool Shed, designed to give administrators a full overview of the inventory. The central area of the page displays a detailed inventory list where items are neatly organized in rows, each with identifiers such as ID, Name, Location, Type, and Availability status.  Each line item includes actionable buttons for editing, which align with the necessity for quick management actions.
 
-### Create New Item Page
+### Add New Item Page
 <img width="1680" alt="Admin-Add New Items" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/f480ca1f-aa0c-4bfa-98b5-83bcc79b452c">
 The Add New Item page on SEAC's Tool Shed is designed for quick and efficient input of new inventory by administrators. The form captures essential details, requiring administrators to fill in fields for the item's name, description, brand, weight, dimensions, and category. Additional inputs allow for the upload of item images and manuals, setting of rental rates, late fees, loan durations, and renewal options. The layout is clear and user-friendly, with drop-down menus and checkboxes facilitating easy selection and data entry. 
+
+### Check Out Page
+<img width="1680" alt="Admin-Check Out" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/65418115-8ffb-43a2-b0c4-dd0ac9e73fb1">
+The Check-Out page on the administration portal of SEAC’s Tool Shed is designed to manage the tool lending process. The layout features a clear and concise user interface. The central area of the page includes a "Find User" search bar, enabling administrators to quickly locate user accounts and process new check-outs. Although currently showing "There are no records to display," this space is typically populated with a list of items being rented out, including details such as tool ID, user information, and due dates.
+
+### Check In Page
+The Check-In page on SEAC's Tool Shed administration portal provides a straightforward and efficient process for managing the return of tools. Administrators are greeted with a user-friendly interface featuring a search bar at the top to quickly find user accounts or inventory. The page displays a table of tools due for check-in, organized with columns for the tool name, ID, transaction status, dates, payment amounts, customer names, and a direct "Check In" action button. This layout streamlines the check-in process, allowing for quick updates to the tool's status as it returns to the inventory. Additionally, the "Create New User" button is readily available for instances where a new user needs to be added to the system.
