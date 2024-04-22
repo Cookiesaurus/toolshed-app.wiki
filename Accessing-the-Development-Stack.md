@@ -94,7 +94,7 @@ The "Tags" page uses tags to filter and organize your resources in the Lightsail
 The "Delete" pages allows those with access to delete the database. WARINING - If this button is pressed, all database data will be deleted with no guaranteed recovery! Proceed with caution with this option.
 
 
-## IAM
+## Amazon IAM
 Amazon IAM is a user management tool within AWS to allow or restrict certain actions among users unique to a specific organization. During development, all team members were given accounts with certain prviliges to allow them to complete certain development requirements. For SEAC Tool Shed admins, the account used for signing into AWS has been crafted to provide all the necessary privileges needed to manage the instance. To reach the IAM dashboard, a few options are available. Near the top of the AWS dashboard, a search bar appears. In the search bar, you can type "IAM" to travel to the dashboard. Additionally, IAM has been added as a favorite service, meaning it now is pinned below the search bar. Pressing this button will also allow you to reach the IAM dashboard. The IAM dashboard displays information regarding all users. In the image below, we can see our organization has nine total users, all within the same user group, with specific roles and policies attached to each.
 
 <img width="1280" alt="IAM" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/ebf43e18-eb21-42c4-9661-215c189714df">
