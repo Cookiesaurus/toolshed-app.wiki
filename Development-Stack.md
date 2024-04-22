@@ -15,7 +15,7 @@ Additionally, the coding frameworks and languages used are:
 All technologies described above have been used in some fashion throughout development. Below you will find brief information regarding each portion of the development stack.
 
 ## Amazon Lightsail
-Amazon Lightsail is A Virtual Private Service (VPS) provider allowing developers the ability to quickly and easily build and cloud host web applications. The new SEAC Tool Shed application uses both a **Lightsail Instance**, which acts as a server hosting the publicly-accessible application and a **Lightsail Database**, which hosts all SEAC Tool Shed information including user accounts, tools, and transactions. More information regarding Lightsail can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-lightsail). 
+Amazon Lightsail is a Virtual Private Service (VPS) provider allowing developers the ability to quickly and easily build and cloud-host web applications. The new SEAC Tool Shed application uses both a **Lightsail Instance**, which acts as a server hosting the publicly-accessible application, and a **Lightsail Database**, which hosts all SEAC Tool Shed information including user accounts, tools, and transactions. More information regarding Lightsail can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-lightsail). 
 > [AWS Lightsail Documentation](https://docs.aws.amazon.com/lightsail/?icmpid=docs_homepage_compute)
 
 ## Amazon Identity and Access Management (IAM)
@@ -32,7 +32,7 @@ Node.js is a JavaScript based development framework used to build all of our app
 
 ## CSS
 Cascading Style Sheets are a styling language used on web pages to apply designs to make web pages look, well pretty. Our front-end interfaces are no exception as they use custom CSS files to stylize each and every user facing page. More information regarding CSS and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#css).
-> [CSS Documentation](https://www.w3.org/Style/CSS/Overview.en.html)
+> [CSS Documentation (W3Schools)](https://www.w3schools.com/css/default.asp)
 
 ## Python
 Python is programming language praised for its utility with regard to scripting purposes. Scripting refers to the automation of certain processes and, in this applications case, Python has been used to automate the data migration process from the current system to the new system. More information regarding Python and can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#python).
