@@ -13,4 +13,4 @@ This tutorial will focus on how a privileged user will be able to check in a too
 3. Make sure that all the appropriate fields are set and filled out properly.
 
 4. To complete the checkout process, click the “Process Checkout” button at the bottom of the page. 
-![image](https://github.com/Cookiesaurus/toolshed-app/assets/90402689/ea7b1c7c-74ac-43b6-8aa4-c0c7aedd0795)
+![image](https://github.com/Cookiesaurus/toolshed-app/assets/90402689/10b92ace-b69c-4e93-b73f-763286644e0c)
