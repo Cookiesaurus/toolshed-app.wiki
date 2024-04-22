@@ -9,7 +9,7 @@ This is the Home Page of SEAC’s Tool Shed’s website. The user interface is c
 
 ### Inventory Page
 <img width="1680" alt="Inventory" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/886dfd9e-eaf5-4f7b-89ec-67facf3999da">
-The "Inventory" page on SEAC's Tool Shed website offers a comprehensive look at the tools available for rent, arranged in a user-friendly format for easy browsing. The left sidebar which is a filter provides a structured list of "Categories" to help users narrow down their search to specific tool types, from crafting to woodworking. Additionally, users can "Select By Brand" with checkboxes for precision filtering and even toggle the "In Stock Only" option to view currently available items. Each tool is displayed in a grid layout with high-quality images and quick details, including stock status and location.
+The "Inventory" page on SEAC's Tool Shed website offers a comprehensive look at the tools available for rent, arranged in a user-friendly format for easy browsing. The left sidebar which is a filter provides a structured list of "Categories" to help users narrow down their search to specific tool types, from crafting to woodworking. Additionally, users can select by "Brand" or "Tool Type" with checkboxes for precision filtering. Each tool is displayed in a grid layout with high-quality images and quick details, including stock status and location.
 
 
 ### Product Page
