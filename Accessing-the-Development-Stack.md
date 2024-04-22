@@ -32,6 +32,7 @@ Once clicked, you'll see the Lightsail instance named "SEAC-Tool-Shed-App". To g
 
 #### Connect
 <img width="367" alt="Connect" src="https://github.com/Cookiesaurus/toolshed-app/assets/55499700/1c640edf-1616-4c77-ac1f-7cb83ff878f6">
+
 On the "Connect" page, a number of important areas are highlighted relevant to the Node.js server running our application. In red, we can see important metrics related to the database including system memory, the number of CPUs, and total storage. In orange, we see important information regarding application connectivity. The app is running on the static ip address of 52.90.91.143. Additionally, our application is running off port 3000 meaning entering [https://52.60.91.143:3000](https://52.60.91.143:3000) into any search bar will bring up our application interfaces. Lastly, in green, we see information regarding how we both connect to the Node.js application, using both the ip address above, or secure shell (SSH). Pressing the "Connect Using SSH" button will establish a terminal connection to the Node.js instance, allowing a user to manage the service directly via the terminal.
 
 #### Metrics
