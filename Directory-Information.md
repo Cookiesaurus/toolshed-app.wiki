@@ -269,7 +269,12 @@ Top-level files are used to configure our application, manage dependencies, run 
 - `.env.local`: Local environment variables
 - `.gitignore`: Git files and folders to ignore
 - `jsconfig.json`: Configuration file for JavaScript
-- `Accounts_ToolShed.xlsx`, `Accounts_ToolShed.xls`, `Gate_Review_2_Tools.xlsx`, and `Gate_Review_2_Tools.xls`: Excel files that are used to organize the SEAC Tool Shed's current data for migration. 
+- Excel files that are used to organize the SEAC Tool Shed's current data for migration:
+  - `Accounts_ToolShed.xls`
+  - `Accounts_ToolShed.xlsx`
+  - `Gate_Review_2_Tools.xlsx`
+  - `SEAC_Tool_Shed_Inventory.xls`
+  - `SEAC_Tool_Shed_Inventory.xlsx`
 
 ## Top Level Folders
 
