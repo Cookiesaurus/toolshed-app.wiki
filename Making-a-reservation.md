@@ -1,4 +1,4 @@
-This tutorial will focus on how a user will be able to make a reservation of a tool.
+This tutorial will focus on how a user will be able to make a reservation of a too.
 
 ***
 1. Make sure that you are logged in, and on the customer side of the web app. 
