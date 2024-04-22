@@ -1,5 +1,5 @@
 # Tutorials
-Here you can find helpful tutorials o how to interact with and use the web app that we have developed. 
+Here you can find helpful tutorials on how to interact with and use the web app that we have developed. 
 
 ## Accounts
 * [Create an account as a customer](https://github.com/Cookiesaurus/toolshed-app/wiki/Create-an-account-as-a-customer)
