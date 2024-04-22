@@ -32,6 +32,6 @@ Once the .env.local file is created, we not only will our project application co
 > * Client
 > * os
 
-Using a Visual Studio Code (refer to Step 0) terminal will make running this script much easier of a process. Ensure no errors are populated in the terminal.
+The `pip install <package-name>` will need to be run for each of the above packages. Using a Visual Studio Code (refer to Step 0) terminal will make running this script much easier of a process. Ensure no errors are populated in the terminal. If no errors appear, then the scripts have run!
 
 ## Step 6: Connect to the Application
