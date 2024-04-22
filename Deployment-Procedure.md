@@ -22,7 +22,17 @@ On both the localhost and Node.js machines, a .env.local file must be created. T
 ## Step 4: Running Data Migration Scripts
 
 Once the .env.local file is created, we not only will our project application compile correctly, but will be able to run our data migration script. In order to run these scripts, some basic instruction has been provided in the [Data Migration](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#data-migration) tab. Additionally, if this is the first time using Pythons, some dependencies may need to be installed in order to run the script with no errors. In a terminal window, run the following command `pip install <package-name>` with the `<package-name>` being all of the following:
-> * 
+> * pymysql
+> * pymysql
+> * pymysql
+import pandas as pd;
+import requests
+import base64;
+import numbers;
+from datetime import datetime;
+import re;
+from square.client import Client
+import os
 Using a Visual Studio Code (refer to Step 0) terminal will make running this script much easier of a process. Ensure no errors are populated in the terminal.
 
 ## Step 6: Connect to the Application
