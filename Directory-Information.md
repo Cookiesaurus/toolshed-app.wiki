@@ -1,5 +1,5 @@
 <details>
-<summary><strong>Show/Hide Project Directory</strong></summary>
+<summary><h3>Show/Hide Project Directory Structure</h3></summary>
 
 ```
 │toolshed-app
