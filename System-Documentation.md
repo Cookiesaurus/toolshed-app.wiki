@@ -15,6 +15,7 @@ The system documentation page contains a plethora of information regarding vario
 Please refer to the [Database Schema Information](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema-Information) page for more information regarding database design.
 
 ## Application User Interfaces
+Please refer to the [Application User Interfaces](https://github.com/Cookiesaurus/toolshed-app/wiki/Application-User-Interfaces) page for more information regarding all web pages and their designs.
 
 ## Application Directory Structure
 
