@@ -35,4 +35,7 @@ Once the .env.local file is created, we not only will our project application co
 The `pip install <package-name>` will need to be run for each of the above packages. Using a Visual Studio Code (refer to Step 0) terminal will make running this script much easier of a process. Ensure no errors are populated in the terminal. If no errors appear, then the scripts have run and data has been populated!
 
 ## Step 5: Connect to the Application
-Assuming the above instructions have been completed, traveling to 
+Assuming the above instructions have been completed, traveling to [https://52.60.91.143:3000/](https://52.60.91.143:3000/) will connect you to the Lightsail instance. At this point, the application is fully up, running, and usable!
+
+# Localhost Fallback
+During final development, our team has run into a number of Lightsail related issues when it comes to keeping our Node.js application running. On our end, the app keeps shutting off unexpectedly. As such, if needed, instructions will be in place below describing how to run the application on your local machine.
