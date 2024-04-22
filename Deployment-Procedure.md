@@ -1,1 +1,1 @@
-TEST
+The deployment procedure will walk you though how to initially deploy and get the application up and running. This guide will consist of multiple steps, each with specific instructions and perhaps with links to other parts of the wiki.
