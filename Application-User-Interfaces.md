@@ -22,3 +22,19 @@ The Profile Page in the Account Settings of SEAC's Tool Shed is meticulously org
 ### Security Page
 <img width="1680" alt="Account Settings-Security" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/9d58ebd2-760f-4f14-9900-7694b67acb26">
 The Security Page under Account Settings on the SEAC’s Tool Shed site provides users with a secure and straightforward means to update their login credentials.  In the main content area, the page focuses on security management, showing the user's login email and offering a prominent "Change Password" button for easy updating of security details.
+
+### Membership Page
+<img width="1680" alt="Account Settings-Membership" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/596b2e36-aeb3-49aa-ad00-89c4a3b58f1d">
+The Membership Page within the Account Settings of SEAC’s Tool Shed site provides a focused and user-centric interface for membership management. The central section clearly displays the current membership status, along with options to "Upgrade Membership" or "Cancel Subscription," enabling straightforward management of the user's subscription level. This design is streamlined for efficiency, minimizing the number of steps a user needs to take to manage their account.
+
+### Saved Cards Page
+<img width="1680" alt="Account Settings-Saved Cards" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/270d34fb-14b2-4f6a-b40f-179b6698b6bb">
+The Saved Cards page within the Payment Settings of SEAC's Tool Shed offers a secure and clear-cut interface for managing payment methods. The main area of the page is dedicated to stored payment information, displaying a neatly outlined section that includes the user's saved bank card, with options to delete, ensuring quick access to payment modifications. The 'Add New Payment Method' button is conveniently placed for users looking to update or add to their payment options.
+
+### Transaction History Page
+<img width="1680" alt="Account Settings-Transaction History" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/73c59204-cdc8-4283-bbe7-52dfcbd31745">
+The Transaction History page on the SEAC's Tool Shed website is a straightforward record-keeping interface that allows users to track their financial activities related to tool rentals. The central portion of the page lists past transactions in a clean, table-like format, showing the type of transaction, the date, the payment method used, and the amount. Each entry is clearly delineated for easy review. For extended transaction records, a "Load More" button at the bottom of the list invites users to view additional history as needed.
+
+### Gift Card
+<img width="1680" alt="Account Settings-Gift Cards" src="https://github.com/Cookiesaurus/toolshed-app/assets/81831083/c96fc9a7-279c-4943-8bda-8f6e613d071f">
+The Gift Card page on SEAC’s Tool Shed is a dedicated space where users can purchase gift certificates for various membership levels for other users. The central area of the page is devoted to the selection of gift certificates, displayed in a grid format with options ranging from the "Tinkerer Level" to the "Contractor Level," each with a description and a price tag. This layout allows for easy comparison and selection. A text box for redeeming gift cards is prominently featured at the top, complemented by a "Redeem gift card" button. This will not display when user is not logged in. Each gift certificate option has a designated price button, streamlining the purchase process.
