@@ -17,11 +17,21 @@ Before we can use our Lightsail instances, me must first set these instances up 
 
 On both the localhost and Node.js machines, a .env.local file must be created. This file contains a number of important environment variables that are called throughout the application. The contents of this file must match the following:
 
-...
+> * DB_HOSTNAME=ls-9858058d0f47c2e4c292c2426c0260847de1aa38.c3i8ssyyouhq.us-east-2.rds.amazonaws.com
+> * DB=SEAC_Tool_Shed
+> * DB_USER=dbmasteruser
+> * DB_PORT=3306
+> * DB_PASSWORD=';p+Y<z15XBle|lw[1JXJPuy00Yg<knMj'
+> * SECRET_KEY='M//6sk/jxMJFC6UR0I7F8vKHYTHjqsKdwi5+N02O5Ac='
+> * SQUARE_ACCESS_TOKEN='EAAAl2jsMOMh4IG_KPRzliYZ4o8k8UVICkdDL8CY6Y0A1ECAua0p4NdUd51Z1LhZ'
+> * LOCATION_ID='LFETGS2GE8TGC'
+> * SUBSCRIPTION_PLAN_ID='PNOLD2MJSL7EHXBJIEVIB4LB'
+> * SQUARE_APP_ID='sandbox-sq0idb-b3GBVpDWCRZfpKe13OsWQQ'
+
 
 ## Step 4: Running Initial Database File
 
-...
+Once the environment variables have been set, we can run our initial database script. Within the folder named `Database`, there is a file named `SEAC_Tool_Shed.sql`. This file once run, will establish our initial database on our Lightsail instance. In order to run this database file, MySQL Workbench must be installed. Instructions for installing this can be found [here](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#mysql-workbench). Once this is installed, make sure you follow the instructions to establish a connection to the running Lightsail database. In MySQL Workbench, you can click the newly created connection to allow you to run the database script. You can either open this file in MySQL Workbench or you can copy its contents over. Nonetheless, once the files contents are in MySQL Workbench, you can press the yellow lightning bolt to source the script. Once sourced, the database will be loaded onto the Lightsail database.
 
 
 ## Step 5: Running Data Migration Scripts
