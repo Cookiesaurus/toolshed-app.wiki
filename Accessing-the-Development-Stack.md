@@ -161,6 +161,17 @@ The necessary variables required to access Square's development toolkit are give
 > * SQUARE_APP_ID='sandbox-sq0idb-b3GBVpDWCRZfpKe13OsWQQ'
 
 Once these variables are set in the local file, developers are able to access their Square Account to accept payments.
-A brief tutorial to set it up is provided [here](https://developer.squareup.com/blog/accept-payments-with-square-using-next-js-app-router/)
+A brief tutorial to set it up is provided [here](https://developer.squareup.com/blog/accept-payments-with-square-using-next-js-app-router/).
+
+To view income demographics, payment demographics, Subscription information, and other data, you need to do the following: 
+* Sign In to [Square Developer Portal](https://squareup.com/login?app=developer&return_to=https://developer.squareup.com/apps).
+> * Email Address : evanhiltzik00@gmail.com
+> * Password : "'V2pZtg+Gk.*Zy
+> * ! Double quotation mark is part of the password
+* If the system prompts for a verification code, --ENTER HERE--
+* Once signed in, navigate to [Square Developer Dashboard](https://developer.squareup.com/console/en/apps).
+* In the left toolbar, click [Sandbox Test Accounts](https://developer.squareup.com/console/en/sandbox-test-accounts).
+* Under sandbox test accounts, for the Default Test Account, click on the [Square Dashboard](https://squareupsandbox.com/dashboard/).
+Here, on the left menu bar, you will find a variety of options to look at statistics regarding customers, subscriptions, payments, and invoices.
 
 ***
