@@ -64,6 +64,8 @@ The `Accounts` table contains individual account information. It connects with t
 | Membership_Expiration_Date | DATE | The date when a membership expires, defaulted to the current date when Registration status is set plus one year; updates once a new membership is selected. | NOT NULL DEFAULT (DATE_ADD(CURRENT_DATE(), INTERVAL 1 YEAR)) |
 | Privilege_Level | TINYINT UNSIGNED | The integer code value associated with the privilege status of an Account; connects with the `Privileges_Level` table as a **foreign key**. 1 = Customer, 2 = Volunteer, 3 = Employee, 4 = Manager, 5 = Administrator. Defaults to Customer unless specified by an Employee or higher. | NOT NULL DEFAULT '1' |
 
+[(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
+
 <br>
 
 ## Brands
@@ -83,6 +85,8 @@ The `Categories` table contains tool categories, such as `Carpentry` or `Roofing
 | Category_ID | INT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL UNIQUE AUTO_INCREMENT |
 | Category_Name | VARCHAR(255) | The name of the category. | NOT NULL |
 
+[(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
+
 <br>
 
 ## Current_Membership_Status
@@ -91,6 +95,8 @@ The `Current_Membership_Status` table contains the two membership statuses, `Act
 | :---- | :--- | :------ | :------ | 
 | Membership_Status | TINYINT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL UNIQUE |
 | Membership_Status_Description | VARCHAR(255) | An optional description of a Membership Status. | DEFAULT NULL |
+
+[(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
 <br>
 
@@ -101,6 +107,7 @@ The `Genders` table contains genders, such as `Female` and `Non-Binary`. It conn
 | Gender_Code | TINYINT UNSIGNED | The **primary key** of the table. | PRIMARY KEY NOT NULL UNIQUE AUTO_INCREMENT |
 | Gender_Name | VARCHAR(255) | The name of the gender. | NOT NULL |
 
+[(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 
 <br>
 
@@ -113,6 +120,7 @@ The `Gift_Cards` table contains Gift Card data, such as the Membership Level of 
 | Membership_Level | TINYINT UNSIGNED | The integer code value associated with the gift card's Membership Level; connects with the `Membership_Levels` table as a **foreign key**. | NOT NULL |
 | Is_Applied | BOOL | A flag indicating whether a gift card has been redeemed already, default `false`. | NOT NULL DEFAULT '0'|
 
+[(Back to Table Listing)](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema/#table-listing)
 <br>
 
 ## Membership_Levels
