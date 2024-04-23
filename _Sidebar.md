@@ -1,8 +1,9 @@
-# 🏠 [**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki)
+### 🏠 [**Home Page**](https://github.com/Cookiesaurus/toolshed-app/wiki)
 
 ***
 
-# [**Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack)
+# System Documentation
+## [**Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack)
 * [**Amazon Lightsail**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-lightsail)
 * [**Amazon IAM**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-identity-and-access-management-iam)
 * [**Amazon S3**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#amazon-s3)
@@ -12,9 +13,7 @@
 * [**MySQL**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#mysql)
 * [**Square**](https://github.com/Cookiesaurus/toolshed-app/wiki/Development-Stack#square)
 
-***
-
-# [**Accessing the Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack)
+## [**Accessing the Development Stack**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack)
 * [**Amazon Services**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-services)
 * [**Amazon Lightsail**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#amazon-lightsail)
   * [**Amazon Node.js Instance**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#lightsail-nodejs-instance)
@@ -30,20 +29,16 @@
   * [**MySQL Workbench**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#mysql-workbench)
 * [**Square Access**](https://github.com/Cookiesaurus/toolshed-app/wiki/Accessing-the-Development-Stack#square-access)
 
-***
+## [**Deployment Procedure**](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment-Procedure)
 
-# [**Deployment Procedure**](https://github.com/Cookiesaurus/toolshed-app/wiki/Deployment-Procedure)
-
-*** 
-
-# [**System Documentation**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation)
+## [**System Documentation**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation)
 * [**Privileges, User Levels, and Access Levels**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#privileges-user-levels-and-access-levels)
 * [**Database Schema Information**](https://github.com/Cookiesaurus/toolshed-app/wiki/Database-Schema-Information)
 * [**User Interface**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#application-user-interfaces)
 * [**Project Directory Structure**](https://github.com/Cookiesaurus/toolshed-app/wiki/Directory-Information)
 * [**Data Migration**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Documentation#data-migration)
 
-*** 
+***
 
 # [**System Tutorials**](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Tutorials)
 ## [Accounts](https://github.com/Cookiesaurus/toolshed-app/wiki/System-Tutorials#accounts)
