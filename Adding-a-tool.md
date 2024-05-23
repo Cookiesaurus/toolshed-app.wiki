@@ -1,4 +1,4 @@
-This tutorial will focus on how a privileged user will be able to create a new tool item that will be added to the web app database.
+This tutorial will focus on how a privileged user can create a new tool item that will be added to the web app database.
 
 ***
 > [!NOTE]
