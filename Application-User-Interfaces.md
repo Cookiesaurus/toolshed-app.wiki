@@ -58,6 +58,8 @@ The Transaction History page on the SEAC's Tool Shed website is a straightforwar
 The Gift Card page on SEAC’s Tool Shed is a dedicated space where users can purchase gift certificates for various membership levels for other users. The central area of the page is devoted to the selection of gift certificates, displayed in a grid format with options ranging from the "Tinkerer Level" to the "Contractor Level," each with a description and a price tag. This layout allows for easy comparison and selection. A text box for redeeming gift cards is prominently featured at the top, complemented by a "Redeem gift card" button. This will not display when user is not logged in. Each gift certificate option has a designated price button, streamlining the purchase process.
 
 
+***
+
 
 # Administrator Pages
 ### Admin Dashboard Page
