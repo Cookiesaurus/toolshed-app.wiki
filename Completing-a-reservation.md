@@ -1,4 +1,4 @@
-This tutorial will focus on how a privileged user will be able to complete a reservation that will create a loaned tool.
+This tutorial will focus on how a privileged user will be able to complete a reservation that will create a loaned tool. 
 
 ***
 > [!NOTE] 
